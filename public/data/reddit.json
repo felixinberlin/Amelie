@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T10:52:57.015Z",
+  "generatedAt": "2026-11-16T11:16:55.889Z",
   "period": "week",
   "source": "reddit.com Atom-Feeds (top.rss), Reihenfolge = Ranking; keine Scores",
   "feeds": [
@@ -7,26 +7,10 @@
       "sub": "SideProject",
       "group": "build",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
-        {
-          "id": "t3_1xrhxtx",
-          "title": "I made a desktop wallpaper that adapts to your icon layout",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xrhxtx/i_made_a_desktop_wallpaper_that_adapts_to_your/",
-          "author": "Latter_Newspaper5303",
-          "published": "2026-11-09T04:07:52+00:00",
-          "excerpt": "No matter how good your wallpaper looks, once your desktop fills up with files, the icons blend into the background and everything starts to look cluttered. My desktop often has a lot of files on it, so I started wondering whether a wallpaper could detect where my icons are and…"
-        },
-        {
-          "id": "t3_1xrnhmj",
-          "title": "I built a site that shows every satellite that passed over your location, plus the actual images they took",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xrnhmj/i_built_a_site_that_shows_every_satellite_that/",
-          "author": "PrestigiousInjury839",
-          "published": "2026-11-09T09:40:22+00:00",
-          "excerpt": "I'm a satellite nerd and as a cool project I built Watched . See: here for the code Type in any place on Earth and it will: find every imaging, weather, radar and crewed satellite whose field of view crossed it in the last 7 days (SGP4 on the CelesTrak catalog, running in your b…"
-        },
         {
           "id": "t3_1xrwdj9",
           "title": "I developed my architecture dream game and published it on Steam",
@@ -36,12 +20,36 @@
           "excerpt": "I'm a trained architect, and as a long-term side project, I developed my architecture dream game, combining accurate floor planning with real-time 3D design to make architecture much easier to create (and visually realistic) than with traditional CAD software. What you can do: \ud83c…"
         },
         {
+          "id": "t3_1xwmije",
+          "title": "built a fact-checker that catches politicians lying in real-time",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xwmije/built_a_factchecker_that_catches_politicians/",
+          "author": "Ok_Measurement5015",
+          "published": "2026-11-15T04:39:05+00:00",
+          "excerpt": "I've (embarrassingly) been working on this project for 2 years so wanted to finally share (as I saw others posting Youtube-only versions). on Youtube it transcribes text to identify checkable claims -> web search retrieves sources to base Claude's verdict on, to avoid hallucinat…"
+        },
+        {
           "id": "t3_1xvrhcn",
           "title": "I built a quiet online room where strangers just study together",
           "url": "https://www.reddit.com/r/SideProject/comments/1xvrhcn/i_built_a_quiet_online_room_where_strangers_just/",
           "author": "CrimsonAhn",
           "published": "2026-11-14T02:57:13+00:00",
           "excerpt": "In Korea there's this thing called a dokseosil. It's a paid room full of little cubicle desks where everyone studies in silence. Nobody really goes for the desk. You go because when the person next to you is grinding, you feel kind of bad scrolling your phone. I wanted that feel…"
+        },
+        {
+          "id": "t3_1xxc62c",
+          "title": "Side project of some time ago, AR soccer concept",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xxc62c/side_project_of_some_time_ago_ar_soccer_concept/",
+          "author": "lucas-martinic",
+          "published": "2026-11-16T01:06:57+00:00",
+          "excerpt": "Made this some time ago, never shared aorund here so I thought why not. Made with Unity for Quest 3 device."
+        },
+        {
+          "id": "t3_1xw7b36",
+          "title": "Our chili crunch side project has sold over 1,500 jars in 3.5 months generating 25K in revenue",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xw7b36/our_chili_crunch_side_project_has_sold_over_1500/",
+          "author": "CarterGee",
+          "published": "2026-11-14T16:59:20+00:00",
+          "excerpt": "The majority of side projects I see here are virtual, so here's a physical product to spice things up (pun intended) . Monday through Friday, my husband I are start at our screens for our full time jobs, but for the past 3.5 months we've spent almost every weekend in a commercia…"
         },
         {
           "id": "t3_1xtuacm",
@@ -68,20 +76,12 @@
           "excerpt": "It’s honestly wild what you can throw together with AI in a single evening nowadays. Remember the \"Construct\" from The Matrix? That infinite white room where Neo says \"We need guns. Lots of guns\" and endless racks instantly spawn around them? I was wondering what an online store…"
         },
         {
-          "id": "t3_1xria1s",
-          "title": "I’m a student building an under-pillow speaker for people who fall asleep to podcasts. Would you use this?",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xria1s/im_a_student_building_an_underpillow_speaker_for/",
-          "author": "Real_Landscape4768",
-          "published": "2026-11-09T04:26:13+00:00",
-          "excerpt": "I always fall asleep listening to something, but earbuds hurt on my side, and my partner hates the phone speaker. So I’m designing Dozr: a slim pad that goes under your normal pillow, plays through bone conduction so only you hear it, and fades out when you fall asleep. It’s sti…"
-        },
-        {
-          "id": "t3_1xw7b36",
-          "title": "Our chili crunch side project has sold over 1,500 jars in 3.5 months generating 25K in revenue",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xw7b36/our_chili_crunch_side_project_has_sold_over_1500/",
-          "author": "CarterGee",
-          "published": "2026-11-14T16:59:20+00:00",
-          "excerpt": "The majority of side projects I see here are virtual, so here's a physical product to spice things up (pun intended) . Monday through Friday, my husband I are start at our screens for our full time jobs, but for the past 3.5 months we've spent almost every weekend in a commercia…"
+          "id": "t3_1xx5n46",
+          "title": "Never build a URL shortener. NEVER!",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xx5n46/never_build_a_url_shortener_never/",
+          "author": "Clipr_cc",
+          "published": "2026-11-15T20:19:47+00:00",
+          "excerpt": "Nearly four years in: 180,000 short links, 10 million visits, 30,000 people who have shortened links, and 300,000 blocked attempts to reach malicious sites. Not a cent spent on SEO services or advertising. Sounds pretty good, except my total earnings are a whopping $20 $19.56. H…"
         },
         {
           "id": "t3_1xuxgvq",
@@ -92,20 +92,20 @@
           "excerpt": "Took the F1 V10 for an imaginary lap of the Nürburgring. ----- Edit: Thanks for all the interest! Here are the download links if you'd like to try - iOS App Store - Android PlayStore"
         },
         {
-          "id": "t3_1xqw96n",
-          "title": "Please ban u/Investigatormarker: an AI bot advertising ThreadFox in every thread",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xqw96n/please_ban_uinvestigatormarker_an_ai_bot/",
-          "author": "TuffyCoder",
-          "published": "2026-11-08T11:23:44+00:00",
-          "excerpt": "Hey mods and everyone, u Investigatormarker is posting AI-written \"feedback\" on posts here, then ending with an ad for its own product. It follows a template: generic advice about the project, then \"I make ThreadFox... our AI employee will post 3 helpful replies about it in rele…"
-        },
-        {
           "id": "t3_1xt6oss",
           "title": "I open sourced a 15 MB, Netflix-inspired app for my home server. 600 stars and 4,4K+ Docker pulls in 1 day",
           "url": "https://www.reddit.com/r/SideProject/comments/1xt6oss/i_open_sourced_a_15_mb_netflixinspired_app_for_my/",
           "author": "CoderLuii",
           "published": "2026-11-11T02:59:59+00:00",
           "excerpt": "HolyArrs started because i wanted my home server to feel like a streaming service. you browse it like netflix, with top 10s, new & popular and rows picked from what you already have, hover a poster to play the trailer, and tap to request a show or movie. it finds it, downloads i…"
+        },
+        {
+          "id": "t3_1xwlwy2",
+          "title": "I made AI crawlers pay per page with HTTP 402 instead of blocking them. People still browse free.",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xwlwy2/i_made_ai_crawlers_pay_per_page_with_http_402/",
+          "author": "GoodCommission3521",
+          "published": "2026-11-15T04:05:45+00:00",
+          "excerpt": "AI crawlers (GPTBot, ClaudeBot, PerplexityBot and friends) now fetch a big share of pages on a lot of sites. The options so far have been: let them take everything for free, or block them in robots.txt and disappear from AI answers. There's a third option now. HTTP has had a sta…"
         },
         {
           "id": "t3_1xujcv6",
@@ -116,28 +116,12 @@
           "excerpt": "A while ago I got an ad for a Mac app that puts your script under the notch, right below the camera. Nice idea, but at $40 a month it wasn't worth it for me. And it only scrolled at a fixed speed, so if you slow down or stop to think, the text runs away from you. These days a si…"
         },
         {
-          "id": "t3_1xwmije",
-          "title": "built a fact-checker that catches politicians lying in real-time",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xwmije/built_a_factchecker_that_catches_politicians/",
-          "author": "Ok_Measurement5015",
-          "published": "2026-11-15T04:39:05+00:00",
-          "excerpt": "I've (embarrassingly) been working on this project for 2 years so wanted to finally share (as I saw others posting Youtube-only versions). on Youtube it transcribes text to identify checkable claims -> web search retrieves sources to base Claude's verdict on, to avoid hallucinat…"
-        },
-        {
-          "id": "t3_1xs0hnf",
-          "title": "I built a tool that turns 3D garments into products shoppers can customize",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xs0hnf/i_built_a_tool_that_turns_3d_garments_into/",
-          "author": "Longjellyrun",
-          "published": "2026-11-09T19:04:15+00:00",
-          "excerpt": ""
-        },
-        {
-          "id": "t3_1xrofua",
-          "title": "I made a Windows app where the snow actually piles up on your windows – and falls off when you drag them",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xrofua/i_made_a_windows_app_where_the_snow_actually/",
-          "author": "Lol99-Meier",
-          "published": "2026-11-09T10:38:20+00:00",
-          "excerpt": "Hi! I wanted my desktop to feel like looking out of a window during a snowfall – calm and cozy. The snow apps I found looked like flat white dots, so I built my own (with a lot of help from Claude Code). What it does: - Snow with real depth: big soft flakes up close, tiny ones f…"
+          "id": "t3_1xwo1ma",
+          "title": "I've been building an app that lets you learn languages while playing video games, I'd love some feedback!",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xwo1ma/ive_been_building_an_app_that_lets_you_learn/",
+          "author": "Airborne_0",
+          "published": "2026-11-15T06:06:37+00:00",
+          "excerpt": "I've been working on a project called Lexicart , and I'm getting to the point where I'd like to start gathering feedback from people outside my own development process. The idea is simple: what if you could play games in another language and have a language-learning companion ru…"
         },
         {
           "id": "t3_1xw0y34",
@@ -148,6 +132,14 @@
           "excerpt": "Every year I see \"30% off\" badges on SSDs and hard drives, and every year I wonder: 30% off what? So I built a tracker and checked. Numbers from amazon.com, as of November 14, 2026: 686 storage products checked (SSDs, hard drives, RAM, memory cards, new offers only) 511 of them…"
         },
         {
+          "id": "t3_1xs0hnf",
+          "title": "I built a tool that turns 3D garments into products shoppers can customize",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xs0hnf/i_built_a_tool_that_turns_3d_garments_into/",
+          "author": "Longjellyrun",
+          "published": "2026-11-09T19:04:15+00:00",
+          "excerpt": ""
+        },
+        {
           "id": "t3_1xv6l3f",
           "title": "My dog lived 18 years. I built her a tiny 3D memorial, and strangers have now lit 657,000 candles for 25,000 pets.",
           "url": "https://www.reddit.com/r/SideProject/comments/1xv6l3f/my_dog_lived_18_years_i_built_her_a_tiny_3d/",
@@ -156,12 +148,12 @@
           "excerpt": "Solo dev from New Zealand here. My dog Bella lived to 18. When she died I wanted something quieter than a social media post, so I built a small 3D memorial hall you can walk through in the browser. Find a spot on the wall, put up a photo, light a candle. I shared it once. Less t…"
         },
         {
-          "id": "t3_1xr9flw",
-          "title": "I built a streaming app that lets you jump to scenes just by describing them",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xr9flw/i_built_a_streaming_app_that_lets_you_jump_to/",
-          "author": "aytoz21",
-          "published": "2026-11-08T21:18:51+00:00",
-          "excerpt": "I built Navigator , a free and open-source streaming app for desktop and web that lets you navigate movies and shows using natural language. It's a client for Stremio, a media center app, so you can use your existing account and addons (which provide the streaming sources). For…"
+          "id": "t3_1xw2rw9",
+          "title": "I built an iPhone app where you roll the dice and land on a music radio station somewhere on Earth",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xw2rw9/i_built_an_iphone_app_where_you_roll_the_dice_and/",
+          "author": "Own-Bottle558",
+          "published": "2026-11-14T13:45:45+00:00",
+          "excerpt": "I go for a walk every night, and that's when I dig for new music. Mostly bands, and honestly I listen to everything from classical to hard rock and metal lol. These days every app has an algorithm that keeps recommending music that sounds like what I already like, and when I wan…"
         },
         {
           "id": "t3_1xtkxnu",
@@ -180,20 +172,12 @@
           "excerpt": "I was about to give up on this mobile app I spent so much time building, but literally 2 minutes after deciding to switch to another project, I got the sale notification on my phone! I haven’t experienced this kind of joy in years… Context for the curious: This $19 sale is the a…"
         },
         {
-          "id": "t3_1xw2rw9",
-          "title": "I built an iPhone app where you roll the dice and land on a music radio station somewhere on Earth",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xw2rw9/i_built_an_iphone_app_where_you_roll_the_dice_and/",
-          "author": "Own-Bottle558",
-          "published": "2026-11-14T13:45:45+00:00",
-          "excerpt": "I go for a walk every night, and that's when I dig for new music. Mostly bands, and honestly I listen to everything from classical to hard rock and metal lol. These days every app has an algorithm that keeps recommending music that sounds like what I already like, and when I wan…"
-        },
-        {
-          "id": "t3_1xw9nsb",
-          "title": "Title Shot - an mma career game",
-          "url": "https://www.reddit.com/r/SideProject/comments/1xw9nsb/title_shot_an_mma_career_game/",
-          "author": "mudido",
-          "published": "2026-11-14T18:33:04+00:00",
-          "excerpt": "me and a buddy made a free mma game. take one fighter from his first amateur fight to the belt. iOS: https://apps.apple.com/app/id6828530380?pt=127780022&ct=reddit_sideproject_nov26&mt=8 Android: https://play.google.com/store/apps/details?id=vibalyze.mma&referrer=utm_source%3Dre…"
+          "id": "t3_1xwwwig",
+          "title": "A quick tour of Side B, the cassette player widget I made that plays your Spotify (or any music app) on tape",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xwwwig/a_quick_tour_of_side_b_the_cassette_player_widget/",
+          "author": "Dinoster",
+          "published": "2026-11-15T14:30:43+00:00",
+          "excerpt": "Hello all! Hope it's ok to post here about this. For the last few months I’ve been building Side B . Side B is a home screen widget, not an app you have to open: a pocket cassette player that’s always on your screen . Your music is right there all day, no jumping through hoops t…"
         },
         {
           "id": "t3_1xv3f44",
@@ -210,6 +194,22 @@
           "author": "rarale",
           "published": "2026-11-13T07:24:25+00:00",
           "excerpt": "I'm mainly a software engineer, was a UX/UI designer and know about animation, so I combined all of my skills and redesign my portfolio. I hope you like it. About the design, since I love Tron Legacy movie, the lines and the grid were inspired from this intro https://youtu.be/bx…"
+        },
+        {
+          "id": "t3_1xw9nsb",
+          "title": "Title Shot - an mma career game",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xw9nsb/title_shot_an_mma_career_game/",
+          "author": "mudido",
+          "published": "2026-11-14T18:33:04+00:00",
+          "excerpt": "me and a buddy made a free mma game. take one fighter from his first amateur fight to the belt. iOS: https://apps.apple.com/app/id6828530380?pt=127780022&ct=reddit_sideproject_nov26&mt=8 Android: https://play.google.com/store/apps/details?id=vibalyze.mma&referrer=utm_source%3Dre…"
+        },
+        {
+          "id": "t3_1xtc951",
+          "title": "＄700 in 70 days!",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xtc951/700_in_70_days/",
+          "author": "Jazzlike-Swing-6198",
+          "published": "2026-11-11T08:10:42+00:00",
+          "excerpt": "Hello, I know it's not much, but I am thankful for every cent of it For context, on Sep 2nd, I made my first ever public post about my app, in this very subreddit . At that point, I had 0 sales, and only a hope + a dream of ever earning a dollar from my work. Now I have over 750…"
         }
       ]
     },
@@ -217,7 +217,7 @@
       "sub": "startups",
       "group": "build",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -238,6 +238,14 @@
           "excerpt": "I'm a startup cfo and having worked with good and bad startups, my observation is that you only need one thing to convince a VC to invest in your company: proven demand or a proven team. Your job is to give VCs evidence that you have a high probability of making them a lot of mo…"
         },
         {
+          "id": "t3_1xwh1qw",
+          "title": "If your only reason for a startup is AI, you’ll likely fail - I will not promote",
+          "url": "https://www.reddit.com/r/startups/comments/1xwh1qw/if_your_only_reason_for_a_startup_is_ai_youll/",
+          "author": "rt2828",
+          "published": "2026-11-14T23:56:50+00:00",
+          "excerpt": "We are past the point where having AI as the starting point of your idea is enough to build a new business sufficient to exit. Some of that might have been possible, but not any more. Instead, you need to have other differentiation(s) which AI can augment or accelerate. This is…"
+        },
+        {
           "id": "t3_1xs2wdm",
           "title": "i will not promote: 80 users no one paying, what am i doing wrong",
           "url": "https://www.reddit.com/r/startups/comments/1xs2wdm/i_will_not_promote_80_users_no_one_paying_what_am/",
@@ -254,12 +262,12 @@
           "excerpt": "Throwaway for obvious reasons. I'm looking for some perspective from people who’ve been through something like this. I’m one of the co-founders of a seed stage company with low 7 figure ARR, and I’ve made the call to step away. My co-founder and I just don’t see eye to eye anymo…"
         },
         {
-          "id": "t3_1xrefm8",
-          "title": "Feeling increasingly lonely and isolated as our company succeeds (i will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1xrefm8/feeling_increasingly_lonely_and_isolated_as_our/",
-          "author": "jayebird111",
-          "published": "2026-11-09T01:08:22+00:00",
-          "excerpt": "Hey look, a post that isn't looking for feedback or promo :) I never really intended to start a startup. My co-founder and I just started working together because it was fun and we wanted to do something socially impactful. We hopped from thing to thing until one of them worked…"
+          "id": "t3_1xw5fzy",
+          "title": "Why is it not frequently mentioned that ISOs are not a full value part of TC? (I will not promote)",
+          "url": "https://www.reddit.com/r/startups/comments/1xw5fzy/why_is_it_not_frequently_mentioned_that_isos_are/",
+          "author": "gamesuxfixit",
+          "published": "2026-11-14T15:42:27+00:00",
+          "excerpt": "I've recently gotten an offer from a series B startup (500k \"TC\", as claimed by the recruiter) but the compensation is (simplified numbers) 300k cash and 200k ISOs/year. These ISOs are based on the value of the share in the most recent valuation. However, based off the strike pr…"
         },
         {
           "id": "t3_1xt4ob3",
@@ -278,20 +286,20 @@
           "excerpt": "I’m thinking about how product market fit involves understanding the customer’s problems deeply, and that sounds like what consultant are experts in. If the product is shaped by the customer’s problems, then why aren’t consultants always better at being entrepreneurs? I know it’…"
         },
         {
-          "id": "t3_1xw5fzy",
-          "title": "Why is it not frequently mentioned that ISOs are not a full value part of TC? (I will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1xw5fzy/why_is_it_not_frequently_mentioned_that_isos_are/",
-          "author": "gamesuxfixit",
-          "published": "2026-11-14T15:42:27+00:00",
-          "excerpt": "I've recently gotten an offer from a series B startup (500k \"TC\", as claimed by the recruiter) but the compensation is (simplified numbers) 300k cash and 200k ISOs/year. These ISOs are based on the value of the share in the most recent valuation. However, based off the strike pr…"
+          "id": "t3_1xwp6so",
+          "title": "[i will not promote] How do you validate a B2B startup idea when your potential customers are researchers who are hard to reach?",
+          "url": "https://www.reddit.com/r/startups/comments/1xwp6so/i_will_not_promote_how_do_you_validate_a_b2b/",
+          "author": "Rude-Obligation-5655",
+          "published": "2026-11-15T07:14:54+00:00",
+          "excerpt": "I'm currently in the early idea validation stage of a startup, and I'm struggling to figure out what my next step should be. The idea is to build a platform that collects real-world audio and video data through contributors using wearable devices (such as smart glasses). The goa…"
         },
         {
-          "id": "t3_1xwh1qw",
-          "title": "If your only reason for a startup is AI, you’ll likely fail - I will not promote",
-          "url": "https://www.reddit.com/r/startups/comments/1xwh1qw/if_your_only_reason_for_a_startup_is_ai_youll/",
-          "author": "rt2828",
-          "published": "2026-11-14T23:56:50+00:00",
-          "excerpt": "We are past the point where having AI as the starting point of your idea is enough to build a new business sufficient to exit. Some of that might have been possible, but not any more. Instead, you need to have other differentiation(s) which AI can augment or accelerate. This is…"
+          "id": "t3_1xwuw30",
+          "title": "We replayed two years of our own ad spend. The weeks we should have cut were visible two weeks in (i will not promote)",
+          "url": "https://www.reddit.com/r/startups/comments/1xwuw30/we_replayed_two_years_of_our_own_ad_spend_the/",
+          "author": "kshmrmusiczhu3",
+          "published": "2026-11-15T12:59:28+00:00",
+          "excerpt": "We've shipped 15+ apps and run ads for them on Meta, TikTok, Google and Apple. For a long time we judged campaigns in the ad dashboards, and it never quite matched the money that came in. So this autumn we went back through two years of our own data, week by week, and made a kee…"
         },
         {
           "id": "t3_1xrq6td",
@@ -302,14 +310,6 @@
           "excerpt": "Naturally my family always try and pushback on my entrepreneur pursuits and go ‘well what about all the failed ones’ I have the self belief one day it’ll work out. My brother is like at some point you need to give up if it’s not working. I always push back with something like ho…"
         },
         {
-          "id": "t3_1xscsst",
-          "title": "Hit 14 signups on my website that i made to showcase my idea/vision and I do not know what to do next. (i will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1xscsst/hit_14_signups_on_my_website_that_i_made_to/",
-          "author": "vinayak_gupta24",
-          "published": "2026-11-10T03:44:55+00:00",
-          "excerpt": "In March/April I made my website using claude/chatgpt in perplexity which was meant to showcase my idea/vision for my startup idea that I had. At the very end of the website, I left a waitlist signup form for people to show interest in my idea. Since then, i have done no marketi…"
-        },
-        {
           "id": "t3_1xw8azs",
           "title": "how do you come up with and develop a hardware company? (i will not promote)",
           "url": "https://www.reddit.com/r/startups/comments/1xw8azs/how_do_you_come_up_with_and_develop_a_hardware/",
@@ -318,20 +318,20 @@
           "excerpt": "How do founders who start deep tech companies or hardware companies figure out if their ideas are plausible? And how do they get funding if their ideas are somewhat plausible? Is a startup pretty much just getting a group of people together to dedicate all of their time to see i…"
         },
         {
-          "id": "t3_1xrl3cx",
-          "title": "USA , UK , Canada , India , Germany , France and more....... ( I will not promote )",
-          "url": "https://www.reddit.com/r/startups/comments/1xrl3cx/usa_uk_canada_india_germany_france_and_more_i/",
-          "author": "Bills_08",
-          "published": "2026-11-09T07:07:07+00:00",
-          "excerpt": "Is the SaaS model market still alive and kicking in going 2026 and Coming 2027 in the age of Artificial intelligence systems and agents ? Everyone with nowadays with a free or paid AI agent can write out a code or make an app or a website in days. Startups from your home or plac…"
-        },
-        {
           "id": "t3_1xw3bof",
           "title": "How do you price your product? (I will not promote)",
           "url": "https://www.reddit.com/r/startups/comments/1xw3bof/how_do_you_price_your_product_i_will_not_promote/",
           "author": "saj213",
           "published": "2026-11-14T14:11:00+00:00",
           "excerpt": "So looking to build my first startup here. How do you know how to price your product? Let’s say you calculate all of your non-negotiable costs, how do you then calculate how much to charge customers/clients? Does it depend on the type of product you’re offering? In my case, it w…"
+        },
+        {
+          "id": "t3_1xscsst",
+          "title": "Hit 14 signups on my website that i made to showcase my idea/vision and I do not know what to do next. (i will not promote)",
+          "url": "https://www.reddit.com/r/startups/comments/1xscsst/hit_14_signups_on_my_website_that_i_made_to/",
+          "author": "vinayak_gupta24",
+          "published": "2026-11-10T03:44:55+00:00",
+          "excerpt": "In March/April I made my website using claude/chatgpt in perplexity which was meant to showcase my idea/vision for my startup idea that I had. At the very end of the website, I left a waitlist signup form for people to show interest in my idea. Since then, i have done no marketi…"
         },
         {
           "id": "t3_1xtxvf6",
@@ -358,12 +358,20 @@
           "excerpt": "Does anyone have any book recommendations for entrepreneurship or startup? I’m joining a startup as a PM and I’d love to better understand business and see how I can bring ideas to help further the company beyond just my role. Does anyone have any book recommendations for entrep…"
         },
         {
-          "id": "t3_1xr8ejk",
-          "title": "Strategic advisors and advisory shares (I will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1xr8ejk/strategic_advisors_and_advisory_shares_i_will_not/",
-          "author": "cookieguggleman",
-          "published": "2026-11-08T20:34:46+00:00",
-          "excerpt": "Hi all. I’m not in the tech world, building a hotel, but hoping to get some insight from the group here. We are going to start fundraising soon, but we need to build out our team a bit, probably one or two more people with hospitality and operating experience. I would love to he…"
+          "id": "t3_1xviusd",
+          "title": "Imposter syndrome. (I will not promote)",
+          "url": "https://www.reddit.com/r/startups/comments/1xviusd/imposter_syndrome_i_will_not_promote/",
+          "author": "",
+          "published": "2026-11-13T20:31:46+00:00",
+          "excerpt": "I’m 38 years old and have moderate experience as part of the leadership teams over several companies. I still however, struggle with imposter syndrome when it comes to launching my own projects. This has been responsible for several completed mvps being abandoned throughout the…"
+        },
+        {
+          "id": "t3_1xv7dxp",
+          "title": "Built the MVP, deck is locked, outbound is running, how do you actually structure your downtime while fundraising? (I will not promote)",
+          "url": "https://www.reddit.com/r/startups/comments/1xv7dxp/built_the_mvp_deck_is_locked_outbound_is_running/",
+          "author": "AlmightyBob_",
+          "published": "2026-11-13T13:06:05+00:00",
+          "excerpt": "Hey startups, Looking for some blunt operational advice from founders who have been through the pre-seed fundraising phase. I’ve built our MVP, locked down the pitch deck and am running disciplined daily outbound to target investors and incubators/accelerators. Because that part…"
         },
         {
           "id": "t3_1xumcfe",
@@ -390,12 +398,12 @@
           "excerpt": "I’m 5 weeks into my startup with a ready MVP, and so far I’ve received mostly positive feedback from potential clients, but most of them are backing off because they want to see the product in a more “mature” form. Out of 20 discussions I’ve had, only 2 people agreed to a pilot,…"
         },
         {
-          "id": "t3_1xviusd",
-          "title": "Imposter syndrome. (I will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1xviusd/imposter_syndrome_i_will_not_promote/",
-          "author": "",
-          "published": "2026-11-13T20:31:46+00:00",
-          "excerpt": "I’m 38 years old and have moderate experience as part of the leadership teams over several companies. I still however, struggle with imposter syndrome when it comes to launching my own projects. This has been responsible for several completed mvps being abandoned throughout the…"
+          "id": "t3_1xxgl0r",
+          "title": "Building software for an industry you know absolutely nothing about (I will not promote)",
+          "url": "https://www.reddit.com/r/startups/comments/1xxgl0r/building_software_for_an_industry_you_know/",
+          "author": "Duckduckblur",
+          "published": "2026-11-16T04:53:21+00:00",
+          "excerpt": "I have 5 YOE in software engineering since graduation, and I’m currently working on a B2B project with my cofounder. I understand the mid-to-high-level business model, revenue streams, and logic behind the product, and I find it genuinely promising. We have customers lining up.…"
         },
         {
           "id": "t3_1xt0fvc",
@@ -412,14 +420,6 @@
           "author": "Odd-Aside456",
           "published": "2026-11-10T05:51:43+00:00",
           "excerpt": "I've heard that starting a business targeting a niche audience can make marketing easier, but I'm struggling to figure out how to actually reach that audience. I'm building a product for people who have served LDS missions. It's essentially a web-based customization tool for a p…"
-        },
-        {
-          "id": "t3_1xv7dxp",
-          "title": "Built the MVP, deck is locked, outbound is running, how do you actually structure your downtime while fundraising? (I will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1xv7dxp/built_the_mvp_deck_is_locked_outbound_is_running/",
-          "author": "AlmightyBob_",
-          "published": "2026-11-13T13:06:05+00:00",
-          "excerpt": "Hey startups, Looking for some blunt operational advice from founders who have been through the pre-seed fundraising phase. I’ve built our MVP, locked down the pitch deck and am running disciplined daily outbound to target investors and incubators/accelerators. Because that part…"
         }
       ]
     },
@@ -427,7 +427,7 @@
       "sub": "SaaS",
       "group": "build",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -456,36 +456,12 @@
           "excerpt": "I was about to give up on this app I spent so much time building, but literally 2 minutes after deciding to switch to another project, I got the sale notification on my phone! I haven’t experienced this kind of joy in years… Context for the curious: This $19 sale is the annual w…"
         },
         {
-          "id": "t3_1xr4nwj",
-          "title": "r/SaaS is bots talking to bots. I posted my real MRR got called a spammer.",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xr4nwj/rsaas_is_bots_talking_to_bots_i_posted_my_real/",
-          "author": "life-is-an-adventure",
-          "published": "2026-11-08T18:01:40+00:00",
-          "excerpt": "Wtf. I just spent an hour writing my ACTUAL story on getting to $18K MRR on this subreddit (it took me 2.5 years, mind you). Instead of engaging, people downvoted and called me a spammer. Wtf is wrong with this subreddit? This used to be a community you could genuinely engage in."
-        },
-        {
           "id": "t3_1xv12gh",
           "title": "My friend wants to shut down his SaaS, but he has one lifetime subscriber. What happens now?",
           "url": "https://www.reddit.com/r/SaaS/comments/1xv12gh/my_friend_wants_to_shut_down_his_saas_but_he_has/",
           "author": "infolily",
           "published": "2026-11-13T06:58:39+00:00",
           "excerpt": "A friend of mine launched a SaaS about a year ago. After a year of building, fixing bugs, and paying for servers, he has managed to get exactly ONE paying customer. And guess what? It's a lifetime subscriber . 💀 The SaaS isn't growing, it's making no new revenue, and the monthl…"
-        },
-        {
-          "id": "t3_1xtrbcd",
-          "title": "Don't fall for the \"how I hit $10k MRR\" posts here",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xtrbcd/dont_fall_for_the_how_i_hit_10k_mrr_posts_here/",
-          "author": "milo333",
-          "published": "2026-11-11T19:34:43+00:00",
-          "excerpt": "Lately there's been a wave of posts here with the same format. Someone shares how they got to $1k, $2k, sometimes $10k MRR. There's a short backstory, a few lessons learned, and a nice round number. Then you look at what the SaaS actually does, and it's almost always the same th…"
-        },
-        {
-          "id": "t3_1xv12z3",
-          "title": "When you wake up and see this 😊",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xv12z3/when_you_wake_up_and_see_this/",
-          "author": "UnderstandingDry1256",
-          "published": "2026-11-13T06:59:28+00:00",
-          "excerpt": ""
         },
         {
           "id": "t3_1xvl72o",
@@ -496,20 +472,28 @@
           "excerpt": ""
         },
         {
+          "id": "t3_1xv12z3",
+          "title": "When you wake up and see this 😊",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xv12z3/when_you_wake_up_and_see_this/",
+          "author": "UnderstandingDry1256",
+          "published": "2026-11-13T06:59:28+00:00",
+          "excerpt": ""
+        },
+        {
+          "id": "t3_1xtrbcd",
+          "title": "Don't fall for the \"how I hit $10k MRR\" posts here",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xtrbcd/dont_fall_for_the_how_i_hit_10k_mrr_posts_here/",
+          "author": "milo333",
+          "published": "2026-11-11T19:34:43+00:00",
+          "excerpt": "Lately there's been a wave of posts here with the same format. Someone shares how they got to $1k, $2k, sometimes $10k MRR. There's a short backstory, a few lessons learned, and a nice round number. Then you look at what the SaaS actually does, and it's almost always the same th…"
+        },
+        {
           "id": "t3_1xumdzy",
           "title": "What’s left of SaaS? We launched last week after years of bootstrapping. This week Anthropic moved into our space.",
           "url": "https://www.reddit.com/r/SaaS/comments/1xumdzy/whats_left_of_saas_we_launched_last_week_after/",
           "author": "Glittering_Guess2741",
           "published": "2026-11-12T19:36:10+00:00",
           "excerpt": "I’m one of the builders of Stitch.ai . We’re a bootstrapped team, and last week we finally launched after spending years building an all-in-one workspace: email, calendar, tasks, notes, contacts, files, sheets, slides, boards, and forms, with an AI assistant that works across it…"
-        },
-        {
-          "id": "t3_1xs8r3u",
-          "title": "I spent $6,000 and 7 months building an app. I have 4 paying customers. And somehow, I've never been more excited.",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xs8r3u/i_spent_6000_and_7_months_building_an_app_i_have/",
-          "author": "EmbarrassedRepair533",
-          "published": "2026-11-10T00:29:42+00:00",
-          "excerpt": "7 months. $6,000. Hundreds of bugs. Countless redesigns. And 4 paying customers who have no idea how much they mean to me. Here's the crazy part. All 4 subscribed when my app looked like absolute vibe-coded garbage, and they came from a $100 Meta ad campaign with a single static…"
         },
         {
           "id": "t3_1xvdxwo",
@@ -520,12 +504,12 @@
           "excerpt": "I have an event-based b2c SaaS, freemium model. A user bought one month of Pro last night ($9), used it for three hours using the pro features for their event, then 10 minutes later emailed me that they bought Pro accidentally and would like a refund. Lol, what? Like you acciden…"
         },
         {
-          "id": "t3_1xr9n44",
-          "title": "VC investor gets 11.6x return, complains online",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xr9n44/vc_investor_gets_116x_return_complains_online/",
-          "author": "jhylee",
-          "published": "2026-11-08T21:27:53+00:00",
-          "excerpt": "This investor got an 11.6x return and was unhappy, saying it barely moved the needle for him Moments like this reaffirm how VC funds need home runs, not base hits What feels like a huge (life-changing, even) win for you as a founder can still disappoint them Moreover, VCs can ta…"
+          "id": "t3_1xs8r3u",
+          "title": "I spent $6,000 and 7 months building an app. I have 4 paying customers. And somehow, I've never been more excited.",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xs8r3u/i_spent_6000_and_7_months_building_an_app_i_have/",
+          "author": "EmbarrassedRepair533",
+          "published": "2026-11-10T00:29:42+00:00",
+          "excerpt": "7 months. $6,000. Hundreds of bugs. Countless redesigns. And 4 paying customers who have no idea how much they mean to me. Here's the crazy part. All 4 subscribed when my app looked like absolute vibe-coded garbage, and they came from a $100 Meta ad campaign with a single static…"
         },
         {
           "id": "t3_1xujbix",
@@ -544,12 +528,28 @@
           "excerpt": "I started building my SaaS in September 2025, and I thought I'd share some real numbers and what I've learned so far. First, some context: this is a side hustle, not my full-time job. I have a regular job, and nowadays I probably spend around 2 hours per week maintaining and imp…"
         },
         {
-          "id": "t3_1xr1l28",
-          "title": "My story reaching $18.2K MRR with Glitter AI (a Scribe alternative)",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xr1l28/my_story_reaching_182k_mrr_with_glitter_ai_a/",
-          "author": "life-is-an-adventure",
-          "published": "2026-11-08T15:54:28+00:00",
-          "excerpt": "Hey folks, quick update about my startup, Glitter AI. First, a word of thank you - I launched on this subreddit in May of 2024 . I wrote openly about being both excited to launch - and scared . That's because I went AGAINST common advice, and built for over 6 months before going…"
+          "id": "t3_1xx7248",
+          "title": "I got 487$ MRR in 3 days with zero ads. Here’s the exact distribution process I used",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xx7248/i_got_487_mrr_in_3_days_with_zero_ads_heres_the/",
+          "author": "Ill-Cardiologist1346",
+          "published": "2026-11-15T21:18:42+00:00",
+          "excerpt": "A few weeks ago I launched a product for accountant, to get easier the info of clients. No audience, no ad budget. no knowledge about accountant or similar arguments. Here’s what actually i did to get this numbers (487 are low, but guys in 3 days is crazy i think): 1. Where I po…"
+        },
+        {
+          "id": "t3_1xwat1t",
+          "title": "Extremely difficult to make Solo Eng founders understand how growth works.",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xwat1t/extremely_difficult_to_make_solo_eng_founders/",
+          "author": "figuring___out",
+          "published": "2026-11-14T19:19:24+00:00",
+          "excerpt": "Consulted 6 early stage (pre-seed & seed kinda startups) and some key observations and patterns seen in Young AI founders (young as in founders from eng orgs, with no idea about what is growth, no idea about how startups work, what is 0-1 , what is PMF etc) Observations : Solo E…"
+        },
+        {
+          "id": "t3_1xwqs8a",
+          "title": "hello guys !",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xwqs8a/hello_guys/",
+          "author": "Money-University9539",
+          "published": "2026-11-15T08:55:23+00:00",
+          "excerpt": "I’m building my first SaaS, but I have absolutely no experience with marketing or promoting a product. I currently have zero users and no audience. For those who’ve been through this journey: How did you get your first 10 users? Which platforms worked best for you? How can I mar…"
         },
         {
           "id": "t3_1xva28b",
@@ -568,20 +568,20 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xv3of1",
-          "title": "Anyone else find themselves constantly building app after app?",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xv3of1/anyone_else_find_themselves_constantly_building/",
-          "author": "Ok-East9349",
-          "published": "2026-11-13T09:42:51+00:00",
-          "excerpt": "I've been a developer for forever and AI has turned me straight vampiric, I stay up every night, fixing, tinkering, experimenting in what feels like a never-ending self-recycling workflow. I was a corporate developer before all this and always obsessed over coding, still do. Now…"
-        },
-        {
           "id": "t3_1xvuox7",
           "title": "Most vibe-coded websites just look the same",
           "url": "https://www.reddit.com/r/SaaS/comments/1xvuox7/most_vibecoded_websites_just_look_the_same/",
           "author": "Frosty_Ad2682",
           "published": "2026-11-14T05:51:01+00:00",
           "excerpt": "I'm not talking about the design. I'm talking about the whole thing. Same hero: Build / Manage / Grow your [thing] faster Same 3 features with checkmarks Same pricing: $19 / $49 / $99 Same For teams of all sizes Change the logo and the color, you can't tell whose site it is. Vib…"
+        },
+        {
+          "id": "t3_1xv3of1",
+          "title": "Anyone else find themselves constantly building app after app?",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xv3of1/anyone_else_find_themselves_constantly_building/",
+          "author": "Ok-East9349",
+          "published": "2026-11-13T09:42:51+00:00",
+          "excerpt": "I've been a developer for forever and AI has turned me straight vampiric, I stay up every night, fixing, tinkering, experimenting in what feels like a never-ending self-recycling workflow. I was a corporate developer before all this and always obsessed over coding, still do. Now…"
         },
         {
           "id": "t3_1xsemam",
@@ -600,12 +600,12 @@
           "excerpt": "I saw how some restaurants now watch every table in real time: green means free, red means customers are seated. The part that caught my attention is that it can run on the security cameras they already have. I built my own version solo for the Meta Global AI Developer Hackathon…"
         },
         {
-          "id": "t3_1xwat1t",
-          "title": "Extremely difficult to make Solo Eng founders understand how growth works.",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xwat1t/extremely_difficult_to_make_solo_eng_founders/",
-          "author": "figuring___out",
-          "published": "2026-11-14T19:19:24+00:00",
-          "excerpt": "Consulted 6 early stage (pre-seed & seed kinda startups) and some key observations and patterns seen in Young AI founders (young as in founders from eng orgs, with no idea about what is growth, no idea about how startups work, what is 0-1 , what is PMF etc) Observations : Solo E…"
+          "id": "t3_1xxlfst",
+          "title": "When you spend 8 months developing an app just to discover that Google expects you to have 12 friends.",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xxlfst/when_you_spend_8_months_developing_an_app_just_to/",
+          "author": "Kaptio",
+          "published": "2026-11-16T09:51:02+00:00",
+          "excerpt": ""
         },
         {
           "id": "t3_1xszget",
@@ -624,12 +624,12 @@
           "excerpt": "I’m a solo founder with a B2B SaaS that’s live and working but has almost no users. I launched on Product Hunt and finished around #369, and I don’t have an audience or an ad budget. For founders who’ve been here: which channel got you your first users, and what was a waste of t…"
         },
         {
-          "id": "t3_1xqzji3",
-          "title": "Launched our SaaS on Oct 21. 18 days in: 11 paid subscriptions and the lessons that surprised me",
-          "url": "https://www.reddit.com/r/SaaS/comments/1xqzji3/launched_our_saas_on_oct_21_18_days_in_11_paid/",
-          "author": "IncreaseForeign7821",
-          "published": "2026-11-08T14:22:19+00:00",
-          "excerpt": "Quick context: we're a team of 6 from Almaty, Kazakhstan, building a tool that turns a photo into a print-ready 3D model for home 3D printers. Self-funded, about $2.7k in so far. Payments went live on October 21. Where we are after 18 days: - 11 paid subscriptions (not counting…"
+          "id": "t3_1xwws7h",
+          "title": "Finally hit 10K installs on Google Play! 🚀",
+          "url": "https://www.reddit.com/r/SaaS/comments/1xwws7h/finally_hit_10k_installs_on_google_play/",
+          "author": "SuspiciousSoftware74",
+          "published": "2026-11-15T14:25:32+00:00",
+          "excerpt": "&#x200B; Took way longer than I expected, but my app finally crossed 10,000 installs on the Play Store! How did I get there? Honestly, my biggest advice is to experiment with ads. A huge chunk of my users came from Google Ads. There's no magic formula, just a lot of trial and er…"
         }
       ]
     },
@@ -637,7 +637,7 @@
       "sub": "indiehackers",
       "group": "build",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -666,14 +666,6 @@
           "excerpt": "I’m looking to start turning over into paid ads/traffic for my app Gamified Lives . I’ve been pure organic for the 5 months I’ve been live, I learned lots and I’ve gotten tons of great feedback which got me to the point I’m at now. Early on I had a super high churn rate which wa…"
         },
         {
-          "id": "t3_1xrxkjr",
-          "title": "Is lurking for months before posting actually worth it?",
-          "url": "https://www.reddit.com/r/indiehackers/comments/1xrxkjr/is_lurking_for_months_before_posting_actually/",
-          "author": "Competitive_Tune_590",
-          "published": "2026-11-09T17:17:13+00:00",
-          "excerpt": "The standard advice in every founder community is the same. Pick a subreddit, lurk for a long time, build up karma, then start posting. It sounds careful, but it skips the one thing you need to find out. Reading tells you what the room talks about. It does not tell you whether t…"
-        },
-        {
           "id": "t3_1xuid2t",
           "title": "Who the hell will pay for indie products when building them is so easy?",
           "url": "https://www.reddit.com/r/indiehackers/comments/1xuid2t/who_the_hell_will_pay_for_indie_products_when/",
@@ -682,28 +674,12 @@
           "excerpt": "Most indie hackers I know have more apps than customers, and I have more domains and apps than I have customers. While I have had some customers at various times over the years, it's so hard to actually get someone to convert. I have six apps and a seventh in the making. They're…"
         },
         {
-          "id": "t3_1xr4o0f",
-          "title": "I was scared nobody would submit to my free launch directory. It's been fully booked 26 days in a row.",
-          "url": "https://www.reddit.com/r/indiehackers/comments/1xr4o0f/i_was_scared_nobody_would_submit_to_my_free/",
-          "author": "Majestic_Maybe6605",
-          "published": "2026-11-08T18:01:49+00:00",
-          "excerpt": "When I launched my launch directory, I was scared nobody would submit. Day one: 83 visitors, 17 submissions. Now it's been fully booked 26 days in a row. 8 launches a day. Last 30 days: 253 launches submitted 2,607 visitors 737 clicks out to the products It's called DanielLaunch…"
-        },
-        {
-          "id": "t3_1xt4lfo",
-          "title": "Oxford Engineering student here: I built an ESAT speed game with five lives and a TMUA mock exam site",
-          "url": "https://www.reddit.com/r/indiehackers/comments/1xt4lfo/oxford_engineering_student_here_i_built_an_esat/",
-          "author": "Waldenhaochen",
-          "published": "2026-11-11T01:18:40+00:00",
-          "excerpt": "I study Engineering at Oxford and built two tools for students preparing for UK university admissions tests. They take two different approaches to the same problem: how do you go from knowing the material to using it under time pressure? Chick Run ESAT has a five-heart race mode…"
-        },
-        {
-          "id": "t3_1xs5q6n",
-          "title": "Pre-revenue founders: what evidence is missing from this pitch-deck slide?",
-          "url": "https://www.reddit.com/r/indiehackers/comments/1xs5q6n/prerevenue_founders_what_evidence_is_missing_from/",
-          "author": "cicisherry3",
-          "published": "2026-11-09T22:23:14+00:00",
-          "excerpt": "I make editable PowerPoint templates at Evolune Digital Studio. I’m testing a pre-revenue slide for AI and SaaS founders who have customer conversations or pilots but no meaningful revenue yet. The example uses fictional data. The idea is to show what customers have actually don…"
+          "id": "t3_1xrxkjr",
+          "title": "Is lurking for months before posting actually worth it?",
+          "url": "https://www.reddit.com/r/indiehackers/comments/1xrxkjr/is_lurking_for_months_before_posting_actually/",
+          "author": "Competitive_Tune_590",
+          "published": "2026-11-09T17:17:13+00:00",
+          "excerpt": "The standard advice in every founder community is the same. Pick a subreddit, lurk for a long time, build up karma, then start posting. It sounds careful, but it skips the one thing you need to find out. Reading tells you what the room talks about. It does not tell you whether t…"
         },
         {
           "id": "t3_1xw7skr",
@@ -714,12 +690,20 @@
           "excerpt": "A week ago I asked here about going from organic to paid. The advice was: small fixed budget, Apple Ads, exact match on competitor and category keywords, judge it on trials and not installs. So I did that. Here are the real numbers after 5 days. Setup: iOS habit tracker RPG, US…"
         },
         {
-          "id": "t3_1xs3cet",
-          "title": "I turned two of my demo projects into website templates, a café site and a business dashboard",
-          "url": "https://www.reddit.com/r/indiehackers/comments/1xs3cet/i_turned_two_of_my_demo_projects_into_website/",
-          "author": "Key_needmotion",
-          "published": "2026-11-09T20:50:27+00:00",
-          "excerpt": "I'm a web developer in South Africa. I built a few personal demo projects for my portfolio, and I've now packaged two of them as templates: - Bloom & Brew Café Website, $29: https://lethabo4.gumroad.com/l/vhykl - Karoo Business Operations Dashboard (HTML + Chart.js), $39: https:…"
+          "id": "t3_1xs5q6n",
+          "title": "Pre-revenue founders: what evidence is missing from this pitch-deck slide?",
+          "url": "https://www.reddit.com/r/indiehackers/comments/1xs5q6n/prerevenue_founders_what_evidence_is_missing_from/",
+          "author": "cicisherry3",
+          "published": "2026-11-09T22:23:14+00:00",
+          "excerpt": "I make editable PowerPoint templates at Evolune Digital Studio. I’m testing a pre-revenue slide for AI and SaaS founders who have customer conversations or pilots but no meaningful revenue yet. The example uses fictional data. The idea is to show what customers have actually don…"
+        },
+        {
+          "id": "t3_1xt4lfo",
+          "title": "Oxford Engineering student here: I built an ESAT speed game with five lives and a TMUA mock exam site",
+          "url": "https://www.reddit.com/r/indiehackers/comments/1xt4lfo/oxford_engineering_student_here_i_built_an_esat/",
+          "author": "Waldenhaochen",
+          "published": "2026-11-11T01:18:40+00:00",
+          "excerpt": "I study Engineering at Oxford and built two tools for students preparing for UK university admissions tests. They take two different approaches to the same problem: how do you go from knowing the material to using it under time pressure? Chick Run ESAT has a five-heart race mode…"
         },
         {
           "id": "t3_1xwd8go",
@@ -728,6 +712,14 @@
           "author": "ufodia",
           "published": "2026-11-14T21:02:47+00:00",
           "excerpt": "“Make this sound more professional” can change more than the tone. Original: “We may deliver up to 500 units.” Rewrite: “We will deliver at least 500 units.” The number stayed the same, but both the commitment and the limit changed. I made Fact Fuse to help review this kind of d…"
+        },
+        {
+          "id": "t3_1xs3cet",
+          "title": "I turned two of my demo projects into website templates, a café site and a business dashboard",
+          "url": "https://www.reddit.com/r/indiehackers/comments/1xs3cet/i_turned_two_of_my_demo_projects_into_website/",
+          "author": "Key_needmotion",
+          "published": "2026-11-09T20:50:27+00:00",
+          "excerpt": "I'm a web developer in South Africa. I built a few personal demo projects for my portfolio, and I've now packaged two of them as templates: - Bloom & Brew Café Website, $29: https://lethabo4.gumroad.com/l/vhykl - Karoo Business Operations Dashboard (HTML + Chart.js), $39: https:…"
         },
         {
           "id": "t3_1xw9ahx",
@@ -743,7 +735,7 @@
       "sub": "AppIdeas",
       "group": "ideas",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -772,6 +764,14 @@
           "excerpt": "Hi, I'm validating an idea before building further. No link, nothing to sign up for — just honest questions. The idea: only real, sourced works from museum collections, no AI-generated images. You browse by era or movement (Heian period, Tang dynasty, Bauhaus) with smaller tags…"
         },
         {
+          "id": "t3_1xtlerc",
+          "title": "An ai that gives me the cheapest supermarket",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xtlerc/an_ai_that_gives_me_the_cheapest_supermarket/",
+          "author": "Less-Ad-3467",
+          "published": "2026-11-11T15:57:59+00:00",
+          "excerpt": "Could someone make an ai that gives me the cheapest supermarket around me to buy from when I give it my shopping list ."
+        },
+        {
           "id": "t3_1xusv5r",
           "title": "A talent show app -but not really.",
           "url": "https://www.reddit.com/r/AppIdeas/comments/1xusv5r/a_talent_show_app_but_not_really/",
@@ -788,14 +788,6 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xtlerc",
-          "title": "An ai that gives me the cheapest supermarket",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xtlerc/an_ai_that_gives_me_the_cheapest_supermarket/",
-          "author": "Less-Ad-3467",
-          "published": "2026-11-11T15:57:59+00:00",
-          "excerpt": "Could someone make an ai that gives me the cheapest supermarket around me to buy from when I give it my shopping list ."
-        },
-        {
           "id": "t3_1xsmoyh",
           "title": "Should a fitness app serve regular users and gym owners in the same app? Or is that a recipe for a mess?",
           "url": "https://www.reddit.com/r/AppIdeas/comments/1xsmoyh/should_a_fitness_app_serve_regular_users_and_gym/",
@@ -804,36 +796,28 @@
           "excerpt": "Looking for opinions on a product design question I keep going back and forth on. Most fitness apps are built for individuals: track steps, log workouts, count calories. Most gym software is built for the owner: member lists, payments, renewals. They almost never connect. The id…"
         },
         {
-          "id": "t3_1xrgv6d",
-          "title": "A historical context app for media",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xrgv6d/a_historical_context_app_for_media/",
-          "author": "Ultinuc",
-          "published": "2026-11-09T03:10:46+00:00",
-          "excerpt": "Okay so let me explain. Let's say you want to watch an older movie. Maybe it's a classic, or just a movie that you were too young for when it came out. Hell, maybe you just want a refresher on what the cultural landscape was like even though you WERE there for it. I'm picturing…"
-        },
-        {
-          "id": "t3_1xrdyky",
-          "title": "Music Social Media",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xrdyky/music_social_media/",
-          "author": "Friendly-Plenty-9208",
-          "published": "2026-11-09T00:45:02+00:00",
-          "excerpt": "Hi fellows , I think I wanna build a social media app in which people can sing and upload music. But the initial idea is this and I want more innovative features in it and it should sound like a new one, does any one have any ideas and suggestions."
-        },
-        {
-          "id": "t3_1xr0m64",
-          "title": "Would you use an app that organizes aesthetics by civilization × era × style? (no AI content)🤯",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xr0m64/would_you_use_an_app_that_organizes_aesthetics_by/",
-          "author": "TradeTraditional5119",
-          "published": "2026-11-08T15:11:07+00:00",
-          "excerpt": "Hi everyone! I'm thinking about making an app for collecting aesthetics, such as Byzantine architecture, Art Deco 1920s, or Gothic interiors. You'd save images and videos, and browse them by civilization, era and style. Dark theme, no AI-generated content, no ads at first. I'd l…"
-        },
-        {
           "id": "t3_1xw9zyl",
           "title": "Is there an app that shows EVERY sports event near you – including the niche stuff?",
           "url": "https://www.reddit.com/r/AppIdeas/comments/1xw9zyl/is_there_an_app_that_shows_every_sports_event/",
           "author": "ComprehensiveAct6921",
           "published": "2026-11-14T18:46:41+00:00",
           "excerpt": "When I travel I like to catch whatever is on: non-league football, ice hockey, darts, horse or greyhound racing, boxing, field hockey… Right now I spend ages digging through club and federation websites. Does anyone know an app or site where you enter a place and dates and see a…"
+        },
+        {
+          "id": "t3_1xw69w7",
+          "title": "Would you use a health community like this?",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xw69w7/would_you_use_a_health_community_like_this/",
+          "author": "Round_Chipmunk_",
+          "published": "2026-11-14T16:17:07+00:00",
+          "excerpt": "I'm exploring an idea: a place to connect with people living with the same health condition , ask everyday questions, and share what helps. Think Reddit-style communities + an AI helper that explains health terms with reliable sources and helps you prepare questions for your doc…"
+        },
+        {
+          "id": "t3_1xvzetm",
+          "title": "Would a goal app that plans just one small step a day help you, or feel too limiting?",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xvzetm/would_a_goal_app_that_plans_just_one_small_step_a/",
+          "author": "Deep-Wheel8985",
+          "published": "2026-11-14T10:40:47+00:00",
+          "excerpt": "Every time I set a goal, I’d miss a few days and then not be able to restart. So the idea is this: you describe a goal, answer a few questions, and get a roadmap. Then each day you only see one clear next step, with a time estimate. After missed days the plan gets lighter instea…"
         },
         {
           "id": "t3_1xvlakf",
@@ -860,12 +844,20 @@
           "excerpt": "There are apps to scan products to determine healthiness, but why not make an app where we can choose which companies we wish to support or boycott. We can then scan the items we want to buy to see if they align with the companies we support. Our companies could be religious lea…"
         },
         {
-          "id": "t3_1xwk03k",
-          "title": "Building a random book picker",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xwk03k/building_a_random_book_picker/",
-          "author": "random-corp",
-          "published": "2026-11-15T02:24:50+00:00",
-          "excerpt": "What do you want in a random book picker?"
+          "id": "t3_1xx5w86",
+          "title": "I'm building a general knowledge learning app – I'd love some honest feedback!",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xx5w86/im_building_a_general_knowledge_learning_app_id/",
+          "author": "Odd_Machine_3756",
+          "published": "2026-11-15T20:30:10+00:00",
+          "excerpt": "Hey everyone! I'm 17 and have been working on my own app called Rabbly. It's still a work in progress, but I've just finished the first working prototype and now I'm trying to figure out whether the concept is actually useful to other people. The idea is to create a platform for…"
+        },
+        {
+          "id": "t3_1xwx2xn",
+          "title": "Je développe Get2gether, une application pour organiser ses événements entre amis. Je lance une première version spéciale Noël ! 🎄",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xwx2xn/je_développe_get2gether_une_application_pour/",
+          "author": "Human-Cook2377",
+          "published": "2026-11-15T14:38:30+00:00",
+          "excerpt": "Salut Reddit ! Je développe actuellement Get2gether , une application dont l'objectif est de simplifier l'organisation d'événements entre amis. Pour commencer, je lance le projet avec une première édition spéciale Noël : une expérience festive pour organiser facilement les fêtes…"
         },
         {
           "id": "t3_1xwe6iu",
@@ -876,28 +868,12 @@
           "excerpt": "I have way too many books from college and just old books that ive never read. So I built BookBound. It’s a map-based app where you list books you want to swap or sell, and you can see what other readers near you have. You find a book, message the person, and meet up locally. I’…"
         },
         {
-          "id": "t3_1xw69w7",
-          "title": "Would you use a health community like this?",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xw69w7/would_you_use_a_health_community_like_this/",
-          "author": "Round_Chipmunk_",
-          "published": "2026-11-14T16:17:07+00:00",
-          "excerpt": "I'm exploring an idea: a place to connect with people living with the same health condition , ask everyday questions, and share what helps. Think Reddit-style communities + an AI helper that explains health terms with reliable sources and helps you prepare questions for your doc…"
-        },
-        {
-          "id": "t3_1xw4o5c",
-          "title": "I keep losing 2+ hours to Reels without noticing. I’m building an app to fix it. Would it actually work on you?",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xw4o5c/i_keep_losing_2_hours_to_reels_without_noticing/",
-          "author": "DrGspot07",
-          "published": "2026-11-14T15:09:50+00:00",
-          "excerpt": "My screen time said 3h 12m on Instagram last week. I couldn’t name one thing I’d watched. Limits and timers never work for me because I swipe past them in two seconds. They show up after I’m already hooked. So I’m building an app that: 1. Adds friction before you open Reels/YouT…"
-        },
-        {
-          "id": "t3_1xvzetm",
-          "title": "Would a goal app that plans just one small step a day help you, or feel too limiting?",
-          "url": "https://www.reddit.com/r/AppIdeas/comments/1xvzetm/would_a_goal_app_that_plans_just_one_small_step_a/",
-          "author": "Deep-Wheel8985",
-          "published": "2026-11-14T10:40:47+00:00",
-          "excerpt": "Every time I set a goal, I’d miss a few days and then not be able to restart. So the idea is this: you describe a goal, answer a few questions, and get a roadmap. Then each day you only see one clear next step, with a time estimate. After missed days the plan gets lighter instea…"
+          "id": "t3_1xvxs4o",
+          "title": "Do you also forget about songs you wanted to save?",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xvxs4o/do_you_also_forget_about_songs_you_wanted_to_save/",
+          "author": "Sea-Raise7545",
+          "published": "2026-11-14T08:56:17+00:00",
+          "excerpt": "Hey everyone. I often hear a song I like and think, “I’ll save this later,” but then I forget about it or don’t want to leave the app I’m currently using. I’m thinking about making a simple app that would let you quickly save the song that’s currently playing. Later, you could l…"
         },
         {
           "id": "t3_1xt5p2j",
@@ -946,6 +922,22 @@
           "author": "Fit_Highlight_1515",
           "published": "2026-11-10T06:20:41+00:00",
           "excerpt": "I came up with an idea to replay historical events in real time as though they were happening today so you can get the feeling of what it would have been like to have been alive at that time. Actually to be fair the idea has been done on X by u/realtimeww2 before but I wanted to…"
+        },
+        {
+          "id": "t3_1xsfloj",
+          "title": "Pokemon merch/game tracker/notifier",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xsfloj/pokemon_merchgame_trackernotifier/",
+          "author": "JaxTheNukaEXE",
+          "published": "2026-11-10T06:18:48+00:00",
+          "excerpt": "An app where you can choose pokemon to tag so when pokemon release a game/cards/merch then it tags the app to let them know. For an example I really like spheal. I wanna be tagged whenever there's a new spheal card, or pokemon game with spheal in it, or even physical merch! Idk…"
+        },
+        {
+          "id": "t3_1xs96d6",
+          "title": "Trying to simulate sand to create a new creative medium. What would you do with this?",
+          "url": "https://www.reddit.com/r/AppIdeas/comments/1xs96d6/trying_to_simulate_sand_to_create_a_new_creative/",
+          "author": "Sea-Annual6514",
+          "published": "2026-11-10T00:49:03+00:00",
+          "excerpt": "I've been by studying how real sand flows, piles, shifts and settles under different conditions. The result is a digital simulation designed to behave more like a physical sand surface than a conventional drawing canvas. Rather than stacking layers of color onto a flat canvas, u…"
         }
       ]
     },
@@ -953,7 +945,7 @@
       "sub": "opensource",
       "group": "oss",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -966,12 +958,12 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xqzhln",
-          "title": "Anyone else completely done with smartphones being anti-privacy black boxes? Why did we let the PC model die?",
-          "url": "https://www.reddit.com/r/opensource/comments/1xqzhln/anyone_else_completely_done_with_smartphones/",
-          "author": "Ill_Leopard9281",
-          "published": "2026-11-08T14:19:50+00:00",
-          "excerpt": ""
+          "id": "t3_1xxiek3",
+          "title": "For me, open source software has kinda lost the beauty of it",
+          "url": "https://www.reddit.com/r/opensource/comments/1xxiek3/for_me_open_source_software_has_kinda_lost_the/",
+          "author": "NatSpaghettiAgency",
+          "published": "2026-11-16T06:37:32+00:00",
+          "excerpt": "Before Artificial intelligence, open source software was a place where talented people would unite and work together while the less talented people learned. It was a community space to learn and to give and whose result was a high quality piece of software. To me it was beautifu…"
         },
         {
           "id": "t3_1xw2l3d",
@@ -990,6 +982,22 @@
           "excerpt": "Welcome to Contributors Wanted, a place for contributors and projects to find each other. How it Works Comment on this thread with what you are looking for. Threads are replaced once a month. If you’re a project looking for contributors , you should share: The project name A lin…"
         },
         {
+          "id": "t3_1xwp3xx",
+          "title": "Are GitHub projects becoming more short-lived?",
+          "url": "https://www.reddit.com/r/opensource/comments/1xwp3xx/are_github_projects_becoming_more_shortlived/",
+          "author": "ExoWire",
+          "published": "2026-11-15T07:09:58+00:00",
+          "excerpt": "I looked at the repos on GitHub that I've starred (703 in total) to see how long-lived they are. Specifically, I was interested in the first and last commits. For example, there were at least 90 days between the first and last commits for 90% of the repos that had their first co…"
+        },
+        {
+          "id": "t3_1xx3446",
+          "title": "What's a fork you use of a popular software that you think more people should know about?",
+          "url": "https://www.reddit.com/r/opensource/comments/1xx3446/whats_a_fork_you_use_of_a_popular_software_that/",
+          "author": "bagofrice_14",
+          "published": "2026-11-15T18:39:06+00:00",
+          "excerpt": "I'm very interested in the world of forks, but I feel like most of the info on them is contained to their respective software communities. I wanna ask broadly what are some forks that you think should be better known?"
+        },
+        {
           "id": "t3_1xte7g4",
           "title": "Dawarich — free open source self hostable alternative to Google Timeline",
           "url": "https://www.reddit.com/r/opensource/comments/1xte7g4/dawarich_free_open_source_self_hostable/",
@@ -1006,20 +1014,12 @@
           "excerpt": "We’re back with another adjustment hot off the press. As the title suggests we’re planning to have another recurring thread for projects to be showcased in. Here’s our reasoning: Like most technology subs, we’re being inundated with projects. Regardless of the quality, the volum…"
         },
         {
-          "id": "t3_1xrhrae",
-          "title": "OpenIndiana 2026.10 Released With Updated Tools & Compilers, New Apps",
-          "url": "https://www.reddit.com/r/opensource/comments/1xrhrae/openindiana_202610_released_with_updated_tools/",
-          "author": "HimikoTogaFromUSSR",
-          "published": "2026-11-09T03:58:13+00:00",
-          "excerpt": ""
-        },
-        {
-          "id": "t3_1xwp3xx",
-          "title": "Are GitHub projects becoming more short-lived?",
-          "url": "https://www.reddit.com/r/opensource/comments/1xwp3xx/are_github_projects_becoming_more_shortlived/",
-          "author": "ExoWire",
-          "published": "2026-11-15T07:09:58+00:00",
-          "excerpt": "I looked at the repos on GitHub that I've starred (703 in total) to see how long-lived they are. Specifically, I was interested in the first and last commits. For example, there were at least 90 days between the first and last commits for 90% of the repos that had their first co…"
+          "id": "t3_1xwg1lk",
+          "title": "what's one paid tool you replaced with an open source one this year, and was it worth it?",
+          "url": "https://www.reddit.com/r/opensource/comments/1xwg1lk/whats_one_paid_tool_you_replaced_with_an_open/",
+          "author": "TotGaH",
+          "published": "2026-11-14T23:09:41+00:00",
+          "excerpt": "spent a chunk of this year moving out team's paid tools to open source ones we host ourselves. Here's the rough scorecard so far uptime monitoring went to uptime kuma. took 20 minutes and zero regrets analytics went to plausible community edition. fine for traffic but we lost fu…"
         },
         {
           "id": "t3_1xt9m2d",
@@ -1046,22 +1046,6 @@
           "excerpt": "I'm a dev and honestly I'm kind of fed up with IPTV players. The ones that have all the features I want cost way too much, and even then they look like something from 2010. Like, I'm paying that much and the UI still makes my eyes hurt. So I've been thinking about starting an op…"
         },
         {
-          "id": "t3_1xt0b1g",
-          "title": "Cyber security fundamentals",
-          "url": "https://www.reddit.com/r/opensource/comments/1xt0b1g/cyber_security_fundamentals/",
-          "author": "_Radz04_",
-          "published": "2026-11-10T22:11:02+00:00",
-          "excerpt": "Hi everyone, I wanted to share a GitHub repository where I keep my technical notes, commands, and references. It currently includes material on Linux, networking, cybersecurity fundamentals, and tools such as Nmap. The repository is still a work in progress, and I regularly upda…"
-        },
-        {
-          "id": "t3_1xwg1lk",
-          "title": "what's one paid tool you replaced with an open source one this year, and was it worth it?",
-          "url": "https://www.reddit.com/r/opensource/comments/1xwg1lk/whats_one_paid_tool_you_replaced_with_an_open/",
-          "author": "TotGaH",
-          "published": "2026-11-14T23:09:41+00:00",
-          "excerpt": "spent a chunk of this year moving out team's paid tools to open source ones we host ourselves. Here's the rough scorecard so far uptime monitoring went to uptime kuma. took 20 minutes and zero regrets analytics went to plausible community edition. fine for traffic but we lost fu…"
-        },
-        {
           "id": "t3_1xtw3z8",
           "title": "LightnerX: A lightweight C++ networking library for multiplayer games",
           "url": "https://www.reddit.com/r/opensource/comments/1xtw3z8/lightnerx_a_lightweight_c_networking_library_for/",
@@ -1070,20 +1054,20 @@
           "excerpt": "Hey everyone! I've been developing LightnerX, a lightweight C++ networking library focused on multiplayer game development. It's built on top of Valve's GameNetworkingSockets and implements INER (Intention, Notification, Event, Response), a message-based communication model desi…"
         },
         {
+          "id": "t3_1xt0b1g",
+          "title": "Cyber security fundamentals",
+          "url": "https://www.reddit.com/r/opensource/comments/1xt0b1g/cyber_security_fundamentals/",
+          "author": "_Radz04_",
+          "published": "2026-11-10T22:11:02+00:00",
+          "excerpt": "Hi everyone, I wanted to share a GitHub repository where I keep my technical notes, commands, and references. It currently includes material on Linux, networking, cybersecurity fundamentals, and tools such as Nmap. The repository is still a work in progress, and I regularly upda…"
+        },
+        {
           "id": "t3_1xt9o7r",
           "title": "Looking for contributors to help build Network Doctor",
           "url": "https://www.reddit.com/r/opensource/comments/1xt9o7r/looking_for_contributors_to_help_build_network/",
           "author": "mplaczek99",
           "published": "2026-11-11T05:36:29+00:00",
           "excerpt": "Hey everyone! I've been developing Network Doctor , an open-source network troubleshooting tool written in Go for Linux, Windows, and macOS. I've been working on it mostly by myself, and I'd really love to have some help! I'm looking for contributors interested in development, t…"
-        },
-        {
-          "id": "t3_1xr30fv",
-          "title": "Android Webcam Project - Another few months of development later",
-          "url": "https://www.reddit.com/r/opensource/comments/1xr30fv/android_webcam_project_another_few_months_of/",
-          "author": "Electronic_Picture42",
-          "published": "2026-11-08T16:54:12+00:00",
-          "excerpt": "Hey r/opensource ! It's been a few months since I introduced Android Webcam Project (AWA) here. Quite a bit has changed since that post, so I thought it was time to share another update. For anyone who missed the original post, AWA is an open-source Android application that turn…"
         },
         {
           "id": "t3_1xusqwq",
@@ -1126,12 +1110,12 @@
           "excerpt": "I take most of my voice notes while walking, and got tired of either having a folder full of untitled audio recordings I never listen to again, or using apps that upload every voice note to a cloud server and charge a monthly subscription. Over the last month I built Satori, an…"
         },
         {
-          "id": "t3_1xqwjs1",
-          "title": "TapDrop: touch your phone to your Mac’s notch",
-          "url": "https://www.reddit.com/r/opensource/comments/1xqwjs1/tapdrop_touch_your_phone_to_your_macs_notch/",
-          "author": "AttentionAsleep1136",
-          "published": "2026-11-08T11:42:54+00:00",
-          "excerpt": "I'm the developer. TapDrop is AirDrop-style sharing between Android and Mac, MIT licensed. Touch your phone to the MacBook's notch: the ambient light sensor next to the camera sees the phone's screen flash white then black, and whatever's on the phone's screen lands on the Mac.…"
+          "id": "t3_1xxfeci",
+          "title": "Pliable is a direct modeling 3D CAD that's AGPL-3.0, 100% local & portable",
+          "url": "https://www.reddit.com/r/opensource/comments/1xxfeci/pliable_is_a_direct_modeling_3d_cad_thats_agpl30/",
+          "author": "DesignWeaver3D",
+          "published": "2026-11-16T03:48:54+00:00",
+          "excerpt": "Pliable aims to be an intuitive direct modeling CAD application to quickly build engineering grade solids and for fast editing of imported STEP files. It was built on the Open Cascade OCCT 3D geometry kernel with a Python core utilizing OCP and build123d bindings to OCCT combine…"
         },
         {
           "id": "t3_1xuswps",
@@ -1150,12 +1134,20 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xqzr4e",
-          "title": "Help with streaming device",
-          "url": "https://www.reddit.com/r/opensource/comments/1xqzr4e/help_with_streaming_device/",
-          "author": "Deanjacob7",
-          "published": "2026-11-08T14:32:10+00:00",
-          "excerpt": "I got a raspberry pie, 400, for my mother, so she can use it on her TV and watch movies without having to get other devices and subscriptions. I’m having trouble streaming some movies and definitely live sports due to lag in stuttering. Would this be due to poor Internet connect…"
+          "id": "t3_1xvq10v",
+          "title": "NitroLite: an open-source (MIT) replacement for Acer's NitroSense — 74 MB RAM, no telemetry, custom fan curves",
+          "url": "https://www.reddit.com/r/opensource/comments/1xvq10v/nitrolite_an_opensource_mit_replacement_for_acers/",
+          "author": "Inside_Cheesecake_85",
+          "published": "2026-11-14T01:43:23+00:00",
+          "excerpt": "I open-sourced a replacement for Acer's NitroSense laptop control software. MIT licensed, Windows, C#/.NET. https://github.com/canerztk8/NitroLite Why it exists: NitroSense is a big tool for a small job. NitroLite sits in the tray at ~74 MB RAM and ~0.6% of one core, with no Ele…"
+        },
+        {
+          "id": "t3_1xtdns0",
+          "title": "Satura Space (Apache-2.0): coding agents hand you Unity's real Inspector on one object, plus multiplayer testing and a phone app",
+          "url": "https://www.reddit.com/r/opensource/comments/1xtdns0/satura_space_apache20_coding_agents_hand_you/",
+          "author": "saturadev",
+          "published": "2026-11-11T09:41:54+00:00",
+          "excerpt": "I open sourced Satura Space, a desktop app for working with coding agents on Unity projects. Tuner: when a value needs your eye, the agent opens a small Unity editor on just that object, with the real Inspector. Everything else goes gray. Multiplayer testing: up to three clones…"
         }
       ]
     },
@@ -1163,7 +1155,7 @@
       "sub": "coolgithubprojects",
       "group": "oss",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -1173,7 +1165,7 @@
           "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xvr2e9/telltaledns_a_lightweight_selfhosted_dns_resolver/",
           "author": "paimonsoror",
           "published": "2026-11-14T02:35:58+00:00",
-          "excerpt": "GitHub Pages: https://paimonsoror.github.io/telltaledns/ GitHub Repo: https://github.com/paimonsoror/telltaledns Hey everyone, I've been working on an open-source project called TelltaleDNS, and I figured this community might appreciate it. I've always liked projects like Pi-hol…"
+          "excerpt": "GitHub Pages : https://paimonsoror.github.io/telltaledns/ GitHub Repo : https://github.com/paimonsoror/telltaledns Hey everyone, I've been working on an open-source project called TelltaleDNS, and I figured this community might appreciate it. I've always liked projects like Pi-h…"
         },
         {
           "id": "t3_1xut9na",
@@ -1181,31 +1173,7 @@
           "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xut9na/mimvox_clone_your_own_voice_fully_locally_then/",
           "author": "Secret_Experience_17",
           "published": "2026-11-13T00:17:28+00:00",
-          "excerpt": "Update (v0.3.0): Making a voice from files you already have is now one step: drop voice memos, a podcast or a video of yourself on the Record tab. It asks whether that's a new voice or more of the current one, and it no longer silently replaces the selected voice's reference. An…"
-        },
-        {
-          "id": "t3_1xre4wt",
-          "title": "SelfSemester: Build your own AI-powered courses and self-study literally anything",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xre4wt/selfsemester_build_your_own_aipowered_courses_and/",
-          "author": "munit42069",
-          "published": "2026-11-09T00:53:49+00:00",
-          "excerpt": "Hey everyone! I've been working on a project called SelfSemester, and I'm pretty excited to finally share it! The idea came from a problem I've run into myself: most online courses follow a one-size-fits-all structure, but everyone learns differently. Sometimes you want someone…"
-        },
-        {
-          "id": "t3_1xrqt4i",
-          "title": "I built Open Net Worth: a self-hosted alternative to Claude Personal Finance. A proactive AI wealth agent that watches all your assets, manages your investments, and trades through your broker.",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xrqt4i/i_built_open_net_worth_a_selfhosted_alternative/",
-          "author": "baggaarm",
-          "published": "2026-11-09T12:48:42+00:00",
-          "excerpt": "Hi everyone, I've been building Open Net Worth for 5 to 6 months and using it for my own money every day. Claude and ChatGPT both launched Personal Finance this year. They're useful, but they only read your accounts, only work in the US through Plaid, run in someone else's cloud…"
-        },
-        {
-          "id": "t3_1xqzfqp",
-          "title": "I rebuilt IDM the ArtCraft way: Mister Download Manager 0.5, a free GPL download manager in Rust with torrents, debrid, themes and phone control",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xqzfqp/i_rebuilt_idm_the_artcraft_way_mister_download/",
-          "author": "Nefzaoui",
-          "published": "2026-11-08T14:17:23+00:00",
-          "excerpt": "Repo: https://github.com/anefzaoui/misterdownloadmanager When the guys at ArtCraft rebuilt Adobe's apps in Rust with Claude, I wanted the same for the download manager everyone knows, heh, IDM. I honestly never liked the licence nags. So ten days ago I started this: the classic…"
+          "excerpt": "Update (v0.4.0): Audiobooks got a lot of work: Change the narrator midway: re-read everything with the new voice, or keep the finished chapters. Any single chapter can be re-read. A book with no chapter marks (a whole novel in one block) is split automatically, in any language,…"
         },
         {
           "id": "t3_1xvy443",
@@ -1214,6 +1182,14 @@
           "author": "JustDoodlingAround",
           "published": "2026-11-14T09:17:46+00:00",
           "excerpt": "Hey everyone, I wanted to share a major update to StemDeck, the free and open-source stem separation app I've been working on since today it passed 100,000 downloads and 4.4K GitHub stars , which is honestly far beyond what I expected when I started this project. Version 0.21.0…"
+        },
+        {
+          "id": "t3_1xrqt4i",
+          "title": "I built Open Net Worth: a self-hosted alternative to Claude Personal Finance. A proactive AI wealth agent that watches all your assets, manages your investments, and trades through your broker.",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xrqt4i/i_built_open_net_worth_a_selfhosted_alternative/",
+          "author": "baggaarm",
+          "published": "2026-11-09T12:48:42+00:00",
+          "excerpt": "Hi everyone, I've been building Open Net Worth for 5 to 6 months and using it for my own money every day. Claude and ChatGPT both launched Personal Finance this year. They're useful, but they only read your accounts, only work in the US through Plaid, run in someone else's cloud…"
         },
         {
           "id": "t3_1xtkvew",
@@ -1230,6 +1206,14 @@
           "author": "lovespeedtest",
           "published": "2026-11-10T13:19:02+00:00",
           "excerpt": "**GitHub:** https://github.com/biolend83/tubehaus **Download (1.0.3, free; the app tells you when 1.0.4 is out):** - **Android / Android TV:** [TubeHaus-1.0.3.apk]( https://github.com/biolend83/tubehaus/releases/download/app-v1.0.3/TubeHaus-1.0.3.apk ) (Android 8.0+; on a TV, th…"
+        },
+        {
+          "id": "t3_1xwpu2r",
+          "title": "Built Melo, an open-source Spotify + YouTube Music player — 700+ downloads and 40+ stars in under 24 hours!",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xwpu2r/built_melo_an_opensource_spotify_youtube_music/",
+          "author": "ogaarush",
+          "published": "2026-11-15T07:55:24+00:00",
+          "excerpt": "Hey everyone! I recently launched Melo, a free and open-source Android music player that brings Spotify and YouTube Music together in one app. No ads, clean UI, and completely open source. Didn't expect 700+ downloads and 40+ GitHub stars in under 24 hours 😭 Still improving it,…"
         },
         {
           "id": "t3_1xuqck0",
@@ -1254,6 +1238,14 @@
           "author": "Aroy666",
           "published": "2026-11-14T14:03:16+00:00",
           "excerpt": "Hey everyone, I’m the dev. Phosphor started as a tiny ASCII camera and has turned into a full creative tool. It just got a new Studio editor in v1.2.0. Live camera 5 render engines: ASCII, Dither, Halftone, Voxel, Lines Switch engines mid-stream, no restart Shoot photos, record…"
+        },
+        {
+          "id": "t3_1xwh2pp",
+          "title": "NetPulse: 100% FOSS NOC for total control of your network",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xwh2pp/netpulse_100_foss_noc_for_total_control_of_your/",
+          "author": "bender_fut",
+          "published": "2026-11-14T23:58:10+00:00",
+          "excerpt": "NetPulse is a self-hosted monitoring panel for home and small office networks. It runs on your own hardware, keeps the data in a local SQLite file and has no accounts and no cloud. AGPL-3.0, free as in freedom and free as in beer. What it does, in short: - Fleet view: routers, A…"
         },
         {
           "id": "t3_1xu8gfz",
@@ -1288,6 +1280,22 @@
           "excerpt": "I give my estimates, deliver, and often finish early. I spend the leftover time reading, researching and trying new tools. The problem: my boss only considers it work if he sees code on my screen. So I built Working Simulator, a web page that looks like VS Code or IntelliJ being…"
         },
         {
+          "id": "t3_1xx2yha",
+          "title": "I built a free, open-source study app with Claude Code that makes you actually finish your courses",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xx2yha/i_built_a_free_opensource_study_app_with_claude/",
+          "author": "Present_Effect1889",
+          "published": "2026-11-15T18:32:50+00:00",
+          "excerpt": "I have a bad habit. I start a course with a lot of energy, a YouTube playlist, a Udemy course, a PDF book, and after a week I stop. I forget where I was, which video, which page. And nobody notices, so nothing pushes me to go back. So I built inPace with Claude Code. It's free,…"
+        },
+        {
+          "id": "t3_1xwv57x",
+          "title": "I rebuilt the trading grid I've had in my head for 15 years.",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xwv57x/i_rebuilt_the_trading_grid_ive_had_in_my_head_for/",
+          "author": "glani-ccw",
+          "published": "2026-11-15T13:11:14+00:00",
+          "excerpt": "I built a free and open-source alternative to the gpui-kit DataTable for live data: 11x faster About 15 years ago I worked with a derivatives trading team at one of the biggest investment banks in the world. A trader watches quotes, and positions update in real time. Nothing off…"
+        },
+        {
           "id": "t3_1xtge5c",
           "title": "MyMole; because I got fed up with cleaners that didnt do all or lagged",
           "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xtge5c/mymole_because_i_got_fed_up_with_cleaners_that/",
@@ -1304,28 +1312,12 @@
           "excerpt": "Hello folks, I am the developer of BentoPDF. BentoPDF is building the next generation of open source PDF stack, so developers and self hosters no longer have to choose between closed, expensive SDKs and weak open source tools. BentoPDF started a year ago and under BentoPDF we ha…"
         },
         {
-          "id": "t3_1xwh2pp",
-          "title": "NetPulse: 100% FOSS NOC for total control of your network",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xwh2pp/netpulse_100_foss_noc_for_total_control_of_your/",
-          "author": "bender_fut",
-          "published": "2026-11-14T23:58:10+00:00",
-          "excerpt": "NetPulse is a self-hosted monitoring panel for home and small office networks. It runs on your own hardware, keeps the data in a local SQLite file and has no accounts and no cloud. AGPL-3.0, free as in freedom and free as in beer. What it does, in short: - Fleet view: routers, A…"
-        },
-        {
           "id": "t3_1xtgexy",
           "title": "I built Sourcegull: fast self-hosted code search for GitLab, GitHub and Gitea, fully free and open source",
           "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xtgexy/i_built_sourcegull_fast_selfhosted_code_search/",
           "author": "altoing",
           "published": "2026-11-11T12:24:14+00:00",
           "excerpt": "Hi! I work with a self-hosted GitLab, and finding code across hundreds of repositories was painful. GitLab searches only its own instance, and instance-wide code search in GitLab CE needs Premium or Ultimate. My code also lives on GitHub and Gitea, so I wanted one search box ove…"
-        },
-        {
-          "id": "t3_1xrf081",
-          "title": "I built Deviload, a free desktop app that grew from a yt-dlp downloader into a music player with synced lyrics and music videos (Rust + Tauri)",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xrf081/i_built_deviload_a_free_desktop_app_that_grew/",
-          "author": "Old_Employment8066",
-          "published": "2026-11-09T01:37:08+00:00",
-          "excerpt": "I posted Deviload here a couple of months ago when it was mostly a downloader. it's grown a lot since then, so here's where it's at now. it started as a yt-dlp app for friends who didn't want to touch the command line, and the downloader is still the core: paste a link, pick vid…"
         },
         {
           "id": "t3_1xvm68k",
@@ -1336,12 +1328,12 @@
           "excerpt": "I've been building Calibre Zen, an independent fork of calibre with a modern interface. Version 0.5 is out, and it's a milestone I've had on my backlog for a long time. Your ebook library now runs like a home server, the way Plex or Jellyfin does for films, with a modern web app…"
         },
         {
-          "id": "t3_1xtpdrq",
-          "title": "I made tuna-fonts, a local-first font manager for Windows (MIT, no account, no telemetry)",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xtpdrq/i_made_tunafonts_a_localfirst_font_manager_for/",
-          "author": "AtunFrito17",
-          "published": "2026-11-11T18:22:38+00:00",
-          "excerpt": "Update: 0.2.0 is out with most of what you asked for here: it follows your Windows language, favorites in Discover, Ctrl + wheel to resize, a cleaner sidebar, a built-in updater and a proper install path. winget is on the way (waiting for Microsoft's review). https://github.com/…"
+          "id": "t3_1xwq7gk",
+          "title": "Why does OCR need 132 MB when I can do it in 8.7 MB?",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xwq7gk/why_does_ocr_need_132_mb_when_i_can_do_it_in_87_mb/",
+          "author": "Miserable_Extent8845",
+          "published": "2026-11-15T08:18:02+00:00",
+          "excerpt": "Most OCR libraries work great until you start asking uncomfortable questions: Does import trigger a network request? Where are the model weights stored? Why does a simple OCR task need hundreds of megabytes of dependencies? I wanted something different, so I built wormOCR - a li…"
         },
         {
           "id": "t3_1xuj5i8",
@@ -1352,20 +1344,20 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xrn219",
-          "title": "Living Chess Book: an open-source (GPL) browser extension that turns chess book PDFs into a live board",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xrn219/living_chess_book_an_opensource_gpl_browser/",
-          "author": "oneupponatimesunny",
-          "published": "2026-11-09T09:12:19+00:00",
-          "excerpt": "I've been building Living Chess Book, a free browser extension that turns a chess book PDF into a study workspace. The book's moves and diagrams become clickable, and they play on a live board with a local Stockfish engine, a notebook and an optional AI coach. It all runs locall…"
+          "id": "t3_1xtpdrq",
+          "title": "I made tuna-fonts, a local-first font manager for Windows (MIT, no account, no telemetry)",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xtpdrq/i_made_tunafonts_a_localfirst_font_manager_for/",
+          "author": "AtunFrito17",
+          "published": "2026-11-11T18:22:38+00:00",
+          "excerpt": "Update: 0.2.0 is out with most of what you asked for here: it follows your Windows language, favorites in Discover, Ctrl + wheel to resize, a cleaner sidebar, a built-in updater and a proper install path. winget is on the way (waiting for Microsoft's review). https://github.com/…"
         },
         {
-          "id": "t3_1xs2qdd",
-          "title": "I made a self-hosted bookmark manager that closes my idle Firefox tabs for me, because I am incapable of doing it myself.",
-          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xs2qdd/i_made_a_selfhosted_bookmark_manager_that_closes/",
-          "author": "yalt-yalt",
-          "published": "2026-11-09T20:26:52+00:00",
-          "excerpt": "I leave far too many tabs open, because closing one and potentially losing that link forever scares me. I also kind of hate bookmark managers. Saving and organizing a bookmark properly is more work than it ever saves me when I go back to it, so I hoarded 70+ tabs regularly. So I…"
+          "id": "t3_1xumtov",
+          "title": "AmberSight: self-hosted NVR written in Rust. Windows, macOS, Linux, Raspberry Pi",
+          "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xumtov/ambersight_selfhosted_nvr_written_in_rust_windows/",
+          "author": "3DNebGuy",
+          "published": "2026-11-12T19:52:15+00:00",
+          "excerpt": "I replaced Blue Iris with this at the end of October. It runs 26 cameras across two sites: 18 on one server, 8 on the other. Repo went public this week. - Records RTSP/ONVIF cameras. Continuous, or sub stream continuous with main stream around events. - Browser live view over fr…"
         }
       ]
     },
@@ -1373,18 +1365,10 @@
       "sub": "selfhosted",
       "group": "oss",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
-        {
-          "id": "t3_1xqyhfz",
-          "title": "FileRun canceled my lifetime license after I requested a receipt",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xqyhfz/filerun_canceled_my_lifetime_license_after_i/",
-          "author": "koevet",
-          "published": "2026-11-08T13:31:26+00:00",
-          "excerpt": "I thought I'd share my recent experience with FileRun, as I suspect some people here are using it or considering buying a license. I have used FileRun since 2023. On September 11, 2026, I paid €49 for a personal license. All was well; I got the license key and the software was w…"
-        },
         {
           "id": "t3_1xtaf06",
           "title": "What a self-hosted dashboard looks like on 31.5 inches of colour e-ink",
@@ -1418,6 +1402,14 @@
           "excerpt": "Hi everyone! I’ve been using a Raspberry Pi 5 as my Wi-Fi router for my entire apartment, and I’ve now published the project as open source. The goal was to have direct control over the whole setup: wireless configuration, DHCP, DNS, routing, firewall rules and the scripts that…"
         },
         {
+          "id": "t3_1xx63v2",
+          "title": "Update your Seerr",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xx63v2/update_your_seerr/",
+          "author": "FinancialSurvey5794",
+          "published": "2026-11-15T20:38:56+00:00",
+          "excerpt": "To give everyone time to upgrade, full details will be published as security advisories on November 15, 2026 . Once published, the details will be public, so update now rather than waiting for the advisories."
+        },
+        {
           "id": "t3_1xv17a7",
           "title": "I posted my diagram-as-code homelab map a while back. I use it so much at home and at work now that I wrote proper docs for it",
           "url": "https://www.reddit.com/r/selfhosted/comments/1xv17a7/i_posted_my_diagramascode_homelab_map_a_while/",
@@ -1432,30 +1424,6 @@
           "author": "TassioNoronha_",
           "published": "2026-11-12T20:17:40+00:00",
           "excerpt": "Hey selfhosted, It's my pleasure to finally post here for the first time, after seeing posts talking about and recommending my (still baby, but serious) project :) I am Tássio, maintainer of Securo, a self-hosted personal and small-business finance manager, 100% open source unde…"
-        },
-        {
-          "id": "t3_1xrourj",
-          "title": "Dawarich 1.22.0 — Alternative to Google Timeline, OwnTracks and Life360",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xrourj/dawarich_1220_alternative_to_google_timeline/",
-          "author": "Freika",
-          "published": "2026-11-09T11:03:03+00:00",
-          "excerpt": "Hello there, my favorite people of r/selfhosted ! I'm Evgenii, the developer and maintainer of Dawarich , a free, open-source, self-hostable alternative to Google Timeline (and OwnTracks, and Life360, and Traccar, and some others too), and I brought you a fresh portion of update…"
-        },
-        {
-          "id": "t3_1xr0o09",
-          "title": "Self-hosted door panel: e-paper, intercom integration and Sonos chime",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xr0o09/selfhosted_door_panel_epaper_intercom_integration/",
-          "author": "HEMM0",
-          "published": "2026-11-08T15:13:26+00:00",
-          "excerpt": "Weekend project that finally got finished: an e-paper panel with three buttons at my apartment door, plus doorbell integration into the building's old analog intercom. Stack, all local on my home server: ioBroker as the hub. Scripts for doorbell, door opener, cellar lock and a \"…"
-        },
-        {
-          "id": "t3_1xqw6jq",
-          "title": "GitHub as VPN auth-provider",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xqw6jq/github_as_vpn_authprovider/",
-          "author": "chooseawiselyname",
-          "published": "2026-11-08T11:19:01+00:00",
-          "excerpt": "PSA: if you want to secure your home lab, you should make it only accessible through a VPN, however: do not be as foolish as me and think that a billion dollar company might have its shit together when choosing an auth-provider. Thought I was real smart to use GitHub as my login…"
         },
         {
           "id": "t3_1xub8mf",
@@ -1474,12 +1442,20 @@
           "excerpt": "Hi, I'm the author of the Navidrome plugin navidrome-musixmatch-plugin . Yesterday, I received the following mail from Musixmatch regarding my Navidrome plugin: Hi navidrome-musixmatch-plugin team, I'm writing on behalf of Musixmatch S.p.A. about navidrome-musixmatch-plugin ( ht…"
         },
         {
-          "id": "t3_1xucgh8",
-          "title": "Results: 2026 Self-Host User Survey (selfh.st)",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xucgh8/results_2026_selfhost_user_survey_selfhst/",
-          "author": "shol-ly",
-          "published": "2026-11-12T13:14:10+00:00",
-          "excerpt": "Hey, r/selfhosted ! Thanks to all who participated in this year's annual user survey! Overall, we had just over 6,200 responses, which is a 52% increase from 2025. 2026 Self-Host User Survey Results I've visualized the results using Chart.js in the linked post above. This year's…"
+          "id": "t3_1xwoq7y",
+          "title": "Infisical paywalled custom roles for self-hosters in a patch release. unstar it.",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xwoq7y/infisical_paywalled_custom_roles_for_selfhosters/",
+          "author": "Agreeable_Repeat_568",
+          "published": "2026-11-15T06:46:58+00:00",
+          "excerpt": "went to change one permission on a custom role in my self hosted infisical today and got this: “Failed to update custom role due to plan RBAC restriction. Upgrade to Infisical Enterprise plan to update custom roles.” ( the line in their code ) I made that role earlier this month…"
+        },
+        {
+          "id": "t3_1xx04an",
+          "title": "Karakeep 0.35 release - Security, Polish and 30k stars ⭐",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xx04an/karakeep_035_release_security_polish_and_30k_stars/",
+          "author": "MohamedBassem",
+          "published": "2026-11-15T16:42:46+00:00",
+          "excerpt": "Hi r/selfhosted ! I've just released the 0.35 release of karakeep! This release is special in two ways: 1) We've reached 30k stars on Github. 2) We've also got https://karakeep.com (instead of .app) which I've been chasing for a while. Thanks a lot for your support over the year…"
         },
         {
           "id": "t3_1xvl93q",
@@ -1490,12 +1466,12 @@
           "excerpt": "TaskView Self-hosted Project Management System TaskView is a self-hosted, project management system with web, Android, and iOS apps, featuring role-based access control (RBAC). GitHub: https://github.com/Gimanh/taskview-community Below is the full changelog for the latest releas…"
         },
         {
-          "id": "t3_1xr8g7s",
-          "title": "AudioSilo - Self hosted audiobooks",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xr8g7s/audiosilo_self_hosted_audiobooks/",
-          "author": "ls_kode",
-          "published": "2026-11-08T20:36:44+00:00",
-          "excerpt": "*Edit* The mods told me to remove any links to a github repository that is less than 3 months old (I thought it was just the ls.io docker image, but it was also the bridge repository), so if you have seen this flash up a couple of times before disappearing, that is why, sorry. v…"
+          "id": "t3_1xucgh8",
+          "title": "Results: 2026 Self-Host User Survey (selfh.st)",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xucgh8/results_2026_selfhost_user_survey_selfhst/",
+          "author": "shol-ly",
+          "published": "2026-11-12T13:14:10+00:00",
+          "excerpt": "Hey, r/selfhosted ! Thanks to all who participated in this year's annual user survey! Overall, we had just over 6,200 responses, which is a 52% increase from 2025. 2026 Self-Host User Survey Results I've visualized the results using Chart.js in the linked post above. This year's…"
         },
         {
           "id": "t3_1xtvo3p",
@@ -1504,14 +1480,6 @@
           "author": "nbnicholas",
           "published": "2026-11-11T22:26:44+00:00",
           "excerpt": "I used Homepage for a while and it worked well enough for me but my wife kept saying it didn't work well on mobile or that she wanted to see our security cameras (Frigate), email, or media. I always joke that my wife is my most difficult end user to please, so her actually using…"
-        },
-        {
-          "id": "t3_1xqylfx",
-          "title": "Domain structure, *.home.example.com or *.example.com",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xqylfx/domain_structure_homeexamplecom_or_examplecom/",
-          "author": "Impressive-Dish1159",
-          "published": "2026-11-08T13:36:49+00:00",
-          "excerpt": "What domain structure should i choose: service.home.example.com and vpn.example.com (for remote access through wireguard) or service.example.com and example.com (for remote). Any benefits using 1st approach? AI prefers 1st but i want to make sure it's worth it and want to know w…"
         },
         {
           "id": "t3_1xsuicw",
@@ -1536,14 +1504,6 @@
           "author": "GuildCalamitousNtent",
           "published": "2026-11-09T15:01:02+00:00",
           "excerpt": "Hey all! I’ve been using TeslaMate on my Tesla for years. It’s self-hosted and logs everything the car reports. When I got my Rivian I really missed it, so I built (oh god, the issues this phrase is going to cause, haha) my own: Riviamigo . It connects to your Rivian account, sa…"
-        },
-        {
-          "id": "t3_1xwoq7y",
-          "title": "Infisical paywalled custom roles for self-hosters in a patch release. unstar it.",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1xwoq7y/infisical_paywalled_custom_roles_for_selfhosters/",
-          "author": "Agreeable_Repeat_568",
-          "published": "2026-11-15T06:46:58+00:00",
-          "excerpt": "went to change one permission on a custom role in my self hosted infisical today and got this: “Failed to update custom role due to plan RBAC restriction. Upgrade to Infisical Enterprise plan to update custom roles.” ( the line in their code ) I made that role earlier this month…"
         },
         {
           "id": "t3_1xteqse",
@@ -1576,6 +1536,38 @@
           "author": "marvinvr_ch",
           "published": "2026-11-11T07:50:49+00:00",
           "excerpt": "Hey everyone, it's been a while since I posted DockTail here (the v1.0 post in February), and a lot has changed since then, almost all of it from your issues and PRs, so here's an update :) If you haven't seen it yet: Tailscale made a video about DockTail in July. What's new sin…"
+        },
+        {
+          "id": "t3_1xsqg8g",
+          "title": "Container Onion Service: a rootless container that proxies a website as a hidden service on the Tor network (AGPLv3)",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xsqg8g/container_onion_service_a_rootless_container_that/",
+          "author": "probablyjustpaul",
+          "published": "2026-11-10T15:53:52+00:00",
+          "excerpt": "TL;DR: expose your own website or application as a hidden service on the Tor network with a single sidecar container, no port forwarding required. Recently updated with completely rewritten documentation, a demo compose file, reduced image size, and a better deployment experienc…"
+        },
+        {
+          "id": "t3_1xw2dqs",
+          "title": "Inkheart 1.5 - UI Refresh, full-text search, and multi-document reader tabs",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xw2dqs/inkheart_15_ui_refresh_fulltext_search_and/",
+          "author": "M4dmaddy",
+          "published": "2026-11-14T13:26:55+00:00",
+          "excerpt": "AI disclosure: the app has been developed by hand since 2023, the new features added this year have been developed with AI assistance. A detailed breakdown of how AI has been used can be read in the disclosure comment. Gitlab: https://gitlab.com/Nystik/inkheart Live demo: https:…"
+        },
+        {
+          "id": "t3_1xrtrfa",
+          "title": "trying to go paperless at home, open source stuff that seems to cover most of it",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xrtrfa/trying_to_go_paperless_at_home_open_source_stuff/",
+          "author": "Monoyo-",
+          "published": "2026-11-09T14:56:21+00:00",
+          "excerpt": "been drowning in paper mail, receipts and warranty stuff so i went looking for open source ways to deal with it. this is what kept coming up NAPS2 for the actual scanning, works with most scanners and can spit out searchable pdfs OCRmyPDF if you already have a pile of scanned pd…"
+        },
+        {
+          "id": "t3_1xurjda",
+          "title": "New Project Megathread - Week of 12 Nov 2026",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1xurjda/new_project_megathread_week_of_12_nov_2026/",
+          "author": "AutoModerator",
+          "published": "2026-11-12T23:01:11+00:00",
+          "excerpt": "Welcome to the New Project Megathread! This weekly thread is the new official home for sharing your new projects (younger than three months) with the community. To keep the subreddit feed from being overwhelmed (particularly with the rapid influx of AI-generated projects) all ne…"
         }
       ]
     },
@@ -1583,7 +1575,7 @@
       "sub": "ClaudeCode",
       "group": "ai",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -1596,28 +1588,12 @@
           "excerpt": "saw it on twitter. what’s your opinions? 🤣"
         },
         {
-          "id": "t3_1xr4urz",
-          "title": "Opus 5.5 in the past two weeks",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xr4urz/opus_55_in_the_past_two_weeks/",
-          "author": "Great-Stand8478",
-          "published": "2026-11-08T18:09:28+00:00",
-          "excerpt": ""
-        },
-        {
           "id": "t3_1xwac8j",
           "title": "Meetings in 2027:",
           "url": "https://www.reddit.com/r/ClaudeCode/comments/1xwac8j/meetings_in_2027/",
           "author": "Next-Drink",
           "published": "2026-11-14T19:00:36+00:00",
           "excerpt": ""
-        },
-        {
-          "id": "t3_1xr9x5y",
-          "title": "The nerf is real. Thank you u/WuM1ha1nho!!!!",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xr9x5y/the_nerf_is_real_thank_you_uwum1ha1nho/",
-          "author": "DerAlbi",
-          "published": "2026-11-08T21:40:12+00:00",
-          "excerpt": "So apparently its normal that Anthropic experiments on us. They give out experiment IDs for the tests they run. https://preview.redd.it/sgj5gzy3jg0i1.png?width=920&format=png&auto=webp&s=405e2d37ecb14179b5cda8aabf0f667625c59038 Source Thread regarding the existence of these IDs:…"
         },
         {
           "id": "t3_1xv6v7h",
@@ -1652,12 +1628,12 @@
           "excerpt": "No other comment. But u cant really experiment with something that drains like this"
         },
         {
-          "id": "t3_1xr0nz5",
-          "title": "Either a lawsuit, an apology, or never touching anything from Anthropic again.",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xr0nz5/either_a_lawsuit_an_apology_or_never_touching/",
-          "author": "Fit-Gas-5760",
-          "published": "2026-11-08T15:13:23+00:00",
-          "excerpt": "Never before I saw a company degrade its product, charge the same price, and not notify anyone about what had changed. Any change to a product requires clear, prominent labels explaining exactly what was altered and how. Large-scale projects for which I provide consulting servic…"
+          "id": "t3_1xw2a1l",
+          "title": "I just got scolded by Claude",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xw2a1l/i_just_got_scolded_by_claude/",
+          "author": "hackedfixer",
+          "published": "2026-11-14T13:21:41+00:00",
+          "excerpt": "Claude just told me to 'Please stop closing windows I have open.' and then asked, 'How do you expect me to get things done if you are always in my way?' Should I be offended?"
         },
         {
           "id": "t3_1xu3ie4",
@@ -1668,20 +1644,20 @@
           "excerpt": "Hi all. In September our team built a fun project at an OpenAI hackathon in Montreal, and we won. My friend and I kept working on it, and it became Smitline: an MCP tool that lets Claude make actual phone calls and join your meetings. The video is a real call. I asked Claude Cod…"
         },
         {
-          "id": "t3_1xr28by",
-          "title": "Forklift driver now runs his own vibe coded startup with Claude code",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xr28by/forklift_driver_now_runs_his_own_vibe_coded/",
-          "author": "YouGotTangoed",
-          "published": "2026-11-08T16:21:34+00:00",
-          "excerpt": ""
+          "id": "t3_1xx08wz",
+          "title": "Exactly 2,5 years ago... big advancements since then",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xx08wz/exactly_25_years_ago_big_advancements_since_then/",
+          "author": "QuitQuick",
+          "published": "2026-11-15T16:47:40+00:00",
+          "excerpt": "I just logged in with an old email address. Hadn't signed in for so long, that it actually registered as a new account (\"Your first chat with Claude\", it's from today). Interestingly, however, it somehow recovered one single chat conversation that I had had with Claude 2,5 years…"
         },
         {
-          "id": "t3_1xw2a1l",
-          "title": "I just got scolded by Claude",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xw2a1l/i_just_got_scolded_by_claude/",
-          "author": "hackedfixer",
-          "published": "2026-11-14T13:21:41+00:00",
-          "excerpt": "Claude just told me to 'Please stop closing windows I have open.' and then asked, 'How do you expect me to get things done if you are always in my way?' Should I be offended?"
+          "id": "t3_1xwk66v",
+          "title": "I stopped babysitting Claude Code. A lamp does it now.",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xwk66v/i_stopped_babysitting_claude_code_a_lamp_does_it/",
+          "author": "No-Manner7058",
+          "published": "2026-11-15T02:33:40+00:00",
+          "excerpt": "If you run Claude Code or Codex on anything bigger than a one-line fix, you know the loop. You hand it a task, it starts working, and then you hover. Is it still going? Has it stopped to ask you something? Did it finish ten minutes ago? Now the lights in my house tell me what th…"
         },
         {
           "id": "t3_1xsx4ky",
@@ -1690,6 +1666,14 @@
           "author": "DeliciousGorilla",
           "published": "2026-11-10T20:04:35+00:00",
           "excerpt": "BlackBerry Q10 + BerryCore + Term49 Term50*. Connected to my home network's mini pc via Tailscale. Inspired by https://x.com/0xProbabillity/status/2115075018212122737 What can it do that my iPhone with Claude can't? Nothing! But boy is the physical keyboard cool to play with aga…"
+        },
+        {
+          "id": "t3_1xw0pwm",
+          "title": "We just need Opus 5.5, but 5x faster. Then I am set for life. Nothing else is needed",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xw0pwm/we_just_need_opus_55_but_5x_faster_then_i_am_set/",
+          "author": "Conscious_Warrior",
+          "published": "2026-11-14T12:00:01+00:00",
+          "excerpt": ""
         },
         {
           "id": "t3_1xssfs1",
@@ -1732,11 +1716,11 @@
           "excerpt": "Was excited for the resets today and then found out they're only for Fable. Opus 5.5 is so good that I barely ever use Fable anymore so I'm curious who actually uses it? I have built some fairly complex projects (a video encoder, some mapping software) but the hardest parts are…"
         },
         {
-          "id": "t3_1xw0pwm",
-          "title": "We just need Opus 5.5, but 5x faster. Then I am set for life. Nothing else is needed",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xw0pwm/we_just_need_opus_55_but_5x_faster_then_i_am_set/",
-          "author": "Conscious_Warrior",
-          "published": "2026-11-14T12:00:01+00:00",
+          "id": "t3_1xttxlr",
+          "title": "Claude + Unity + Atlas. The start of a little found footage game",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xttxlr/claude_unity_atlas_the_start_of_a_little_found/",
+          "author": "mescal_",
+          "published": "2026-11-11T21:16:31+00:00",
           "excerpt": ""
         },
         {
@@ -1746,14 +1730,6 @@
           "author": "narcosnarcos",
           "published": "2026-11-09T19:10:17+00:00",
           "excerpt": "We were already using Opus. My fable is still untouched. Edit: Guess it worked."
-        },
-        {
-          "id": "t3_1xttxlr",
-          "title": "Claude + Unity + Atlas. The start of a little found footage game",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xttxlr/claude_unity_atlas_the_start_of_a_little_found/",
-          "author": "mescal_",
-          "published": "2026-11-11T21:16:31+00:00",
-          "excerpt": ""
         },
         {
           "id": "t3_1xsp90d",
@@ -1772,12 +1748,20 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xrw5rg",
-          "title": "Are you serious",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xrw5rg/are_you_serious/",
-          "author": "Cheedows",
-          "published": "2026-11-09T16:26:15+00:00",
-          "excerpt": "Not following rules, losing context everywhere, need to constantly baby sit Claude and challenge it's backwards assumptions. What's going on, this isn't the Opus 5.5 we all came to love man."
+          "id": "t3_1xt3wnv",
+          "title": "Lean proof of the entire US tax code to find loopholes",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xt3wnv/lean_proof_of_the_entire_us_tax_code_to_find/",
+          "author": "SnooPeripherals5313",
+          "published": "2026-11-11T00:47:00+00:00",
+          "excerpt": ""
+        },
+        {
+          "id": "t3_1xw7ylh",
+          "title": "I spent 4,500+ hours coding with AI. This is the Claude Code setup I ended up with.",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xw7ylh/i_spent_4500_hours_coding_with_ai_this_is_the/",
+          "author": "CodeDotVaibhav",
+          "published": "2026-11-14T17:24:54+00:00",
+          "excerpt": "I'm the author. Nothing to sell, the repo is just files. The 4,500 hours is my estimate (about 6 hours a day for a bit over 2 years), not telemetry. Cursor, Claude Code, Gemini CLI and a few others, mostly Claude Code lately. The failures never change: - the agent critiques its…"
         },
         {
           "id": "t3_1xtssot",
@@ -1786,6 +1770,14 @@
           "author": "Time-Angle-7415",
           "published": "2026-11-11T20:31:47+00:00",
           "excerpt": "I've been working on this for a while: Homescape, a Home Assistant app that shows your home as a 3D dollhouse instead of a grid of cards. You draw your rooms, place furniture and devices, and bind them to your entities. After that it's a live view of the house: lights, covers, c…"
+        },
+        {
+          "id": "t3_1xrw5rg",
+          "title": "Are you serious",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xrw5rg/are_you_serious/",
+          "author": "Cheedows",
+          "published": "2026-11-09T16:26:15+00:00",
+          "excerpt": "Not following rules, losing context everywhere, need to constantly baby sit Claude and challenge it's backwards assumptions. What's going on, this isn't the Opus 5.5 we all came to love man."
         }
       ]
     },
@@ -1793,10 +1785,18 @@
       "sub": "ClaudeAI",
       "group": "ai",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
+        {
+          "id": "t3_1xw376f",
+          "title": "I built a swimmable underwater world in one 97 KB HTML file with Fable 5.2",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+          "author": "Any-Reputation8118",
+          "published": "2026-11-14T14:05:14+00:00",
+          "excerpt": "Try it in your browser · Source on GitHub Best experienced in Chrome. Free to try, open source under the MIT license. Abyssal Garden is an underwater world you can swim through in the browser: kelp forests, a sunken ship, a stone whale tail, manta rays and schools of fish, and l…"
+        },
         {
           "id": "t3_1xsrfcl",
           "title": "it’s getting smarter frfr",
@@ -1806,12 +1806,12 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xw376f",
-          "title": "I built a swimmable underwater world in one 97 KB HTML file with Fable 5.2",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
-          "author": "Any-Reputation8118",
-          "published": "2026-11-14T14:05:14+00:00",
-          "excerpt": "Try it in your browser · Source on GitHub Best experienced in Chrome. Free to try, open source under the MIT license. Abyssal Garden is an underwater world you can swim through in the browser: kelp forests, a sunken ship, a stone whale tail, manta rays and schools of fish, and l…"
+          "id": "t3_1xwcmj3",
+          "title": "Ppl keep asking for local Opus 5.5. This is local Opus 5.5",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xwcmj3/ppl_keep_asking_for_local_opus_55_this_is_local/",
+          "author": "OneKey3719",
+          "published": "2026-11-14T20:36:21+00:00",
+          "excerpt": ""
         },
         {
           "id": "t3_1xstews",
@@ -1828,14 +1828,6 @@
           "author": "abdenourgnx1",
           "published": "2026-11-10T11:06:35+00:00",
           "excerpt": "Hi, probably not the first one to do this but i wanted to share my experience doing it. I had to jailbreak my kindle manually first for claude (with new guard rails🔒) to be able to edit anything on it. My kindle is 7th generation and the jailbreak was straight forward following…"
-        },
-        {
-          "id": "t3_1xwcmj3",
-          "title": "Ppl keep asking for local Opus 5.5. This is local Opus 5.5",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xwcmj3/ppl_keep_asking_for_local_opus_55_this_is_local/",
-          "author": "OneKey3719",
-          "published": "2026-11-14T20:36:21+00:00",
-          "excerpt": ""
         },
         {
           "id": "t3_1xvghd1",
@@ -1870,14 +1862,6 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xsjwqc",
-          "title": "Fable 51.8 is UNUSABLE on Pro. Hit my limit after ONE (1) prompt. Cancelled.",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xsjwqc/fable_518_is_unusable_on_pro_hit_my_limit_after/",
-          "author": "Andraimeide",
-          "published": "2026-11-10T10:52:08+00:00",
-          "excerpt": "Been a loyal paying customer since 3.5 Sonnet, so I think I’ve earned the right to say this. Anthropic has completely lost the plot. Yesterday I typed a single prompt. One. “Build me a universe.” Not even a complicated one, just the standard stuff: physics, a few hundred billion…"
-        },
-        {
           "id": "t3_1xw0pbo",
           "title": "Imagine",
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1xw0pbo/imagine/",
@@ -1886,12 +1870,28 @@
           "excerpt": ""
         },
         {
+          "id": "t3_1xsjwqc",
+          "title": "Fable 51.8 is UNUSABLE on Pro. Hit my limit after ONE (1) prompt. Cancelled.",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xsjwqc/fable_518_is_unusable_on_pro_hit_my_limit_after/",
+          "author": "Andraimeide",
+          "published": "2026-11-10T10:52:08+00:00",
+          "excerpt": "Been a loyal paying customer since 3.5 Sonnet, so I think I’ve earned the right to say this. Anthropic has completely lost the plot. Yesterday I typed a single prompt. One. “Build me a universe.” Not even a complicated one, just the standard stuff: physics, a few hundred billion…"
+        },
+        {
           "id": "t3_1xul18m",
           "title": "My game got removed from gamedev subs for using AI, so here’s exactly how I made it with Claude",
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1xul18m/my_game_got_removed_from_gamedev_subs_for_using/",
           "author": "SirKnighty",
           "published": "2026-11-12T18:46:30+00:00",
           "excerpt": "I’ve been making games for 19 years. Over the last few years it had turned into a job, and I stopped enjoying it. A few weeks ago I set myself a challenge, take one small game through the entire pipeline on my own with AI. That meant development, art, marketing, the Steam page,…"
+        },
+        {
+          "id": "t3_1xwpenj",
+          "title": "Claude wrote and trained a language model for DOS that fits on a floppy disk",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xwpenj/claude_wrote_and_trained_a_language_model_for_dos/",
+          "author": "wollymonjac",
+          "published": "2026-11-15T07:28:00+00:00",
+          "excerpt": "I let Fable 5.2 write its own transformer. Opus 5.5 generated the training data: about 3500 facts (and small talk + math), each asked and answered in different ways. It has 367K parameters and runs on an Intel Pentium. The weights are stored as 8bit integers with one scale per r…"
         },
         {
           "id": "t3_1xs3e2p",
@@ -1918,20 +1918,20 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xrevbv",
-          "title": "Claude saved my old iPhone from becoming ewaste",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xrevbv/claude_saved_my_old_iphone_from_becoming_ewaste/",
-          "author": "Intelligent_Equal688",
-          "published": "2026-11-09T01:30:10+00:00",
-          "excerpt": "Semi - new Claude user here. I had my old iPhone se that would not boot into anything, restore, ramdisk, nothing. Got to a point where I thought the nand had failed as it'd kernel panic or just die instantly. After longer than I want to admit of trying fixes I sent Claude the lo…"
+          "id": "t3_1xx5iam",
+          "title": "The latest Claude Desktop update in one picture",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xx5iam/the_latest_claude_desktop_update_in_one_picture/",
+          "author": "uisaful",
+          "published": "2026-11-15T20:14:18+00:00",
+          "excerpt": ""
         },
         {
-          "id": "t3_1xr45rt",
-          "title": "Holy guardrails",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xr45rt/holy_guardrails/",
-          "author": "Hot-Income",
-          "published": "2026-11-08T17:41:08+00:00",
-          "excerpt": "Was cloude always like this? I am trying it for a month now. Really great capabilities but these safe guards are ridiculously sensitive. To the point it makes me apply for security researcher when trying to troubleshoot a problem. Or am I using it wrong?"
+          "id": "t3_1xwz9yf",
+          "title": "This new benchmark is crazy",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xwz9yf/this_new_benchmark_is_crazy/",
+          "author": "Horror-You8701",
+          "published": "2026-11-15T16:09:47+00:00",
+          "excerpt": ""
         },
         {
           "id": "t3_1xt1dfp",
@@ -1958,14 +1958,6 @@
           "excerpt": "Today the nonprofit I founded, Institute for Constitutional Military Law, sued the President and the Pentagon, ICML v. Trump, et al. , to make the military’s discharge and records-correction board decisions public and searchable, as the law requires. The pile I'm a Marine Corps…"
         },
         {
-          "id": "t3_1xsftbq",
-          "title": "Pretty insane video from Fable 5.2 with 1 single short prompt",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xsftbq/pretty_insane_video_from_fable_52_with_1_single/",
-          "author": "timeport-0",
-          "published": "2026-11-10T06:31:53+00:00",
-          "excerpt": "Source: https://www.oneusefulthing.org/p/fable-52-and-jagged-agi I am not affiliated or related to the author at all, just wanted to share this."
-        },
-        {
           "id": "t3_1xuhanm",
           "title": "Are we not allowed to even ask basic biology questions?",
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1xuhanm/are_we_not_allowed_to_even_ask_basic_biology/",
@@ -1974,20 +1966,12 @@
           "excerpt": ""
         },
         {
-          "id": "t3_1xr0drc",
-          "title": "What's the one prompt you keep coming back to?",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xr0drc/whats_the_one_prompt_you_keep_coming_back_to/",
-          "author": "GhaisD",
-          "published": "2026-11-08T15:01:02+00:00",
-          "excerpt": "Mine is Break this project into as many small steps as you can, in order. Each step should take under 30 min and have a clear done-check. Put them in one artifact with checkboxes I can come back to for weeks. If a step stalls, I'll paste it back and you split it into 23a, 23b an…"
-        },
-        {
-          "id": "t3_1xsnerm",
-          "title": "Claude (Fable 5.2) can finally generate good pixel art animation",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xsnerm/claude_fable_52_can_finally_generate_good_pixel/",
-          "author": "Icy_Patient_1714",
-          "published": "2026-11-10T13:51:11+00:00",
-          "excerpt": "Fable 5.1 attempt is fair, but is basically just a recolor, fable 5.2's is on another level. Will opus 5.5 ever get close to this? I'd love to generate pixel art without paying per-generation with services like pixellab (or fable credits)."
+          "id": "t3_1xsftbq",
+          "title": "Pretty insane video from Fable 5.2 with 1 single short prompt",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xsftbq/pretty_insane_video_from_fable_52_with_1_single/",
+          "author": "timeport-0",
+          "published": "2026-11-10T06:31:53+00:00",
+          "excerpt": "Source: https://www.oneusefulthing.org/p/fable-52-and-jagged-agi I am not affiliated or related to the author at all, just wanted to share this."
         },
         {
           "id": "t3_1xv0vte",
@@ -1996,6 +1980,14 @@
           "author": "the-indoorboy",
           "published": "2026-11-13T06:47:33+00:00",
           "excerpt": "Thought I was going to test Claude's limits to the fullest...😔 Now I am questioning my own existence"
+        },
+        {
+          "id": "t3_1xsnerm",
+          "title": "Claude (Fable 5.2) can finally generate good pixel art animation",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xsnerm/claude_fable_52_can_finally_generate_good_pixel/",
+          "author": "Icy_Patient_1714",
+          "published": "2026-11-10T13:51:11+00:00",
+          "excerpt": "Fable 5.1 attempt is fair, but is basically just a recolor, fable 5.2's is on another level. Will opus 5.5 ever get close to this? I'd love to generate pixel art without paying per-generation with services like pixellab (or fable credits)."
         }
       ]
     },
@@ -2003,7 +1995,7 @@
       "sub": "civictech",
       "group": "civic",
       "period": "week",
-      "fetchedAt": "2026-11-15T10:52:57.015Z",
+      "fetchedAt": "2026-11-16T11:16:55.889Z",
       "stale": false,
       "error": null,
       "posts": [
@@ -2016,20 +2008,20 @@
           "excerpt": "Hey everyone, ​When serious incidents or public disturbances occur, critical visual evidence (like escape routes, vehicles, or perimeters) is often lost because traditional response takes time. ​We are exploring an early-stage concept called Phalanx Intelligence Systems (phalanx…"
         },
         {
-          "id": "t3_1xrrs1e",
-          "title": "If your county were deciding what to build next, how much should outside voters count compared to residents?",
-          "url": "https://www.reddit.com/r/civictech/comments/1xrrs1e/if_your_county_were_deciding_what_to_build_next/",
-          "author": "bornbronco25",
-          "published": "2026-11-09T13:34:08+00:00",
-          "excerpt": "I'm working on a civic-tech design (disclosure: it's my project, Build Our Community) and I'm stuck on a governance question I'd like outside opinions on. The setup: residents of a county pick a local project (housing, a grocery store, a main-street renovation). For the first 90…"
-        },
-        {
           "id": "t3_1xwaocm",
           "title": "Collaboration site?",
           "url": "https://www.reddit.com/r/civictech/comments/1xwaocm/collaboration_site/",
           "author": "tanafras",
           "published": "2026-11-14T19:14:11+00:00",
           "excerpt": ""
+        },
+        {
+          "id": "t3_1xrrs1e",
+          "title": "If your county were deciding what to build next, how much should outside voters count compared to residents?",
+          "url": "https://www.reddit.com/r/civictech/comments/1xrrs1e/if_your_county_were_deciding_what_to_build_next/",
+          "author": "bornbronco25",
+          "published": "2026-11-09T13:34:08+00:00",
+          "excerpt": "I'm working on a civic-tech design (disclosure: it's my project, Build Our Community) and I'm stuck on a governance question I'd like outside opinions on. The setup: residents of a county pick a local project (housing, a grocery store, a main-street renovation). For the first 90…"
         }
       ]
     },
