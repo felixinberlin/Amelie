@@ -214,3 +214,12 @@ Wenn der `idea-reviewer` oder `venture-analyst` eine Idee als kommerziellen B2B-
    - Kostet eine manuelle Kanzlei- oder Beraterprüfung > 5.000 € pro Fall?
    - Lässt sich der Prüfschritt deterministisch in < 7 Tagen als MVP bauen?
 3. **Aktion:** Auslagerung in `ventures/opportunities/<id>.md` und Eintrag in `ventures/market-leads.json`. Match mit BAND/EBAN-Profilen und EIC-Work-Programmes.
+
+## Teilaktualisierung vom 29.11.2026
+
+Diese gezielte Aktualisierung ersetzt abweichende Angaben zum Prototype Fund und zu den aktuellen NLnet-Aufrufen; übrige Zeilen behalten ihren bisherigen Prüfstand.
+
+- **Prototype Fund Jahrgang 03:** Ende 30.11.2026 um 15:00 MEZ (nicht 23:59). Sechs Monate bis 47.500 € solo / 95.000 € Team, zehn Monate laut FAQ bis 79.167 € / 158.000 €. Förderlinie und Voraussetzungen individuell prüfen. Evidenz: offizielle Suchtreffer ([Bewerbung](https://www.prototypefund.de/bewerbung/details), [FAQ](https://www.prototypefund.de/faq)); direkter Volltextabruf der Bewerbungsdetails mit 403.
+- **NLnet Restack:** 03.11.2026–03.01.2027, 12:00 MEZ; 5.000–50.000 €. Fokus offene Netzinfrastruktur; GenAI-Projekte grundsätzlich außerhalb des Scopes, enge Ausnahme bei mehr als einer Million aktiven menschlichen Nutzern und Stack-Relevanz. [Primärseite](https://nlnet.nl/restack/).
+- **NLnet CodeSupply:** gleicher Stichtag, Schwerpunkt Paketmetadaten und Software-Lieferkettensicherheit. Betrag und Voraussetzungen im Leitfaden prüfen. [Programm](https://nlnet.nl/CodeSupply/), [Aufruf](https://nlnet.nl/news/2026/20261103-call.html).
+- **NLnet KI-Richtlinie v2.0:** keine generative KI zur Antragserstellung (Ausnahme Barrierefreiheit), bei Projektentwicklung nur lesender Einsatz. [Mitteilung vom 20.10.2026](https://nlnet.nl/news/2026/20261020-AI-policy.html).

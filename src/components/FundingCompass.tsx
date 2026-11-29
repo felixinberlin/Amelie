@@ -122,8 +122,8 @@ export const FundingCompass: React.FC<FundingCompassProps> = ({ lang }) => {
   const [activeTab, setActiveTab] = useState<MainTab>('calendar');
 
   // Calendar state
-  const [calDate, setCalDate] = useState<Date>(() => new Date(2026, 9, 1)); // October 2026
-  const [selectedDay, setSelectedDay] = useState<string | null>('2026-10-01');
+  const [calDate, setCalDate] = useState<Date>(() => new Date(now.getFullYear(), now.getMonth(), 1));
+  const [selectedDay, setSelectedDay] = useState<string | null>(() => `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`);
   const [eventFilter, setEventFilter] = useState<EventFilter>('all');
 
   // Database state
@@ -170,7 +170,7 @@ export const FundingCompass: React.FC<FundingCompassProps> = ({ lang }) => {
     () =>
       FUNDING_EVENTS.map((e) => ({ ...e, days: daysUntil(e.date, now) }))
         .filter((e) => (eventFilter === 'all' ? true : e.type === eventFilter))
-        .filter((e) => e.days >= 0)
+        .filter((e) => e.days >= 0 && (!e.deadlineAt || now.getTime() <= Date.parse(e.deadlineAt)))
         .sort((a, b) => a.days - b.days),
     [now, eventFilter]
   );
@@ -335,8 +335,8 @@ export const FundingCompass: React.FC<FundingCompassProps> = ({ lang }) => {
           <ShieldAlert className="w-4 h-4 mt-0.5 shrink-0 text-[#b45309]" />
           <p>
             {L(
-              'Stand 28.09.2026. Vor jeder Nennung in einer Mail Frist, Summe und Zulässigkeit auf der Primärseite prüfen. Amélie verschenkt alle offenen Kerne unter CC0; kommerzielle B2B-Zwillinge und Ausgründungen stehen Gründern frei.',
-              'As of 28 Sep 2026. Verify deadline, amount and eligibility on the primary site prior to quoting. Amélie gives away all open cores under CC0; commercial B2B spin-offs remain entirely free to founders.'
+              'Basisstand 28.09.2026, einzelne Programme aktualisiert. Prüfdatum je Eintrag beachten. Vor jeder Nennung in einer Mail Frist, Summe und Zulässigkeit auf der Primärseite prüfen. Amélie verschenkt alle offenen Kerne unter CC0; kommerzielle B2B-Zwillinge und Ausgründungen stehen Gründern frei.',
+              'Baseline 28 Sep 2026, selected programmes updated. Check each entry’s verification date. Verify deadline, amount and eligibility on the primary site prior to quoting. Amélie gives away all open cores under CC0; commercial B2B spin-offs remain entirely free to founders.'
             )}
           </p>
         </div>
@@ -415,10 +415,10 @@ export const FundingCompass: React.FC<FundingCompassProps> = ({ lang }) => {
                   </button>
                   <button
                     type="button"
-                    onClick={() => setCalDate(new Date(2026, 9, 1))}
+                    onClick={() => setCalDate(new Date(now.getFullYear(), now.getMonth(), 1))}
                     className="px-3 py-1 rounded-lg text-xs font-semibold text-[var(--m-accent)] hover:bg-[var(--m-sunk)]/50 cursor-pointer"
                   >
-                    {L('Okt 2026', 'Oct 2026')}
+                    {L('Aktueller Monat', 'Current month')}
                   </button>
                   <button
                     type="button"

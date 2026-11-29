@@ -5,8 +5,8 @@
     "nameDe": "Prototype Fund",
     "nameEn": "Prototype Fund",
     "funder": "OKF Deutschland · BMFTR",
-    "amountDe": "bis 47.500 € (Einzelne, 6 Monate) · Teams bis 158.333 € (10 Monate)",
-    "amountEn": "up to €47,500 (individuals, 6 months) · teams up to €158,333 (10 months)",
+    "amountDe": "6 Monate: bis 47.500 € solo / 95.000 € Team; 10 Monate: bis 79.167 € / 158.000 € laut FAQ",
+    "amountEn": "6 months: up to €47,500 solo / €95,000 team; 10 months: up to €79,167 / €158,000 per FAQ",
     "timing": "dated",
     "opens": "2026-10-01",
     "deadline": "2026-11-30",
@@ -21,13 +21,14 @@
       "admin"
     ],
     "fit": 3,
-    "fitDe": "Jede Dose mit Ticket 01 ist im Kern ein Prototype-Fund-Antrag. Klasse 03 läuft 01.10.–30.11.2026.",
-    "fitEn": "Every dose with a Ticket 01 is essentially a Prototype Fund application. Class 03 runs 1 Oct – 30 Nov 2026.",
+    "fitDe": "Sehr hohe Passung für geeignete offene Software-Infrastruktur und Datensicherheit. Jahrgang 03: Frist 30.11.2026, 15 Uhr MEZ; Förderlinie und Voraussetzungen prüfen.",
+    "fitEn": "Strong fit for eligible open software infrastructure and data security. Class 03 closes 30 Nov 2026 at 15:00 CET; check the funding track and eligibility.",
     "conditionsDe": "Wohnsitz in Deutschland · Einzelne oder Teams bis 4 · Großorganisationen ausgeschlossen · vollständig unter Open-Source-Lizenz, kein Dual Licensing, kein Open Core · Förderschwerpunkte Datensicherheit und Software-Infrastruktur.",
     "conditionsEn": "Residence in Germany · individuals or teams of up to 4 · large organisations excluded · fully open-source licensed, no dual licensing, no open core · focus on data security and software infrastructure.",
     "evidence": "snippet",
-    "url": "https://www.prototypefund.de/en",
-    "checked": "2026-09-28"
+    "url": "https://www.prototypefund.de/bewerbung/details",
+    "checked": "2026-11-29",
+    "deadlineAt": "2026-11-30T15:00:00+01:00"
   },
   {
     "id": "sovereign-tech-fund",
@@ -106,6 +107,64 @@
     "evidence": "snippet",
     "url": "https://nlnet.nl/commonsfund/",
     "checked": "2026-09-28"
+  },
+  {
+    "id": "nlnet-restack",
+    "category": "oss",
+    "funder": "NLnet · EU",
+    "timing": "dated",
+    "opens": "2026-11-03",
+    "deadline": "2027-01-03",
+    "deadlineAt": "2027-01-03T12:00:00+01:00",
+    "applicants": [
+      "individual",
+      "ngo",
+      "startup"
+    ],
+    "topics": [
+      "infrastructure"
+    ],
+    "checked": "2026-11-29",
+    "nameDe": "NLnet · Restack (Open Internet Stack)",
+    "nameEn": "NLnet · Restack (Open Internet Stack)",
+    "amountDe": "5.000–50.000 €",
+    "amountEn": "€5,000–50,000",
+    "fit": 2,
+    "fitDe": "Offene, interoperable und Local-first-Netzinfrastruktur. Kein allgemeiner Civic-Tech-Fonds; GenAI-Projekte grundsätzlich ausgeschlossen (enge Ausnahme für >1 Mio. aktive menschliche Nutzer und Stack-Relevanz).",
+    "fitEn": "Open, interoperable and local-first network infrastructure. Not a general civic-tech fund; GenAI projects generally excluded (narrow exception for >1m active human users and stack relevance).",
+    "conditionsDe": "Freie/Open-Source-Lizenz; europäische Dimension und Förderbedingungen prüfen. KI-Richtlinie v2.0: keine KI-generierten Anträge (Ausnahme Barrierefreiheit); generative KI bei Entwicklung nur lesend. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "conditionsEn": "Free/open-source licence; check European dimension and eligibility. AI policy v2.0: no AI-written applications (accessibility exception); read-only GenAI use in development. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "evidence": "read",
+    "url": "https://nlnet.nl/restack/"
+  },
+  {
+    "id": "nlnet-codesupply",
+    "category": "oss",
+    "funder": "NLnet · EU",
+    "timing": "dated",
+    "opens": "2026-11-03",
+    "deadline": "2027-01-03",
+    "deadlineAt": "2027-01-03T12:00:00+01:00",
+    "applicants": [
+      "individual",
+      "ngo",
+      "startup"
+    ],
+    "topics": [
+      "infrastructure"
+    ],
+    "checked": "2026-11-29",
+    "nameDe": "NLnet · CodeSupply",
+    "nameEn": "NLnet · CodeSupply",
+    "amountDe": "Programmspezifisch; Betrag im Leitfaden prüfen",
+    "amountEn": "Programme-specific; check the guide for amounts",
+    "fit": 1,
+    "fitDe": "Für Paketmetadaten und Sicherheit der Software-Lieferkette, nicht für allgemeine Apps.",
+    "fitEn": "For packaging metadata and software supply-chain security, not general apps.",
+    "conditionsDe": "Freie/Open-Source-Lizenz; europäische Dimension und Förderbedingungen prüfen. KI-Richtlinie v2.0: keine KI-generierten Anträge (Ausnahme Barrierefreiheit); generative KI bei Entwicklung nur lesend. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "conditionsEn": "Free/open-source licence; check European dimension and eligibility. AI policy v2.0: no AI-written applications (accessibility exception); read-only GenAI use in development. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "evidence": "snippet",
+    "url": "https://nlnet.nl/CodeSupply/"
   },
   {
     "id": "dbu-digital-natur",

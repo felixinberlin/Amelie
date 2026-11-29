@@ -32,6 +32,16 @@ describe('Förderkompass-Daten', () => {
     expect(fundingStatus(base, at('2026-12-01'))).toBe('closed');
   });
 
+  it('beachtet Fristzeiten in MEZ unabhängig von der lokalen Zeitzone', () => {
+    expect(fundingStatus(base, new Date('2026-11-30T13:59:59Z'))).toBe('closing');
+    expect(fundingStatus(base, new Date('2026-11-30T14:00:01Z'))).toBe('closed');
+    for (const id of ['nlnet-restack', 'nlnet-codesupply']) {
+      const item = FUNDING_DATA.find((f) => f.id === id)!;
+      expect(fundingStatus(item, new Date('2027-01-03T10:59:59Z'))).toBe('closing');
+      expect(fundingStatus(item, new Date('2027-01-03T11:00:01Z'))).toBe('closed');
+    }
+  });
+
   it('behandelt zyklische, laufende und pausierte Einträge ohne Frist-Fehlalarm', () => {
     const cyc = FUNDING_DATA.find((f) => f.id === 'startsocial')!;
     expect(fundingStatus(cyc, at('2026-09-28'))).toBe('cycle');

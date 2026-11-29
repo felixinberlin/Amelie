@@ -3,7 +3,7 @@
 // und 06-suche/amelie-foerder-und-preisatlas.md. Diese Datei ist die maschinenlesbare
 // Fassung für die App (Tab „Förderkompass") und für public/data/funding.json.
 //
-// Evidenz (Stand 28.09.2026): `read` = Seite gelesen, `snippet` = nur Suchschnipsel.
+// Evidenz (Basisstand 28.09.2026; Einzelupdates per checked): `read` = Seite gelesen, `snippet` = nur Suchschnipsel.
 // Wer eine Zeile ändert, prüft Frist, Summe und Zulässigkeit auf der Primärseite,
 // setzt `checked` und zieht den Markdown-Katalog nach.
 
@@ -43,6 +43,8 @@ export interface FundingItem {
   opens?: string;
   /** ISO-Datum: Ende der Frist (bei `dated`). */
   deadline?: string;
+  /** Optionaler exakter Fristzeitpunkt mit UTC-Offset. */
+  deadlineAt?: string;
   /** Freitext, wann die nächste Runde erwartet wird (bei abgelaufenen oder zyklischen Calls). */
   nextDe?: string;
   nextEn?: string;
@@ -63,6 +65,7 @@ export type FundingEventType = 'deadline' | 'opening' | 'event' | 'pitch';
 
 export interface FundingEvent {
   date: string; // ISO YYYY-MM-DD
+  deadlineAt?: string;
   labelDe: string;
   labelEn: string;
   refId?: string;
@@ -76,26 +79,35 @@ const C = '2026-09-28';
 export const FUNDING_DATA: FundingItem[] = [
   // ── A. Open-Source- und Civic-Tech-Fonds ─────────────────────────────
   {
-    id: 'prototype-fund',
-    category: 'oss',
-    nameDe: 'Prototype Fund',
-    nameEn: 'Prototype Fund',
-    funder: 'OKF Deutschland · BMFTR',
-    amountDe: 'bis 47.500 € (Einzelne, 6 Monate) · Teams bis 158.333 € (10 Monate)',
-    amountEn: 'up to €47,500 (individuals, 6 months) · teams up to €158,333 (10 months)',
-    timing: 'dated',
-    opens: '2026-10-01',
-    deadline: '2026-11-30',
-    applicants: ['individual'],
-    topics: ['infrastructure', 'democracy', 'science', 'knowledge', 'admin'],
-    fit: 3,
-    fitDe: 'Jede Dose mit Ticket 01 ist im Kern ein Prototype-Fund-Antrag. Klasse 03 läuft 01.10.–30.11.2026.',
-    fitEn: 'Every dose with a Ticket 01 is essentially a Prototype Fund application. Class 03 runs 1 Oct – 30 Nov 2026.',
-    conditionsDe: 'Wohnsitz in Deutschland · Einzelne oder Teams bis 4 · Großorganisationen ausgeschlossen · vollständig unter Open-Source-Lizenz, kein Dual Licensing, kein Open Core · Förderschwerpunkte Datensicherheit und Software-Infrastruktur.',
-    conditionsEn: 'Residence in Germany · individuals or teams of up to 4 · large organisations excluded · fully open-source licensed, no dual licensing, no open core · focus on data security and software infrastructure.',
-    evidence: 'snippet',
-    url: 'https://www.prototypefund.de/en',
-    checked: C,
+    "id": "prototype-fund",
+    "category": "oss",
+    "nameDe": "Prototype Fund",
+    "nameEn": "Prototype Fund",
+    "funder": "OKF Deutschland · BMFTR",
+    "amountDe": "6 Monate: bis 47.500 € solo / 95.000 € Team; 10 Monate: bis 79.167 € / 158.000 € laut FAQ",
+    "amountEn": "6 months: up to €47,500 solo / €95,000 team; 10 months: up to €79,167 / €158,000 per FAQ",
+    "timing": "dated",
+    "opens": "2026-10-01",
+    "deadline": "2026-11-30",
+    "applicants": [
+      "individual"
+    ],
+    "topics": [
+      "infrastructure",
+      "democracy",
+      "science",
+      "knowledge",
+      "admin"
+    ],
+    "fit": 3,
+    "fitDe": "Sehr hohe Passung für geeignete offene Software-Infrastruktur und Datensicherheit. Jahrgang 03: Frist 30.11.2026, 15 Uhr MEZ; Förderlinie und Voraussetzungen prüfen.",
+    "fitEn": "Strong fit for eligible open software infrastructure and data security. Class 03 closes 30 Nov 2026 at 15:00 CET; check the funding track and eligibility.",
+    "conditionsDe": "Wohnsitz in Deutschland · Einzelne oder Teams bis 4 · Großorganisationen ausgeschlossen · vollständig unter Open-Source-Lizenz, kein Dual Licensing, kein Open Core · Förderschwerpunkte Datensicherheit und Software-Infrastruktur.",
+    "conditionsEn": "Residence in Germany · individuals or teams of up to 4 · large organisations excluded · fully open-source licensed, no dual licensing, no open core · focus on data security and software infrastructure.",
+    "evidence": "snippet",
+    "url": "https://www.prototypefund.de/bewerbung/details",
+    "checked": "2026-11-29",
+    "deadlineAt": "2026-11-30T15:00:00+01:00"
   },
   {
     id: 'sovereign-tech-fund',
@@ -156,6 +168,64 @@ export const FUNDING_DATA: FundingItem[] = [
     evidence: 'snippet',
     url: 'https://nlnet.nl/commonsfund/',
     checked: C,
+  },
+  {
+    "id": "nlnet-restack",
+    "category": "oss",
+    "funder": "NLnet · EU",
+    "timing": "dated",
+    "opens": "2026-11-03",
+    "deadline": "2027-01-03",
+    "deadlineAt": "2027-01-03T12:00:00+01:00",
+    "applicants": [
+      "individual",
+      "ngo",
+      "startup"
+    ],
+    "topics": [
+      "infrastructure"
+    ],
+    "checked": "2026-11-29",
+    "nameDe": "NLnet · Restack (Open Internet Stack)",
+    "nameEn": "NLnet · Restack (Open Internet Stack)",
+    "amountDe": "5.000–50.000 €",
+    "amountEn": "€5,000–50,000",
+    "fit": 2,
+    "fitDe": "Offene, interoperable und Local-first-Netzinfrastruktur. Kein allgemeiner Civic-Tech-Fonds; GenAI-Projekte grundsätzlich ausgeschlossen (enge Ausnahme für >1 Mio. aktive menschliche Nutzer und Stack-Relevanz).",
+    "fitEn": "Open, interoperable and local-first network infrastructure. Not a general civic-tech fund; GenAI projects generally excluded (narrow exception for >1m active human users and stack relevance).",
+    "conditionsDe": "Freie/Open-Source-Lizenz; europäische Dimension und Förderbedingungen prüfen. KI-Richtlinie v2.0: keine KI-generierten Anträge (Ausnahme Barrierefreiheit); generative KI bei Entwicklung nur lesend. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "conditionsEn": "Free/open-source licence; check European dimension and eligibility. AI policy v2.0: no AI-written applications (accessibility exception); read-only GenAI use in development. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "evidence": "read",
+    "url": "https://nlnet.nl/restack/"
+  },
+  {
+    "id": "nlnet-codesupply",
+    "category": "oss",
+    "funder": "NLnet · EU",
+    "timing": "dated",
+    "opens": "2026-11-03",
+    "deadline": "2027-01-03",
+    "deadlineAt": "2027-01-03T12:00:00+01:00",
+    "applicants": [
+      "individual",
+      "ngo",
+      "startup"
+    ],
+    "topics": [
+      "infrastructure"
+    ],
+    "checked": "2026-11-29",
+    "nameDe": "NLnet · CodeSupply",
+    "nameEn": "NLnet · CodeSupply",
+    "amountDe": "Programmspezifisch; Betrag im Leitfaden prüfen",
+    "amountEn": "Programme-specific; check the guide for amounts",
+    "fit": 1,
+    "fitDe": "Für Paketmetadaten und Sicherheit der Software-Lieferkette, nicht für allgemeine Apps.",
+    "fitEn": "For packaging metadata and software supply-chain security, not general apps.",
+    "conditionsDe": "Freie/Open-Source-Lizenz; europäische Dimension und Förderbedingungen prüfen. KI-Richtlinie v2.0: keine KI-generierten Anträge (Ausnahme Barrierefreiheit); generative KI bei Entwicklung nur lesend. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "conditionsEn": "Free/open-source licence; check European dimension and eligibility. AI policy v2.0: no AI-written applications (accessibility exception); read-only GenAI use in development. https://nlnet.nl/news/2026/20261020-AI-policy.html",
+    "evidence": "snippet",
+    "url": "https://nlnet.nl/CodeSupply/"
   },
   {
     id: 'dbu-digital-natur',
@@ -1202,8 +1272,8 @@ export const FUNDING_EVENTS: FundingEvent[] = [
     labelEn: 'Prototype Fund class 03 opens',
     refId: 'prototype-fund',
     type: 'opening',
-    descriptionDe: 'Bewerbungsportal öffnet bis 30.11.2026 für bis zu 47.500 € Förderung (Einzelne/kleine Teams).',
-    descriptionEn: 'Application portal opens until 30 Nov 2026 for up to €47.5k funding (individuals/small teams).',
+    descriptionDe: 'Bewerbungsportal öffnet bis 30.11.2026 für bis zu 47.500 € (Einzelne) oder 95.000 € (Teams) in sechs Monaten.',
+    descriptionEn: 'Application portal opens until 30 Nov 2026 for up to €47,500 (individuals) or €95,000 (teams) over six months.',
   },
   {
     date: '2026-10-01',
@@ -1324,8 +1394,9 @@ export const FUNDING_EVENTS: FundingEvent[] = [
   },
   {
     date: '2026-11-30',
-    labelDe: 'Prototype Fund Klasse 03 Frist (23:59 Uhr)',
-    labelEn: 'Prototype Fund class 03 deadline (23:59 CET)',
+    labelDe: 'Prototype Fund Klasse 03 Frist (15:00 MEZ)',
+    deadlineAt: '2026-11-30T15:00:00+01:00',
+    labelEn: 'Prototype Fund class 03 deadline (15:00 CET)',
     refId: 'prototype-fund',
     type: 'deadline',
     descriptionDe: 'Einsendeschluss für Förderrunde 03 (Datensicherheit und Software-Infrastruktur).',
@@ -1357,6 +1428,26 @@ export const FUNDING_EVENTS: FundingEvent[] = [
     type: 'deadline',
     descriptionDe: 'Auslaufen der aktuellen Förderperiode des BMWK-Zuschusses für private Angel-Investoren.',
     descriptionEn: 'Current expiry window of the BMWK 25% tax-free grant for angel investors.',
+  },
+  {
+    "date": "2027-01-03",
+    "deadlineAt": "2027-01-03T12:00:00+01:00",
+    "labelDe": "NLnet · Restack (Open Internet Stack) Frist (12:00 MEZ)",
+    "labelEn": "NLnet · Restack (Open Internet Stack) deadline (12:00 CET)",
+    "refId": "nlnet-restack",
+    "type": "deadline",
+    "descriptionDe": "Neue Runde; Förderbedingungen und KI-Richtlinie v2.0 beachten.",
+    "descriptionEn": "New round; check eligibility and AI policy v2.0."
+  },
+  {
+    "date": "2027-01-03",
+    "deadlineAt": "2027-01-03T12:00:00+01:00",
+    "labelDe": "NLnet · CodeSupply Frist (12:00 MEZ)",
+    "labelEn": "NLnet · CodeSupply deadline (12:00 CET)",
+    "refId": "nlnet-codesupply",
+    "type": "deadline",
+    "descriptionDe": "Neue Runde; Förderbedingungen und KI-Richtlinie v2.0 beachten.",
+    "descriptionEn": "New round; check eligibility and AI policy v2.0."
   },
   {
     date: '2027-05-13',
@@ -1397,7 +1488,7 @@ export function fundingStatus(item: FundingItem, now: Date = new Date()): Fundin
   if (item.timing === 'rolling') return 'rolling';
   if (item.timing === 'paused') return 'paused';
   if (item.deadline) {
-    if (now.getTime() > ms(item.deadline)) return item.timing === 'cycle' ? 'cycle' : 'closed';
+    if (now.getTime() > (item.deadlineAt ? Date.parse(item.deadlineAt) : ms(item.deadline))) return item.timing === 'cycle' ? 'cycle' : 'closed';
     if (item.opens && new Date(`${item.opens}T00:00:00`).getTime() > now.getTime()) return 'opens-soon';
     const left = daysUntil(item.deadline, now);
     return left <= 30 ? 'closing' : 'open';
@@ -1454,8 +1545,8 @@ export const FUNDING_RULES: { de: string; en: string }[] = [
     en: 'Winners, juries and programme offices are recipients with a proven mandate.',
   },
   {
-    de: 'Alle Angaben sind Suchschnipsel (Stand 28.09.2026), sofern nicht als „gelesen" markiert. Vor jeder Nennung in einer Mail Frist, Summe und Zulässigkeit auf der Primärseite prüfen.',
-    en: 'All entries are search snippets (as of 28 Sep 2026) unless marked “read”. Before quoting any in a mail, verify deadline, amount and eligibility on the primary page.',
+    de: 'Basisrecherche vom 28.09.2026; einzelne Programme aktualisiert. Prüfdatum und Evidenz je Eintrag beachten. Vor jeder Nennung in einer Mail Frist, Summe und Zulässigkeit auf der Primärseite prüfen.',
+    en: 'Baseline research from 28 Sep 2026; selected programmes updated. Check each entry’s evidence and verification date. Before quoting any in a mail, verify deadline, amount and eligibility on the primary page.',
   },
 ];
 
