@@ -1,0 +1,37 @@
+# Prototype Fund: Abgleich mit unseren Ideen (30.11.2026)
+
+**Status: Vorfilter, noch nichts gebucht.** Nächster Schritt: Reviewer prüft, Bibliothekar bucht. Ein ähnliches Projekt ist nur ein **Signal**, noch kein `besetzt`.
+
+## Was gemacht wurde
+
+* [Projektliste](https://www.prototypefund.de/projects) vollständig durchgeblättert (22 Seiten, `robots.txt` erlaubt es, normaler Abruf). Die Seite nennt 436 Projekte, ausgelesen sind **433**; die Lücke von 3 ist nicht geklärt. In der Maurer-Runde war die Liste noch durch eine Sicherheitsprüfung gesperrt.
+* Verglichen mit 46 Dosen und 164 ungepackten Kandidaten, nur über **Titel, Untertitel und Kurztexte**. Die 77 automatischen Treffer sind überwiegend Rauschen, der Zahlenwert sagt nichts über Ähnlichkeit. Dazu Stichwortsuche in den Titeln und Sichtung von Hand. **Kein Treffer heißt nicht `frei`.** Der Friedhof wurde nicht systematisch verglichen.
+* Von sieben Projektseiten wurde nur der **Anfang** gelesen. Abschlussberichte, Code und heutiger Zustand sind ungeprüft.
+* Die ausgelesene Liste (Titel, Kürzel, Runde, Themen; ohne Personen) liegt nur lokal in `06-suche/agent-runs/prototype-fund-2026-11-30/projekte.json` (git-ignoriert).
+
+## Zuerst prüfen
+
+| Unsere Idee | Gefördertes Projekt | Was bekannt ist | Prüffrage |
+|---|---|---|---|
+| `private-voice-memo-transcriber` (Kandidat) | [Transcribee-Desktop](https://www.prototypefund.de/projects/transcribee-desktop), Jahrgang 02, gefördert seit 01.06.2026 | transkribiert Audio und Video lokal | **Stärkstes Signal.** Bleibt nur das Formatieren als Notiz oder Liste? Reicht das? |
+| `klarlokal` (Dose) | [Open Legal Tech](https://www.prototypefund.de/projects/open-legal-tech), 2021, MIT | hilft bei der Kommunikation mit Behörden, nennt unverständliche Bescheide als Problem | Überschneidung und Stand der Dose prüfen. Ist der MIT-Baustein `django-legal-advice-builder` nutzbar? |
+| `pantry-expiration-recipe-optimizer` (Kandidat) | [Food Rescue App](https://www.prototypefund.de/projects/die-realmhd-app), 2020, MIT | zeigt, wie lange Lebensmittel haltbar sind | Haltbarkeit überschneidet sich. Sind Kassenbon und Rezepte eine echte Restlücke? Läuft die App noch? |
+
+## Danach, eher Nachbarn oder Bausteine
+
+| Unsere Idee | Gefördertes Projekt | Einschätzung ohne Urteil |
+|---|---|---|
+| `medical-report-jargon-translator` (Kandidat) | [Symp-lator](https://www.prototypefund.de/projects/symp-lator), 2023, GPL-3.0 | übersetzt **Symptome** in andere Sprachen, erklärt keine Arztbriefe: wohl andere Aufgabe |
+| `local-offline-ai-docs` (Kandidat) | [SemanticDocuments](https://www.prototypefund.de/projects/semanticdocuments), 2024 | will Dokumente mit strukturierten Informationen versehen; ob es private Dokumente befragen kann, ist offen |
+| `kartierlotse`, `eichflaechen-trainer` (Dosen) | [StayAlive – Insektencounter](https://www.prototypefund.de/projects/stayalive-insektencounter), 2019/20 | nur thematischer Nachbar (Insekten zählen mit KI) |
+| `balkonsolar-verschattung` (hat schon ein Grab) | [OpenPV](https://www.prototypefund.de/projects/openpv), 2024, AGPL-3.0 | Solarpotenzial im Browser. Nur prüfen, ob es als weiterer Beleg ins Grab passt, **kein neues Grab** |
+
+## Auftrag an den Bibliothekar (nach dem Reset)
+
+1. **Keine neue Quelle anlegen.** Der Fund steht als `prototype-fund` im Register, bisher nur mit `https://bewerben.prototypefund.de` als URL. Die Projektliste als URL ergänzen und den Vorfilter im Verlauf vermerken. `quellen match` findet die Projektliste bisher nicht. Als Zugang eintragen: 22 Übersichtsseiten, `/projects` und `/projects/p2` bis `/p22`.
+2. Den Status ehrlich halten: **Übersicht ausgelesen, Einzelprojekte nicht durchsucht.** `[Seite]` gilt nur für gelesene Abschnitte.
+3. Die drei Ideen oben vom `idea-reviewer` prüfen lassen: Projektseite samt Abschlussbericht und Code öffnen. Das sind bekannte Adressen, dafür ist keine Suche nötig. Reicht das nicht, gilt die Grenze von 2 bis 3 Suchen, der Rest kommt in den JSON-Suchauftrag.
+4. Vorher `npm run bib -- find --stamm <Begriff>`, dann Urteile mit `--dry-run` vorbereiten. Ohne klaren Beleg bleibt es `unklar`. Eine Dose wird nicht automatisch begraben.
+5. Erst danach entscheiden, ob sich die zweite Tabelle lohnt. **Nicht alle 433 Seiten abrufen.**
+
+**Sparsam:** ein Reviewer, danach ein Bibliothekar. Keine Teamrunde.
