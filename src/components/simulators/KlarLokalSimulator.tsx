@@ -126,6 +126,7 @@ Kommen Sie dieser Mitwirkungspflicht innerhalb der genannten Frist nicht nach, k
         'Submit via Jobcenter.digital or drop into mailbox with a receipt request before October 2.'
       ],
       extensionDraftDe: `Jobcenter Berlin Mitte
+Kundennummer: [Ihre Kundennummer, falls zur Hand]
 Bedarfsgemeinschaftsnummer (BG): [Ihre BG-Nummer]
 
 Betreff: Antrag auf Fristverlängerung zur Mitwirkungspflicht
@@ -142,6 +143,7 @@ Ich bitte um kurze Eingangsbestätigung.
 Mit freundlichen Grüßen
 [Ihr Name]`,
       extensionDraftEn: `Jobcenter Berlin Mitte
+Customer Number: [Insert Customer Number, if available]
 Case Reference (BG Number): [Insert BG Number]
 
 Subject: Request for Extension of Deadline for Cooperation Requirements
