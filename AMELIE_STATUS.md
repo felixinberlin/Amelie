@@ -1,6 +1,6 @@
 # Amélie Status
 
-Generated: 2026-10-24T17:28:44.142Z
+Generated: 2026-11-02T18:21:23.395Z
 
 ## System
 
@@ -67,5 +67,5 @@ None.
 ## Generated from
 
 * Audit version: 1
-* Commit: 830dd448
-* Branch: fix/retire-gruendungsnavigator-20261024
+* Commit: 65c72bfc
+* Branch: main

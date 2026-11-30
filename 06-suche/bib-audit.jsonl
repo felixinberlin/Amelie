@@ -655,3 +655,4 @@
 {"at":"2026-10-24T17:12:22.155Z","event":"cli","actor":"bibliothekar","cmd":"grab add","ids":["gruendungsnavigator"]}
 {"at":"2026-10-24T17:12:22.374Z","event":"cli","cmd":"quellen retire-dose","actor":"bibliothekar","id":"gruendungsnavigator"}
 {"at":"2026-10-24T17:12:22.592Z","event":"cli","actor":"bibliothekar","runde":"Eigene Ausgliederung — 24.10.2026","cmd":"protokoll add","id":"gruendungsnavigator"}
+{"at":"2026-11-02T18:21:22.394Z","event":"cli","cmd":"quellen add","actor":"bibliothekar","agent":"bibliothekar","runde":"Verwandten-Nachtrag 2026-11-02","id":"startup-archaeology-absurd-website"}

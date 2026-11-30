@@ -37,6 +37,7 @@
 - **Up For Grabs**: [GitHub](https://github.com/up-for-grabs/up-for-grabs.net); projects list themselves with a label `[page]`. A possible bridge for ticket 01 of a tin.
 - **Zenodo** (CERN/OpenAIRE): [support](https://zenodo.org/support) `[page]`. Second route for defensive publication; CC0 must be chosen explicitly (default CC BY 4.0) `[snippet]`.
 - **OSHWA**: [oshwa.org](https://www.oshwa.org/) `[page]`, certification for hardware-adjacent tins.
+- **Startup Archaeology** (`absurd.website`, #63): [archive](https://absurd.website/startup-archaeology/), [100-book library](https://absurd.website/startup-archaeology/books/), [about](https://absurd.website/startup-archaeology/about/), [r/SideProject](https://www.reddit.com/r/SideProject/comments/1xly9r8/i_turned_100_old_science_fiction_books_into_a/) `[page]` (2 Nov 2026). 6,222 fictional inventions excavated from 100 science-fiction books (1818–1965) and translated into Startup Opportunity Cards (first customer, wedge, MVP, risk & moat). Methodological parallel to *Constraint Release*, *Lacunar Bisociation* (Frame B) and the Lab's *Mark* — without prior-art verification, runnable CC0 code or named recipients.
 - **Halfbakery**, **Constant vzw** (Brussels): context only.
 
 **Finding:** no project found that gifts ideas to *named people with a mandate* and ships a runnable skeleton under CC0. This supports finding 1 of the landscape, but it is a negative result from search snippets, not proof.

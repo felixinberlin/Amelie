@@ -23805,6 +23805,65 @@
           "notiz": "Ertrag Dose gruendungsnavigator → Grab gruendungsnavigator; historische Quellenbefunde bleiben erhalten."
         }
       ]
+    },
+    {
+      "id": "startup-archaeology-absurd-website",
+      "name": "Startup Archaeology (absurd.website Nr. 63)",
+      "typ": "L",
+      "kategorie": "referenzsammlung",
+      "rollen": [
+        "ideenquelle",
+        "besetzt-test"
+      ],
+      "tags": [
+        "scifi",
+        "ideenbank",
+        "constraint-release",
+        "venture"
+      ],
+      "urls": [
+        "https://absurd.website/startup-archaeology/",
+        "https://absurd.website/startup-archaeology/books/",
+        "https://absurd.website/startup-archaeology/about/",
+        "https://www.reddit.com/r/SideProject/comments/1xly9r8/i_turned_100_old_science_fiction_books_into_a/"
+      ],
+      "zugang": {
+        "art": "web",
+        "erreichbar": "ja",
+        "wie": ""
+      },
+      "enthaelt": "6.222 aus 100 gemeinfreien Science-Fiction-Romanen (1818–1965, Frankenstein bis E. E. Smith) mit KI ausgegrabene fiktive Erfindungen, vom Plot getrennt und in Startup Opportunity Cards (First Customer, Initial Wedge, MVP, Validation Signal, Risk & Moat, Potenzial-Score) übersetzt.",
+      "fokus": "Nur als Frame-B-Kollisionskatalog (Bisoziation: nackter Mechanismus ohne Fantasy) und als Kontrastprobe für Constraint Release / Mark nutzen; nie als Frame-A-Ankerquelle (keine reale Vollzugslücke, keine empirische Existenzprüfung).",
+      "status": "durchsucht",
+      "statusNotiz": "",
+      "evidenz": "seite",
+      "zuletzt": "2026-11-02",
+      "ertrag": {
+        "dosen": [],
+        "graeber": [],
+        "kandidaten": []
+      },
+      "vektoren": {
+        "q": [
+          2,
+          4,
+          5,
+          5,
+          2,
+          2
+        ],
+        "basis": "bibliothekar",
+        "datum": "2026-11-02"
+      },
+      "verlauf": [
+        {
+          "datum": "2026-11-02",
+          "agent": "bibliothekar",
+          "runde": "Verwandten-Nachtrag 2026-11-02",
+          "notiz": "Startseite, 100-Bücher-Index (/books/), About (/about/) und Beispielkarte #005280 (The Lost World, 1912) im Volltext gelesen; im Verwandten-Dossier und für das Lab dokumentiert.",
+          "status": "durchsucht"
+        }
+      ]
     }
   ]
 }

@@ -102,6 +102,7 @@ export const SISTER_ES = {
     somebodymakethis: 'Comunidad de Reddit donde la gente pide productos; un sitio web cura las mejores ideas.',
     'captn3m0-ideas': 'Lista personal de ideas con CC BY 4.0; quien construye algo recibe una postal.',
     halfbakery: 'Bancos de ideas desde los años 80: mucho recopilado, poco construido.',
+    'startup-archaeology': '6.222 invenciones excavadas de 100 libros antiguos de ciencia ficción (1818–1965) y traducidas en oportunidades de startup.',
     wikihouse: 'Sistemas de casas abiertos con CNC: piezas de contrachapado que encajan sin formación.',
     'atelier-paysan': 'Cooperativa donde agricultores diseñan y construyen sus propias herramientas.',
     'farm-hack': 'Agricultores, diseñadores e ingenieros comparten diseños de herramientas con licencias CC.',

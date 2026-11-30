@@ -7,7 +7,7 @@ Runde 2 hat gezeigt: Überlebende Ideen kommen aus Primärquellen, nicht aus Bra
 
 **Status:** `offen` (Nie gegraben oder nur als Anker genannt.) · `angekratzt` (Eine Suche oder ein Schnipsel; Publikationsliste nicht gelesen.) · `durchsucht` (Publikationsliste/Seite selbst gelesen.) · `erschöpft` (Anker dicht, kein weiterer Kandidat zu erwarten.) · `gesperrt` (Nicht (mehr) nutzen, z. B. Empfänger mit Nachfass-Sperre.)
 
-**Bestand:** 433 Quellen · 37 offen · 200 angekratzt · 169 durchsucht · 19 erschöpft · 8 gesperrt · Evidenz: 268 gelesen, 143 nur Schnipsel, 22 unbekannt.
+**Bestand:** 434 Quellen · 37 offen · 200 angekratzt · 170 durchsucht · 19 erschöpft · 8 gesperrt · Evidenz: 269 gelesen, 143 nur Schnipsel, 22 unbekannt.
 
 **Vektoren Q1–Q6** (1–5, Summe /30): Q1 Ergiebigkeit · Q2 Restpotenzial · Q3 Zugang · Q4 Belastbarkeit · Q5 Geländefreiheit · Q6 Anschluss. `auto` = aus Status/Evidenz/Ertrag abgeleitet, noch nicht bewertet.
 
@@ -408,6 +408,7 @@ Runde 2 hat gezeigt: Überlebende Ideen kommen aus Primärquellen, nicht aus Bra
 | **BA Fachliche Weisungen § 10 SGB II, Stand 01.07.2026 (Rz 10.41b/c)** `ba-fachliche-weisungen-10-sgb-ii-stand-0` | Zumutbarkeit; Rz 10.41b/c Überprüfung der Selbständigkeit nach 12, 24 und 36 Monaten | Webseite | `durchsucht` *(24.10.2026: Ertrag Dose gruendungsnavigator → Grab gruendungsnavigator; historische Quellenbefunde bleiben erhalten.)* | 24.10.2026 | Grab `gruendungsnavigator` | 21* |
 | **Einstiegsgeld-Verordnung (ESGV), gesetze-im-internet.de** `einstiegsgeld-verordnung-esgv-gesetze-im` | Bemessung und Dauer des Einstiegsgelds nach § 16b SGB II | Webseite | `durchsucht` *(24.10.2026: Ertrag Dose gruendungsnavigator → Grab gruendungsnavigator; historische Quellenbefunde bleiben erhalten.)* | 24.10.2026 | Grab `gruendungsnavigator` | 21* |
 | **Jobcenter Wuppertal Ermessenslenkende Weisung zu § 16c SGB II** `jobcenter-wuppertal-ermessenslenkende-we` | Örtliche ermessenslenkende Weisung zu Leistungen für Selbständige nach § 16c SGB II | Webseite | `durchsucht` *(24.10.2026: Ertrag Dose gruendungsnavigator → Grab gruendungsnavigator; historische Quellenbefunde bleiben erhalten.)* | 24.10.2026 | Grab `gruendungsnavigator` | 21* |
+| **Startup Archaeology (absurd.website Nr. 63)** `startup-archaeology-absurd-website` | 6.222 aus 100 gemeinfreien Science-Fiction-Romanen (1818–1965, Frankenstein bis E. E. Smith) mit KI ausgegrabene fiktive Erfindungen, vom Plot getrennt und in Startup Opportunity Cards (First Customer, Initial Wedge, MVP, Validation Signal, Risk & Moat, Potenzial-Score) übersetzt. — **Fokus:** Nur als Frame-B-Kollisionskatalog (Bisoziation: nackter Mechanismus ohne Fantasy) und als Kontrastprobe für Constraint Release / Mark nutzen; nie als Frame-A-Ankerquelle (keine reale Vollzugslücke, keine empirische Existenzprüfung). | Webseite | `durchsucht` *(02.11.2026: Startseite, 100-Bücher-Index (/books/), About (/about/) und Beispielkarte #005280 (The Lost World, 1912) im Volltext gelesen; im Verwandten-Dossier und für das Lab dokumentiert.)* | 02.11.2026 | – | 20 |
 
 **Suchstring:** `<Fach> Datenbank Referenz Schadensfälle` · `<Fach> Arbeitskreis Schulung` — **auf Deutsch zuerst**, wenn eine deutsche Institution das Feld trägt
 

@@ -1,9 +1,9 @@
 {
   "auditVersion": 1,
-  "generatedAt": "2026-10-24T17:28:44.142Z",
+  "generatedAt": "2026-11-02T18:21:23.395Z",
   "repository": {
-    "commit": "830dd448",
-    "branch": "fix/retire-gruendungsnavigator-20261024"
+    "commit": "65c72bfc",
+    "branch": "main"
   },
   "inventory": {
     "doses": 46,

@@ -36,6 +36,7 @@ This is a starter list. Extend it in the log when a collider yields something.
 - **Social rituals:** Stammtisch, tapeo, Kirchweih, Sunday market haggling, the siesta
 - **Biology:** ant stigmergy, mycorrhizal trading, bird mobbing calls, cuttlefish camouflage
 - **Old techniques:** Llull's combinatorial wheels, memory palaces, marginalia, commonplace books
+- **Excavated speculative mechanisms (Frame B only, never Frame A):** pre-1965 science-fiction mechanisms stripped of plot and impossible physics (e.g. the 100-book / 6,222-record index at `absurd.website/startup-archaeology/books/`, 1818–1965)
 - **Recent AI capabilities:** on-device vision, long-context reading of entire archives, voice cloning for accessibility, cheap agentic web actions, video-to-3D reconstruction
 
 ## Decomposition template

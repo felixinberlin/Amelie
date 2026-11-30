@@ -235,6 +235,31 @@
 
 *Evidence: page read, checked 2026-10-01.*
 
+### Startup Archaeology (absurd.website)
+
+**Status:** active · **Place:** Web · absurd.website (Nr. 63) · **Since:** 2026 (absurd.website seit 2020)
+
+> 6,222 inventions excavated from 100 old science-fiction books (1818–1965), translated into present-day startup opportunity cards.
+
+**What they do.** Art and research project on absurd.website (project #63, shared on r/SideProject). 100 classic science-fiction works published between 1818 and 1965 — from Mary Shelley’s "Frankenstein" (45 excavations), Jules Verne and H. G. Wells to Karel Čapek’s "R.U.R.", Kurt Vonnegut ("2 B R 0 2 B") and E. E. Smith ("The Galaxy Primes") — were mined with AI for fictional technical, social and operational mechanisms. Four-step method: (1) Book Mining, (2) Excavation (separate the durable mechanism from plot, magic and impossible physics), (3) Startup Translation (first customer, initial wedge, MVP, validation signal, risk & moat, 1–10 potential score), (4) Connection (link related excavations across books). The result is a searchable archive of 6,222 records and a 100-book source index.
+
+**Model, licence, scale.** Publicly readable web archive (absurd.website releases monthly internet experiments; collector slots and mailing list). Licence of the generated cards not separately stated; source texts 1818–1965 largely public domain.
+
+**Why a sister, where Amélie differs.** Methodological twin of three Amélie components at once: stripping the bare mechanism from the narrative mirrors Lacunar Bisociation (Frame B), asking "what stayed buried for decades until the world became technically ready?" is the exact core of Constraint Release (Engine 4), and the card layout (first customer, wedge, MVP, risk & moat) matches Mark in Amélie-lab. The difference: Startup Archaeology translates everything into unaddressed venture cards without empirical prior-art verification or runnable code; Amélie checks primary sources, builds CC0 skeletons and delivers them to named people with a mandate.
+
+**What Amélie learns.** Old fiction works well as a Frame B collider catalogue (mechanism stripped of fantasy) and as a contrast test for Constraint Release — but never as an anchor source (Frame A must remain a real document with real operational friction). Without an occupancy check, even long-built infrastructure (e.g. C2PA image provenance) is re-emitted as a new startup card.
+
+**Stance when in contact: Watch.** Read as a Frame B inspiration catalogue and benchmark for Mark/Constraint Release; no reason for cold outreach.
+
+**Contact routes**
+
+- <https://absurd.website/startup-archaeology/>: Archive (6,222 excavations) (page read)
+- <https://absurd.website/startup-archaeology/books/>: Source library (100 books, 1818–1965) (page read)
+- <https://absurd.website/startup-archaeology/about/>: Method & project description (page read)
+- <https://www.reddit.com/r/SideProject/comments/1xly9r8/i_turned_100_old_science_fiction_books_into_a/>: Post on r/SideProject (page read)
+
+*Evidence: page read, checked 2026-11-02.*
+
 ## Blueprint commons
 
 *Open plans that actually get built: the executable gift.*
