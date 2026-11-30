@@ -20,7 +20,7 @@ const GROUPS: Record<string, { de: string; en: string }> = {
 const dateOf = (iso: string | null, de: boolean) =>
   iso ? new Date(iso).toLocaleDateString(de ? 'de-DE' : 'en-GB', { day: '2-digit', month: 'short' }) : '–';
 
-/** Zeigt den nächtlich geholten Reddit-Cache (public/data/reddit.json, Atom-Feeds, Reihenfolge = Wochen-Ranking). */
+/** Archiv: letzter Reddit-Cache vom 17.11.2026 (public/data/reddit.json). Reddit hat RSS eingestellt, es kommt nichts Neues. */
 export function RedditView({ lang }: { lang: Language }) {
   const de = lang === 'de';
   const [data, setData] = useState<RedditData | null>(null);
@@ -49,23 +49,29 @@ export function RedditView({ lang }: { lang: Language }) {
           <span className="font-typewriter text-xs uppercase tracking-wider">Reddit</span>
         </div>
         <h2 className="font-amelie text-2xl sm:text-3xl font-bold text-[var(--m-ink)]">
-          {de ? 'Was Reddit diese Woche baut und fragt' : 'What Reddit builds and asks this week'}
+          {de ? 'Reddit-Archiv: Was im November 2026 gebaut und gefragt wurde' : 'Reddit archive: what people built and asked in November 2026'}
         </h2>
         <p className="mt-2 text-sm text-[var(--m-ink-2)] max-w-3xl">
           {de
-            ? 'Wochen-Top der Subreddits, nachts als Cache geholt. Die Reihenfolge ist das Ranking; Scores liefert der Feed nicht. Ein Treffer ist eine Spur, keine Evidenz: vor Nutzung im Besetzt-Test prüfen.'
-            : 'Weekly top of each subreddit, cached overnight. Order is the ranking; the feed has no scores. A hit is a lead, not evidence: check it in the occupied-test before use.'}
+            ? 'Letzte Wochen-Bestenliste der Subreddits. Die Reihenfolge ist das damalige Ranking, ohne Scores. Ein Treffer ist eine Spur, keine Evidenz: vor Nutzung im Besetzt-Test prüfen.'
+            : 'The last weekly top list of each subreddit. Order is the ranking at the time, without scores. A hit is a lead, not evidence: check it in the occupied-test before use.'}
         </p>
-        {data && (
-          <p className="mt-1 text-xs font-typewriter text-[var(--m-ink-3)]">
-            {de ? 'Stand' : 'As of'} {new Date(data.generatedAt).toLocaleString(de ? 'de-DE' : 'en-GB')}
-          </p>
-        )}
+        <p role="note" className="mt-3 flex items-start gap-2 max-w-3xl rounded-xl border border-[var(--m-line-strong)] p-3 text-sm text-[var(--m-ink)]">
+          <AlertTriangle className="w-4 h-4 mt-0.5 shrink-0" />
+          <span>
+            <strong>
+              {de ? 'Archiv' : 'Archive'}
+              {data && ` · ${de ? 'Stand' : 'as of'} ${new Date(data.generatedAt).toLocaleDateString(de ? 'de-DE' : 'en-GB', { timeZone: 'Europe/Berlin' })}`}
+            </strong>
+            {'. '}
+            {de ? 'Reddit hat RSS eingestellt. Diese Liste wird nicht mehr aktualisiert.' : 'Reddit has discontinued RSS. This list is no longer updated.'}
+          </span>
+        </p>
       </div>
 
       {failed && (
         <p className="text-sm text-[var(--m-ink-2)]">
-          {de ? 'Noch kein Cache vorhanden. Der nächtliche Lauf legt public/data/reddit.json an.' : 'No cache yet. The nightly run creates public/data/reddit.json.'}
+          {de ? 'Das Archiv konnte nicht geladen werden.' : 'The archive could not be loaded.'}
         </p>
       )}
 
@@ -106,7 +112,7 @@ export function RedditView({ lang }: { lang: Language }) {
                 <AlertTriangle className="w-3.5 h-3.5" />
                 {f.posts.length
                   ? (de ? `Alter Stand, letzter Abruf schlug fehl (${f.error})` : `Old snapshot, last fetch failed (${f.error})`)
-                  : (de ? `Noch nicht geholt (${f.error ?? 'offen'})` : `Not fetched yet (${f.error ?? 'pending'})`)}
+                  : (de ? 'Keine Beiträge im Archiv' : 'No posts in the archive')}
               </p>
             )}
             <ol className="space-y-3">

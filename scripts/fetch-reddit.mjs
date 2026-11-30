@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Amélie: nächtlicher Reddit-Cache.
+ * Amélie: Reddit-Cache. STILLGELEGT seit 30.11.2026: Reddit hat RSS eingestellt, alle Feeds antworten mit 404.
+ * Nicht ausführen und die Sperre nicht umgehen. public/data/reddit.json bleibt als Archiv (Stand 17.11.2026).
  *
  * Holt pro Subreddit den öffentlichen Atom-Feed (top.rss?t=week) und schreibt
  * public/data/reddit.json. Reddit begrenzt streng (Netztest 29.09.2026: etwa ein Abruf

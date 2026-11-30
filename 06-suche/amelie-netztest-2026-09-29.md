@@ -1,5 +1,7 @@
 # Netztest Cloud-Sitzung (29.09.2026)
 
+> **Überholt (30.11.2026):** Reddit hat RSS eingestellt, angekündigt für den 13.11.2026 ([TechCrunch](https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/)). Seit dem 18.11. antworten alle 12 Feeds mit 404, eine Stichprobe von einem zweiten Anschluss ebenso. Der nächtliche Job ist entfernt, `public/data/reddit.json` bleibt als Archiv vom 17.11.2026. `npm run fetch:reddit` nicht mehr ausführen und keine Umgehung bauen. Alle Reddit-Empfehlungen unten sind überholt.
+
 Getestet mit `curl` über den Agent-Proxy der Cloud-Umgebung, User-Agent `Mozilla/5.0 AmelieResearch/1.0`. Geprüft wurden Status, Größe und bei den Social-/Trend-Quellen auch der Inhalt. Bei den Behörden-Seiten wurden nur Status und Größe geprüft, nicht der Text. Evidenz ist eine Momentaufnahme. Das Register (`src/data/quellen.json`) ist nicht verändert; Nachzug über den Bibliothekar (`npm run quellen -- rate|log`).
 
 ## 1. Trending / „most growing" auf GitHub
