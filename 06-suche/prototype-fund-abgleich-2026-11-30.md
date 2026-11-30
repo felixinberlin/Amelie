@@ -24,7 +24,9 @@ Alle 433 Titel gelesen (einige am Ende gekürzt) und mit den Namen unserer ungep
 | `medical-report-jargon-translator` | Symp-lator übersetzt Symptome, keine Arztbriefe |
 | `self-hosted-family-vault` | memoorje regelt den digitalen Nachlass, keine Fotosammlung |
 
-## MappingTheLaw (eigenes Projekt)
+## MappingTheLaw (Amélie-Idee, eigenes Projekt)
+
+**Einordnung (Félix, 30.11.2026):** MappingTheLaw zählt zu den Amélie-Ideen. Félix setzt es selbst um, es wird nicht verschenkt: **keine Dose und kein Grab**.
 
 [MappingTheLaw](https://github.com/felixinberlin/MappingTheLaw) ist ein offener Wissensgraph zum Sozialrecht mit Fundstellen und Geltungszeitraum. Code unter Apache-2.0, Daten unter CC BY 4.0, **fachlich noch nicht geprüft**. Die Stichwortsuche in Dosen, Kandidaten, Gräbern und 201 Beschreibungen von Lab-Ideen fand **keine Idee mit demselben Kern, also kein Grab**.
 
