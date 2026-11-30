@@ -1,6 +1,8 @@
 # Amélie von der Kommandozeile
 
-Stand 01.10.2026. Alles in diesem Blatt läuft **ohne Claude-Code-Sitzung**: im Terminal, in Shell-Skripten, per cron. Die Agenten der Crew sind eigenständige Programme mit eigener Gesprächsschleife gegen ein Modell (Gemini über Vertex AI, Claude direkt oder über Vertex). Sie lesen dieselben Agentendefinitionen (`.claude/agents/*.md`) und Skills (`.claude/skills/`) wie die Claude-Code-Subagenten.
+> **Ohne Vertex (30.11.2026):** Dieses Blatt beschreibt den API-Weg. Für Websuche und ganze Runden zuerst `amelie-werkzeugplan.md` lesen: Der Gemini-Gratis-Schlüssel hat keine geerdete Suche.
+
+Stand 01.10.2026, Anbieter aktualisiert am 30.11.2026. Alles in diesem Blatt läuft **ohne Claude-Code-Sitzung**: im Terminal, in Shell-Skripten, per cron. Die Agenten der Crew sind eigenständige Programme mit eigener Gesprächsschleife gegen ein Modell (Gemini oder Claude per API-Schlüssel, OpenRouter und andere OpenAI-kompatible Anbieter). Sie lesen dieselben Agentendefinitionen (`.claude/agents/*.md`) und Skills (`.claude/skills/`) wie die Claude-Code-Subagenten.
 
 Für Menschen ohne Technik: [`amelie-agenten-fuer-menschen.md`](amelie-agenten-fuer-menschen.md).
 Node-PATH, falls nötig: `export PATH="/home/felix/.nvm/versions/node/v26.3.1/bin:$PATH"`.
@@ -30,23 +32,21 @@ npm run bib -- abschluss                               # export:data → lint �
 ## 2. Einrichten
 
 1. **SDKs** (stehen nicht in `package.json`, nach jedem `npm install` neu):
-   `npm i --no-save @google/genai @anthropic-ai/sdk @anthropic-ai/vertex-sdk`
+   `npm i --no-save @google/genai` (Gemini) oder `@anthropic-ai/sdk` (Claude). OpenRouter und Mistral brauchen kein SDK.
 2. **Modelle:** `scripts/model-compare/models.example.json` nach `scripts/model-compare/models.local.json` kopieren (git-ignoriert) und Modell-Ids eintragen. Für die Crew zusätzlich:
 
    ```json
    {
      "crew": "gemini-flash",
-     "agents": { "idea-reviewer": "gemini-pro", "bibliothekar": "gemini-pro" },
      "models": [
-       { "id": "gemini-flash", "provider": "gemini", "model": "gemini-2.5-flash", "vertex": true, "project": "amelie-agents", "location": "global", "price": { "in": 0.3, "out": 2.5 } },
-       { "id": "gemini-pro",   "provider": "gemini", "model": "gemini-2.5-pro",   "vertex": true, "project": "amelie-agents", "location": "global", "price": { "in": 1.25, "out": 10 } }
+       { "id": "gemini-flash", "provider": "gemini", "model": "gemini-3.8-flash", "vertex": false, "price": { "in": 0.75, "out": 3.75 } }
      ]
    }
    ```
 
    Modellwahl je Lauf: `--model` → `agents.<agent>` → `crew` → `librarian` → `judge` → erstes Modell. Preise sind Dollar je Million Token und nur für die Kostenzeile; **bitte gegen die Preisseite des Anbieters prüfen**, sie stehen hier als Beispiel.
-3. **Zugang:** Vertex AI über `gcloud auth application-default login` (Projekt `amelie-agents`), oder `GEMINI_API_KEY`, oder `ANTHROPIC_API_KEY`.
-4. **Websuche:** Die Agenten suchen über den Suchdienst des Schwesterprojekts (Gratis-Kontingent). `AMELIE_LAB=/pfad/zum/lab-repo` setzen, wenn das Lab nicht als `../Amelie-lab` daneben liegt (es braucht dort `.venv` und `agents/search_service.py`). Ohne Lab nimmt das Kit die Suche des Anbieters (`--search` erzwingt das).
+3. **Zugang:** Schlüssel in `.env` (git-ignoriert): `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `MISTRAL_API_KEY` usw. `ANTHROPIC_API_KEY` **nicht dauerhaft setzen**: Claude Code rechnet sonst über die API statt über das Abo ab. Kein Vertex, kein `gcloud auth`.
+4. **Websuche:** **Derzeit ohne funktionierenden Gratis-Weg:** `web_search` nutzt den Suchdienst des Schwesterprojekts, und unser Schlüssel hat keine geerdete Suche. Das Programm schaltet dort Vertex immer aus, die Suche meldet dann einen Fehler. Das heißt „nicht geprüft“, nie „frei“. `web_fetch` für bekannte Adressen funktioniert weiter. Sobald der Dienst wieder nutzbar ist: `AMELIE_LAB=/pfad/zum/lab-repo` setzen, wenn das Lab nicht als `../Amelie-lab` daneben liegt (es braucht dort `.venv` und `agents/search_service.py`). Ohne Lab nimmt das Kit die Suche des Anbieters (`--search` erzwingt das).
 
 ---
 
@@ -237,12 +237,12 @@ case $? in 0) echo ok ;; 3) echo "unvollständig: $(node -p 'require("./rev.json
 | `npm run bib -- …`, `lint`, `test`, `export:data` | 0 | Gedächtnis lesen, Drift-Guards, Tests |
 | `npm run lab -- list \| review <pr> --no-agent` | 0 | Lab-PR maschinell prüfen |
 | `npm run agent -- … --mock`, `npm run teamrunde -- … --mock` | 0 | Kette prüfen |
-| `npm run agent -- <agent> …` (Gemini über Vertex AI) | Guthaben des Labs, etwa 0,01 bis 0,30 USD je Lauf (Schätzung aus dem Lab, nicht die Rechnung) | ein Agent |
+| `npm run agent -- <agent> …` (API-Schlüssel) | je nach Anbieter; Gratis-Grenzen in `amelie-werkzeugplan.md` | ein Agent |
 | `npm run teamrunde -- …` | etwa die Summe von fünf Läufen | eine Runde |
-| Lab-Suchdienst | 5000 Suchen im Monat gratis, danach 14 USD je 1000 | Websuche der Agenten |
+| Lab-Suchdienst (ruht) | 5.000 freie Suchen im Monat nur in der **bezahlten** Gemini-Stufe, danach 14 USD je 1.000 | Websuche der Agenten |
 | Claude-Code-Subagenten (`.claude/agents`) | Claude-Credits | Packer, Demo-Builder, Venture; alles, was Code baut |
 
-Stand im Lab (`runner.py --costs`, Schätzung): 250 USD Guthaben, 3,26 USD ausgegeben, 37 Läufe, im Mittel 0,09 USD je Lauf. **Nicht geprüft:** Preise gegen die Cloud Console, Abo-Grenzen von Google- und Claude-Konten.
+Historischer Stand aus der Vertex-Zeit, **kein verfügbares Guthaben** (`runner.py --costs`, Schätzung): 250 USD Guthaben, 3,26 USD ausgegeben, 37 Läufe, im Mittel 0,09 USD je Lauf. **Nicht geprüft:** Preise gegen die Cloud Console, Abo-Grenzen von Google- und Claude-Konten.
 
 ---
 

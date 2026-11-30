@@ -49,6 +49,6 @@ Bericht liegt nach jedem Lauf unter `/tmp/amelie-lab-pr-<nr>-bericht.md`. Exit 0
 
 ## Einrichten des Agenten
 
-Wie beim Modellvergleich (`06-suche/amelie-modellvergleich.md`): `npm i --no-save @anthropic-ai/sdk @anthropic-ai/vertex-sdk @google/genai`, dann `scripts/model-compare/models.local.json` anlegen, Zugang setzen (`ANTHROPIC_API_KEY`, `GOOGLE_CLOUD_PROJECT` oder `GEMINI_API_KEY`). Die Adapter sind in dieser Umgebung nicht gegen die Live-APIs gelaufen; die Schleife und die Werkzeuge sind mit einem geskripteten Adapter getestet (`src/utils/labReview.test.ts`).
+Wie beim Modellvergleich (`06-suche/amelie-modellvergleich.md`): `npm i --no-save @anthropic-ai/sdk @google/genai`, dann `scripts/model-compare/models.local.json` anlegen, Zugang setzen (`GEMINI_API_KEY` oder `OPENROUTER_API_KEY` in `.env`; kein Vertex, siehe `amelie-werkzeugplan.md`). Die Adapter sind in dieser Umgebung nicht gegen die Live-APIs gelaufen; die Schleife und die Werkzeuge sind mit einem geskripteten Adapter getestet (`src/utils/labReview.test.ts`).
 
 Code: `scripts/lab-review.mjs` (CLI), `scripts/lab-review-lib.mjs` (Regeln), `scripts/lab-librarian-agent.mjs` (Agent), `scripts/agent-kit.mjs` (Kit: CLI, Dateien, Skills, Unter-Agenten; auch für andere eigenständige Agenten nutzbar). Tests: `src/utils/labReview.test.ts`, `src/utils/agentKit.test.ts`.

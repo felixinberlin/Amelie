@@ -237,7 +237,7 @@ export function createKit({ root, makeAdapter, depth = 0, ledger = { agentCalls:
       const q = String(a?.question ?? '').trim();
       if (q.length < 5) return 'Fehler: question ist zu kurz.';
       const n = Math.min(3, Math.max(1, Number(a?.max_queries) || 2));
-      const r = spawnSync(join(labDir, '.venv/bin/python'), ['-m', 'agents.search_service', q, '--max-queries', String(n)], { cwd: labDir, encoding: 'utf8', timeout: 120_000, maxBuffer: 8 * 1024 * 1024 });
+      const r = spawnSync(join(labDir, '.venv/bin/python'), ['-m', 'agents.search_service', q, '--max-queries', String(n)], { cwd: labDir, encoding: 'utf8', timeout: 120_000, maxBuffer: 8 * 1024 * 1024, env: { ...process.env, GOOGLE_GENAI_USE_VERTEXAI: 'false' } }); // kein Vertex (30.11.2026), auch wenn die Shell es noch setzt
       const out = String(r.stdout ?? '').trim();
       if (r.status !== 0 || !out) return `Fehler: Suche fehlgeschlagen (Exit ${r.status}): ${String(r.stderr ?? '').split('\n').filter((l) => !/AFC|automatic function/i.test(l)).join(' ').slice(-400)}`;
       return out.slice(0, MAX_OUT);

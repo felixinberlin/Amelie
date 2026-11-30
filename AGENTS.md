@@ -61,9 +61,9 @@ Wenn du ein Ticket, ein Kriterium oder eine Dosen-Beschreibung änderst, musst d
 
 ## 4. Technische Umgebung & Befehle
 
-* **Vertex-Credits ausgeschöpft (Félix, 08.10.2026):** Keine Vertex-basierten Lab-, Vergleichs- oder Teamrunden starten, bis Félix neue Credits ausdrücklich bestätigt. Teamarbeit in dieser Sitzung läuft über die verfügbaren nativen Agenten; keine Vertex-Modellaufrufe.
+* **Ohne Vertex (Félix, 30.11.2026; ersetzt den Vertex-Stopp vom 08.10.2026):** Das Vertex-Kontingent ist aufgebraucht. Keine Vertex-Aufrufe, auch nicht für die Suche, und nicht darauf warten. Stattdessen: native Agenten über die Abos (Claude Pro, ChatGPT Plus/`codex`, Google AI Pro/`agy`), Gratis-Schlüssel nur für kleine Aufgaben, Browser-Dienste (NotebookLM, Deep Research, DeepSeek) als unbestätigte Spur. **Der Gemini-Schlüssel hat keine geerdete Suche** (getestet). Bezahltes nur nach Ja von Félix. Parallele Recherche: je Agent eine eigene Ergebnisdatei, während der Suche keine Absprache, Bibliothekar als einziger Schreiber. **Vor Modell- oder Suchläufen lesen:** `06-suche/amelie-werkzeugplan.md` (Grenzen, Anbieterliste, Plan, offene Entscheidungen).
 
-* **Stand-in-Läufe (14.10.2026):** Solange Vertex gestoppt ist, übernimmt ein Claude-Subagent das Denken der Engines; Suchen laufen über den geerdeten Suchdienst des Labs (WebSearch nur als Rückfall), Kennzeichnung `[stand-in]`, nie Ersatz für einen Live-Lauf, nicht für Mark/Ventures. Handbuch `06-suche/amelie-stand-in-laeufe.md`.
+* **Stand-in-Läufe:** Claude-Subagenten oder andere native Agenten übernehmen das Denken der Engines. Gesucht wird mit der eigenen Websuche des Agenten; der Lab-Suchdienst ruht, bis ein Weg ohne Vertex entschieden ist. Kennzeichnung `[stand-in]` mit Anbieter und Suchweg, nicht für Mark/Ventures. Handbuch `06-suche/amelie-stand-in-laeufe.md`.
 * **Node.js:** Node v26 liegt unter `/home/felix/.nvm/versions/node/v26.3.1/bin/node`.  
   Falls `node` in einer Subshell nicht gefunden wird:  
   `export PATH="/home/felix/.nvm/versions/node/v26.3.1/bin:$PATH"`

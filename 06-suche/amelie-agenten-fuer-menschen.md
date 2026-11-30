@@ -59,7 +59,7 @@ flowchart TD
 |---|---|---|
 | Wie | Claude startet Subagenten aus `.claude/agents/` | `npm run agent -- <agent>` oder `npm run teamrunde -- "<Thema>"` |
 | Modell | Claude | Gemini oder Claude über die eigene API, frei wählbar je Agent |
-| Kosten | Claude-Credits | API-Guthaben (Gemini über Vertex AI: Cent-Beträge je Lauf) |
+| Kosten | Claude-Credits | Gratis-Stufe oder API-Guthaben, je nach Schlüssel (kein Vertex, siehe `amelie-werkzeugplan.md`) |
 | Wer | alle acht Rollen | Scout, Kollider, Inversion, Reviewer, Bibliothekar |
 | Anweisungen | dieselben Agentendefinitionen und Skills | dieselben Agentendefinitionen und Skills |
 | Automatisierbar | nein | ja: Skripte, cron, JSON-Ausgabe, feste Exit-Codes |

@@ -90,11 +90,11 @@ Years of experience in a stack (TYPO3, WordPress, Laravel, Rails, Kubernetes, da
 
 ### Google · Gemini API free tier
 
-**Fit:** try now · **Provider:** Google · **Value:** Free without a card, rate-limited per minute and day (reports: Flash about 1,500 requests a day, Pro about 50), 1M token context
+**Fit:** try now · **Provider:** Google · **Value:** Selected models free, rate-limited per minute and day; no grounded Google Search with our key (tested 30 Nov 2026)
 
 **Who may.** Anyone with a Google account. Google guarantees no fixed limits; they appear per project in AI Studio and were cut recently.
 
-**For Félix.** Use at once for lab runs and occupancy checks (agents already run on Gemini). Too small for full team rounds.
+**For Félix.** Only for small tasks without search; not for occupancy checks or full team rounds. Details: 06-suche/amelie-werkzeugplan.md.
 
 <https://ai.google.dev/gemini-api/docs/rate-limits> (search snippet, verify, 2026-10-01)
 
@@ -104,7 +104,7 @@ Years of experience in a stack (TYPO3, WordPress, Laravel, Rails, Kubernetes, da
 
 **Who may.** Start tier: company under 24 months with a working MVP. Scale: institutional investor funding (grants and crowdfunding do not count).
 
-**For Félix.** The lab already runs on Vertex AI (project amelie-agents). The Start tier would be reachable once a company exists (for example for the ventures branch); do not use the CC0 core for it.
+**For Félix.** The earlier Vertex quota of the lab is used up (30 Nov 2026). The Start tier would be reachable once a company exists (for example for the ventures branch); do not use the CC0 core for it.
 
 <https://cloud.google.com/startup> (search snippet, verify, 2026-10-01)
 

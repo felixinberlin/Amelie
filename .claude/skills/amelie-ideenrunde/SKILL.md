@@ -83,7 +83,7 @@ Kurz, auf Deutsch, locker (Félix mischt Spanisch/Englisch, das darf zurückkomm
 
 Kein Packen von Dosen in derselben Runde, außer der Nutzer bittet darum — Format dann in `references/dose-format.md`.
 
-> **Stand-in-Lauf (Vertex gestoppt):** Läuft die Existenzprüfung über einen Claude-Subagenten statt über das Modell der Engine, Suchen über den geerdeten Suchdienst des Labs (WebSearch nur als Rückfall), im Beleg `[stand-in]` vermerken, nur gelieferte Seiten als `evidenz=seite`. Details: `06-suche/amelie-stand-in-laeufe.md`.
+> **Stand-in-Lauf (ohne Vertex):** Übernimmt ein nativer Agent (Claude, Codex, `agy`) die Existenzprüfung, sucht er mit seiner eigenen Websuche, nicht über den Lab-Suchdienst. Im Beleg `[stand-in, <Anbieter>, Suche: <Weg>]` vermerken; `evidenz=seite` nur für selbst geöffnete Seiten. Details: `06-suche/amelie-stand-in-laeufe.md`, Grenzen: `06-suche/amelie-werkzeugplan.md`.
 
 ## Woran man merkt, dass es wirkt
 

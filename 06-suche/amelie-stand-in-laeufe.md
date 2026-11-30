@@ -1,40 +1,25 @@
-# Stand-in-Läufe: Claude-Subagenten statt Vertex-Modell
+# Stand-in-Läufe: native Agenten statt Vertex-Modell
 
-Stand 14.10.2026 (Félix hat die Übernahme der Lab-Methode freigegeben). Vorlage: `Amelie-lab/docs/STAND-IN-RUNS.md` (Lab-Commit 3bb78ee2).
+Stand 30.11.2026: **Vertex fällt dauerhaft weg**, die Suche ist neu geregelt. Ursprung 14.10.2026 (Félix hat die Übernahme der Lab-Methode freigegeben). Vorlage: `Amelie-lab/docs/STAND-IN-RUNS.md` (Lab-Commit 3bb78ee2).
 
 ## Wann
 
-Solange Vertex-Modellaufrufe gestoppt sind (`AGENTS.md` §4, „Vertex-Credits"), ein Engine-Lauf aber gewünscht ist: `ideen-scout` / `amelie-ideenrunde` (Existenzprüfung), `bisoziations-kollider`, `inversions-agent`, `constraint-release-agent`, `idea-reviewer`. Ein Claude-Subagent übernimmt das Denken Stufe für Stufe und folgt dem Skill- bzw. Direktiventext der Engine. Er schreibt nur seine Ergebnisdatei bzw. seinen Logabschnitt, keinen Code.
+Da Vertex nicht mehr verfügbar ist (`AGENTS.md` §4, „Ohne Vertex“), ein Engine-Lauf aber gewünscht ist: `ideen-scout` / `amelie-ideenrunde` (Existenzprüfung), `bisoziations-kollider`, `inversions-agent`, `constraint-release-agent`, `idea-reviewer`. Ein Claude-Subagent (oder ein anderer nativer Agent) übernimmt das Denken Stufe für Stufe und folgt dem Skill- bzw. Direktiventext der Engine. Er schreibt nur seine Ergebnisdatei bzw. seinen Logabschnitt, keinen Code.
 
-**Nicht für Mark / Ventures:** Dort müssen alle zitierten Seiten geholt und Fakten geprüft werden; ein Stand-in würde das vortäuschen. Auf Vertex warten.
+**Nicht für Mark / Ventures:** Dort müssen alle zitierten Seiten geholt und Fakten geprüft werden; ein Stand-in würde das vortäuschen. Nicht auf Vertex warten: Félix entscheidet das neue Verfahren (`amelie-werkzeugplan.md` §8).
 
 ## Regeln
 
-1. **Ein Stand-in ersetzt nie einen Live-Lauf.** Sagt Félix, dass Vertex wieder da ist, wird dieselbe Absicht live wiederholt und verglichen.
-2. **Kennzeichnung:** Im Lab-Lauf steht `stand-in` im Feld `model` (`"claude-subagent (stand-in, Vertex unavailable; searches: Lab grounded search service)"`). In Amélie-Logs und im Prüfprotokoll steht `[stand-in]` im Beleg bzw. in der Abschnittseinleitung der Runde.
+1. **Ein Stand-in ersetzt nie einen Live-Lauf.** Wählt Félix einen neuen Live-Weg (z. B. einen API-Schlüssel mit Suche), kann dieselbe Absicht dort wiederholt und verglichen werden.
+2. **Kennzeichnung:** Im Lab-Lauf steht `stand-in` im Feld `model` (`"claude-subagent (stand-in; searches: WebSearch)"`). In Amélie-Logs und im Prüfprotokoll steht `[stand-in]` im Beleg bzw. in der Abschnittseinleitung der Runde.
 3. **Zitierbar als `[Seite]` / `evidenz=seite` ist nur, was eine Suche tatsächlich als Seite geliefert hat.** Jede Suche behält ihre Seiten im Protokoll. Keine Seite, kein `seite`: dann `schnipsel`.
-4. **Keine Interna in Suchfragen** (Vokabular, Urteile, Pfade von Amélie): Die Schwärzungsschranke des Dienstes lehnt sie ab. Fragen einfach, klar, in sich verständlich formulieren.
-5. **Existenzurteile (`frei`/`besetzt`/…) fällt Amélie**, nicht der Lab-Lauf. Treffer des Dienstes sind Spuren, keine Urteile.
+4. **Keine Interna in Suchfragen** (Vokabular, Urteile, Pfade von Amélie): Bei der eigenen Websuche prüft das keine Schranke mehr, also selbst darauf achten. Fragen einfach, klar, in sich verständlich formulieren.
+5. **Existenzurteile (`frei`/`besetzt`/…) fällt Amélie**, nicht der Lab-Lauf. Suchtreffer sind Spuren, keine Urteile.
 
-## Suche: Dienst oder WebSearch
+## Suche
 
-**Standard: Googles geerdeter Suchdienst des Labs** (eine Gemini-Flash-Anfrage mit Google Search je Frage, Projekt `amelie-agents`). Er läuft durch die Schwärzungsschranke, zählt gegen die Quote und archiviert die Rohantwort (lokal, git-ignoriert).
-
-```sh
-cd /home/felix/amelie/Amelie-lab && \
-GOOGLE_GENAI_USE_VERTEXAI=true GOOGLE_CLOUD_PROJECT=amelie-agents GOOGLE_CLOUD_LOCATION=us-central1 \
-.venv/bin/python -m agents.search_service "<einfache Frage>" \
-  --run-id <id> --n <k> --requester <name> --language de --max-queries 3 --json
-```
-
-* `--run-id` z. B. `<engine>-<YYYYMMDDTHHMMSS>-<slug>`; `--n` zählt die Suchen des Laufs hoch (Anfrage-ID `<run-id>-s<n>`); `--requester` ist der Engine-/Agentenname.
-* `--json` liefert `request_id`, `status`, `pages`, `queries`, `queries_used`, `answer`. Nur die gelieferten `pages` dürfen als Beleg stehen.
-* Quote vorher ansehen: `cd /home/felix/amelie/Amelie-lab && .venv/bin/python runner.py --status`.
-* Voraussetzung: Lab-`.venv` und Vertex-Zugangsdaten (Application Default Credentials). Der Dienst ist **kein** Modellaufruf der gestoppten Engines, aber Vertex-Verbrauch: Nutzung mit Félix abgesprochen (14.10.2026).
-
-**WebSearch/WebFetch** nur, wenn der Dienst nicht läuft (`.venv`/Zugangsdaten fehlen, Fehlerstatus, Quote leer) oder um eine vom Dienst gelieferte Seite selbst zu lesen. Dann im Beleg ausdrücklich `[stand-in, Suche: WebSearch]` vermerken; nichts ist archiviert oder gezählt, also jede Suche mit ihren gelieferten Seiten festhalten.
-
-Faustregel: Entdecken und Existenzspuren (viele, breite Fragen) über den Dienst; eine bekannte Seite lesen oder Wortlaut prüfen über WebFetch.
+* **Standard: die eigene Websuche des Agenten** (Claude: WebSearch/WebFetch; Codex und `agy` erst, wenn ihr Suchweg geprüft ist). Jede Suche mit ihren gelieferten Seiten festhalten, weil sie sonst nirgends archiviert oder gezählt wird. Im Beleg steht `[stand-in, <Anbieter>, Suche: <Weg>]`.
+* **Der geerdete Suchdienst des Labs ruht.** Er lief über Vertex. Unser Gemini-Schlüssel hat keine geerdete Suche (Test vom 30.11.2026), und der Zähler „5000 frei“ in `runner.py --status` beweist kein Guthaben. Weder die alten Vertex-Variablen setzen noch zusätzliche Schlüssel ausprobieren. Er läuft erst wieder, wenn Félix den Weg und die Archivierung geklärt hat: `amelie-werkzeugplan.md` §2 und §8.
 
 ## Tore vor der Übergabe (wie bei einem Live-Lauf)
 

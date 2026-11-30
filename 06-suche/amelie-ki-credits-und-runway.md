@@ -90,11 +90,11 @@ Jahre Erfahrung in einem Stack (TYPO3, WordPress, Laravel, Rails, Kubernetes, Da
 
 ### Google · Gemini-API-Gratisstufe
 
-**Passung:** jetzt versuchen · **Anbieter:** Google · **Wert:** Kostenlos ohne Karte, begrenzt pro Minute und Tag (Berichte: Flash ca. 1.500 Anfragen am Tag, Pro ca. 50), 1 Mio. Token Kontext
+**Passung:** jetzt versuchen · **Anbieter:** Google · **Wert:** Ausgewählte Modelle kostenlos, begrenzt pro Minute und Tag; keine geerdete Google-Suche mit unserem Schlüssel (Test 30.11.2026)
 
 **Wer darf.** Jede Person mit Google-Konto. Google nennt keine festen Zusagen; die Grenzen stehen je Projekt in AI Studio und wurden zuletzt gesenkt.
 
-**Für Félix.** Sofort für Lab-Läufe und Besetzt-Prüfungen nutzen (Agenten laufen schon über Gemini). Für ganze Teamrunden zu klein.
+**Für Félix.** Nur für kleine Aufgaben ohne Suche; nicht für Besetzt-Prüfungen oder ganze Teamrunden. Details: 06-suche/amelie-werkzeugplan.md.
 
 <https://ai.google.dev/gemini-api/docs/rate-limits> (Suchschnipsel, prüfen, 2026-10-01)
 
@@ -104,7 +104,7 @@ Jahre Erfahrung in einem Stack (TYPO3, WordPress, Laravel, Rails, Kubernetes, Da
 
 **Wer darf.** Start-Stufe: Firma unter 24 Monaten mit lauffähigem MVP. Scale: Finanzierung durch institutionelle Investoren (Förderungen und Crowdfunding zählen nicht).
 
-**Für Félix.** Das Lab läuft schon über Vertex AI (Projekt amelie-agents). Die Start-Stufe wäre erreichbar, wenn eine Firma gegründet ist (etwa für den Ventures-Zweig); dafür nicht den CC0-Kern verwenden.
+**Für Félix.** Das bisherige Vertex-Kontingent des Labs ist aufgebraucht (30.11.2026). Die Start-Stufe wäre erreichbar, wenn eine Firma gegründet ist (etwa für den Ventures-Zweig); dafür nicht den CC0-Kern verwenden.
 
 <https://cloud.google.com/startup> (Suchschnipsel, prüfen, 2026-10-01)
 

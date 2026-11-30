@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { DELEGABLE, cliDenied, createKit, listAgents, listSkills, loadSkill, parseAgentDef, safePath, toolsForAgent } from '../../scripts/agent-kit.mjs';
@@ -218,5 +218,22 @@ describe('jeder Lauf eines PR wird einzeln geprüft', () => {
     expect(crash.covered).toBe(2);
     expect(crash.text).toContain('Agent ausgefallen: Anbieter tot');
     expect(crash.text).toContain('Geprüft: 2 von 3');
+  });
+});
+
+describe('agent-kit: Websuche ohne Vertex', () => {
+  it('schaltet Vertex für den Lab-Suchdienst aus, auch wenn die Shell es verlangt', async () => {
+    const lab = mkdtempSync(join(tmpdir(), 'lab-'));
+    mkdirSync(join(lab, '.venv/bin'), { recursive: true });
+    const py = join(lab, '.venv/bin/python');
+    writeFileSync(py, '#!/bin/sh\necho "vertex=$GOOGLE_GENAI_USE_VERTEXAI"\n');
+    chmodSync(py, 0o755);
+    const before = process.env.GOOGLE_GENAI_USE_VERTEXAI;
+    process.env.GOOGLE_GENAI_USE_VERTEXAI = 'true';
+    try {
+      expect(await createKit({ root: ROOT, labDir: lab }).handlers.web_search({ question: 'Eine Testfrage' })).toBe('vertex=false');
+    } finally {
+      if (before === undefined) delete process.env.GOOGLE_GENAI_USE_VERTEXAI; else process.env.GOOGLE_GENAI_USE_VERTEXAI = before;
+    }
   });
 });

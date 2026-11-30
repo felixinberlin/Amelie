@@ -351,7 +351,7 @@ describe('CLI', () => {
     const d = cli(['run', '--thema', 'Testthema', '--dry-run']);
     expect(d.status, d.stderr).toBe(0);
     expect(d.stdout).toMatch(/Dry-run: 12 Läufe/);
-    const bad = cli(['run', '--thema', 'Testthema', '--models', 'gemini']);
+    const bad = cli(['run', '--thema', 'Testthema', '--models', 'openrouter-beispiel']);
     expect(bad.status).toBe(1);
     expect(bad.stderr).toMatch(/Nicht startklar/);
     expect(cli(['run']).stderr).toMatch(/--thema/);
@@ -361,7 +361,8 @@ describe('CLI', () => {
   it('models listet die Konfiguration', () => {
     const r = cli(['models']);
     expect(r.status).toBe(0);
-    expect(r.stdout).toMatch(/claude-opus\s+vertex-claude\s+claude-opus-5-5/);
+    expect(r.stdout).toMatch(/gemini-flash\s+gemini\s+gemini-3\.8-flash/);
+    expect(r.stdout).not.toMatch(/vertex/i); // kein Vertex in der Vorlage (30.11.2026)
   });
 });
 

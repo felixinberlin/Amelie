@@ -6,12 +6,14 @@ Code: `scripts/model-compare.mjs` (CLI), `scripts/model-compare/` (`lib` Auswert
 
 ## Einrichten
 
-1. SDKs nur bei Bedarf, ohne das Repo zu ändern: `npm i --no-save @anthropic-ai/sdk @anthropic-ai/vertex-sdk @google/genai`
+> **Ohne Vertex (30.11.2026):** nur noch API-Schlüssel. `vertex-claude` und `"vertex": true` nicht verwenden. Grenzen: `amelie-werkzeugplan.md`.
+
+1. SDKs nur bei Bedarf, ohne das Repo zu ändern: `npm i --no-save @anthropic-ai/sdk @google/genai` (OpenRouter/Mistral: keines nötig)
 2. `cp scripts/model-compare/models.example.json scripts/model-compare/models.local.json` (steht in `.gitignore`) und anpassen:
-   * `provider`: `anthropic` (Claude direkt) · `vertex-claude` (Claude über Google Cloud) · `gemini` (Gemini-API oder mit `"vertex": true` über Vertex AI) · `mock`
-   * **Gemini-Modell-Id ist absichtlich `SET_ME`:** die aktuelle Id aus deiner Google-Cloud-Konsole eintragen.
-   * `price` = Dollar je Million Token `{in, out}`; ohne Preis bleibt die Kostenzeile `n/a`. Die Claude-Preise der Beispieldatei sind **Erstanbieter-Preise**; auf Vertex gelten Partnerpreise, bitte gegen die Vertex-Preisseite prüfen.
-3. Zugang: `GOOGLE_CLOUD_PROJECT` (+ `gcloud auth application-default login`) für Vertex; `GEMINI_API_KEY` für die Gemini-API; `ANTHROPIC_API_KEY` für Claude direkt.
+   * `provider`: `gemini` (Gemini-API, `"vertex": false`) · `openai-compat` (OpenRouter, Mistral u. a.) · `anthropic` (Claude direkt, kostenpflichtig) · `mock`
+   * **`SET_ME` ersetzen:** Modell-Id beim Anbieter nachsehen. Dass ein Modell in der Liste steht, heißt nicht, dass der Schlüssel es nutzen darf.
+   * `price` = Dollar je Million Token `{in, out}`; ohne Preis bleibt die Kostenzeile `n/a`. Die Claude-Preise der Beispieldatei sind **Erstanbieter-Preise**; vor einem bezahlten Lauf prüfen.
+3. Zugang: `.env` mit `GEMINI_API_KEY`, `OPENROUTER_API_KEY` usw. `ANTHROPIC_API_KEY` nur für einen einzelnen, freigegebenen Lauf setzen; sonst nutzt auch Claude Code die bezahlte API.
 4. Prüfen, ohne etwas aufzurufen: `npm run vergleich -- models --check` (nennt fehlende Modell-Id, Zugang, SDK).
 
 ## Ablauf
