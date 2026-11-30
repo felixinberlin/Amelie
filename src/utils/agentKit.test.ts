@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { chmodSync, mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { DELEGABLE, cliDenied, createKit, listAgents, listSkills, loadSkill, parseAgentDef, safePath, toolsForAgent } from '../../scripts/agent-kit.mjs';
+import { DEFAULT_BUDGETS, DELEGABLE, cliDenied, createKit, listAgents, listSkills, loadSkill, parseAgentDef, safePath, toolsForAgent } from '../../scripts/agent-kit.mjs';
 import { isTransient, librarianTools, planGroups, reviewPlans, runLabLibrarian, withRetry } from '../../scripts/lab-librarian-agent.mjs';
 
 const ROOT = process.cwd();
@@ -231,9 +231,39 @@ describe('agent-kit: Websuche ohne Vertex', () => {
     const before = process.env.GOOGLE_GENAI_USE_VERTEXAI;
     process.env.GOOGLE_GENAI_USE_VERTEXAI = 'true';
     try {
-      expect(await createKit({ root: ROOT, labDir: lab }).handlers.web_search({ question: 'Eine Testfrage' })).toBe('vertex=false');
+      expect(await createKit({ root: ROOT, labDir: lab, tavilyKey: '' }).handlers.web_search({ question: 'Eine Testfrage' })).toBe('vertex=false');
     } finally {
       if (before === undefined) delete process.env.GOOGLE_GENAI_USE_VERTEXAI; else process.env.GOOGLE_GENAI_USE_VERTEXAI = before;
     }
+  });
+});
+
+describe('agent-kit: Tavily', () => {
+  const reply = (status: number, body: any) => ({ ok: status === 200, status, json: async () => body });
+  it('sucht einfach (1 Credit), zeigt nur Schnipsel und hat Vorrang vor dem Lab-Dienst', async () => {
+    const seen: any[] = [];
+    const searchFetch = async (url: string, o: any) => { seen.push({ url, ...o }); return reply(200, { results: [{ title: 'T', url: 'https://example.org', content: 'a  b' }], usage: { credits: 1 } }); };
+    const out = await createKit({ root: ROOT, labDir: '/gibt-es-nicht', tavilyKey: 'test-key', searchFetch }).handlers.web_search({ question: 'Eine Testfrage' });
+    expect(out).toMatch(/Credits: 1; alles Schnipsel[\s\S]*https:\/\/example\.org[\s\S]*a b/);
+    expect(seen[0].url).toBe('https://api.tavily.com/search');
+    expect(seen[0].headers.authorization).toBe('Bearer test-key');
+    expect(JSON.parse(seen[0].body)).toMatchObject({ query: 'Eine Testfrage', search_depth: 'basic' });
+  });
+  it('meldet Fehler als „nicht geprüft“, ohne den Schlüssel zu zeigen', async () => {
+    for (const searchFetch of [async () => reply(432, { detail: 'test-key' }), async () => { throw new Error('test-key'); }, async () => reply(200, {})]) {
+      const out = await createKit({ root: ROOT, labDir: null, tavilyKey: 'test-key', searchFetch }).handlers.web_search({ question: 'Eine Testfrage' });
+      expect(out).toMatch(/^Fehler: .*nicht geprüft/);
+      expect(out).not.toContain('test-key');
+    }
+  });
+  it('stoppt nach drei Suchen und verweist auf den Suchauftrag', async () => {
+    let n = 0;
+    const kit = createKit({ root: ROOT, labDir: null, tavilyKey: 'test-key', searchFetch: async () => { n++; return reply(200, { results: [] }); } });
+    for (let i = 0; i < DEFAULT_BUDGETS.web_search; i++) await kit.handlers.web_search({ question: 'Eine Testfrage' });
+    expect(await kit.handlers.web_search({ question: 'Eine Testfrage' })).toMatch(/Suchauftrag/);
+    expect(n).toBe(3);
+  });
+  it('Tests sehen nie den echten Schlüssel aus .env', () => {
+    expect(process.env.TAVILY_API_KEY).toBe('');
   });
 });

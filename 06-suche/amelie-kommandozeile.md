@@ -1,6 +1,6 @@
 # Amélie von der Kommandozeile
 
-> **Ohne Vertex (30.11.2026):** Dieses Blatt beschreibt den API-Weg. Für Websuche und ganze Runden zuerst `amelie-werkzeugplan.md` lesen: Der Gemini-Gratis-Schlüssel hat keine geerdete Suche.
+> **Ohne Vertex (30.11.2026):** Dieses Blatt beschreibt den API-Weg. Für Websuche und ganze Runden zuerst `amelie-werkzeugplan.md` lesen: Gesucht wird mit Tavily, mehr als 3 Suchen werden ein Auftrag an Félix.
 
 Stand 01.10.2026, Anbieter aktualisiert am 30.11.2026. Alles in diesem Blatt läuft **ohne Claude-Code-Sitzung**: im Terminal, in Shell-Skripten, per cron. Die Agenten der Crew sind eigenständige Programme mit eigener Gesprächsschleife gegen ein Modell (Gemini oder Claude per API-Schlüssel, OpenRouter und andere OpenAI-kompatible Anbieter). Sie lesen dieselben Agentendefinitionen (`.claude/agents/*.md`) und Skills (`.claude/skills/`) wie die Claude-Code-Subagenten.
 
@@ -46,7 +46,7 @@ npm run bib -- abschluss                               # export:data → lint �
 
    Modellwahl je Lauf: `--model` → `agents.<agent>` → `crew` → `librarian` → `judge` → erstes Modell. Preise sind Dollar je Million Token und nur für die Kostenzeile; **bitte gegen die Preisseite des Anbieters prüfen**, sie stehen hier als Beispiel.
 3. **Zugang:** Schlüssel in `.env` (git-ignoriert): `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `MISTRAL_API_KEY` usw. `ANTHROPIC_API_KEY` **nicht dauerhaft setzen**: Claude Code rechnet sonst über die API statt über das Abo ab. Kein Vertex, kein `gcloud auth`.
-4. **Websuche:** **Derzeit ohne funktionierenden Gratis-Weg:** `web_search` nutzt den Suchdienst des Schwesterprojekts, und unser Schlüssel hat keine geerdete Suche. Das Programm schaltet dort Vertex immer aus, die Suche meldet dann einen Fehler. Das heißt „nicht geprüft“, nie „frei“. `web_fetch` für bekannte Adressen funktioniert weiter. Sobald der Dienst wieder nutzbar ist: `AMELIE_LAB=/pfad/zum/lab-repo` setzen, wenn das Lab nicht als `../Amelie-lab` daneben liegt (es braucht dort `.venv` und `agents/search_service.py`). Ohne Lab nimmt das Kit die Suche des Anbieters (`--search` erzwingt das).
+4. **Websuche:** `web_search` nutzt **Tavily**, wenn `TAVILY_API_KEY` in `.env` steht: 1 Credit je Suche, **höchstens 3 Suchen je Lauf**. Weitere Fragen listet der Agent im Bericht als Suchauftrag auf (`suchauftrag.vorlage.json`, Ablauf in `amelie-werkzeugplan.md` §5). Ein Suchfehler heißt „nicht geprüft“, nie „frei“. Ohne Tavily-Schlüssel fragt das Kit den Lab-Suchdienst (`AMELIE_LAB` oder `../Amelie-lab`), immer ohne Vertex; mit dem Gemini-Gratis-Schlüssel funktioniert er derzeit nicht. `--search` erzwingt die Suche des Modellanbieters und kann Geld kosten.
 
 ---
 
@@ -113,7 +113,7 @@ npm run agent -- write <run> [--dry-run]            Schreibweg eines früheren L
 | `--model <id>` | Modell aus `models.local.json` |
 | `--mock` | feste Antwort ohne Netz und Kosten; prüft die Kette. Mock-Läufe schreiben **nie** ins Gedächtnis |
 | `--max-turns <n>` | Werkzeugrunden (Standard 20) |
-| `--search` | Websuche des Anbieters statt Lab-Suchdienst |
+| `--search` | Websuche des Anbieters statt Tavily (kann Geld kosten) |
 | `--no-repair` | keinen Reparaturaufruf bei Vertragsfehlern |
 | `--write` | nach einem `ok`-Lauf den Schreibweg ausführen |
 | `--dry-write` | Schreibweg nur zeigen bzw. per Trockenlauf prüfen |

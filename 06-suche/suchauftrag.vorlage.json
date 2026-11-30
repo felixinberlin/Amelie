@@ -1,0 +1,22 @@
+{
+  "_anleitung": "Für Félix: Die Fragen in einem Suchdienst deiner Wahl bearbeiten (z. B. Deep Research). Je Frage status, dienst, datum und treffer ausfüllen, sonst nichts ändern. Nichts gefunden: status = ohne_treffer. Nicht bearbeitet: status = offen lassen. Für Agenten: Datei als 06-suche/agent-runs/<runde>/suchauftrag.json anlegen (git-ignoriert). Fragen einfach und in sich verständlich, ohne Amélie-Urteile, Interna, Personendaten oder Ventures-Inhalte.",
+  "auftrag": "beispiel-2026-11-30",
+  "thema": "Kurzer, öffentlicher Themenname",
+  "erstellt_von": "Agent oder Sitzung",
+  "erstellt_am": "2026-11-30",
+  "suchen": [
+    {
+      "id": "s01",
+      "frage": "Gibt es ein offenes Werkzeug, das ... ?",
+      "gesucht": "Offizielle Projektseite, Repository oder Anbieter; bitte Links",
+      "sprache": "de",
+      "prioritaet": 1,
+      "status": "offen",
+      "dienst": "",
+      "datum": "",
+      "treffer": [
+        { "titel": "", "url": "", "notiz": "" }
+      ]
+    }
+  ]
+}

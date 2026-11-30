@@ -18,7 +18,8 @@ Da Vertex nicht mehr verfügbar ist (`AGENTS.md` §4, „Ohne Vertex“), ein En
 
 ## Suche
 
-* **Standard: die eigene Websuche des Agenten** (Claude: WebSearch/WebFetch; Codex und `agy` erst, wenn ihr Suchweg geprüft ist). Jede Suche mit ihren gelieferten Seiten festhalten, weil sie sonst nirgends archiviert oder gezählt wird. Im Beleg steht `[stand-in, <Anbieter>, Suche: <Weg>]`.
+* **Höchstens 2 bis 3 Suchen je Agent**, der Rest wird ein Suchauftrag als JSON (`amelie-werkzeugplan.md` §5).
+* **Standard: die eigene Websuche des Agenten** (Claude: WebSearch/WebFetch oder Tavily; Codex und `agy` erst, wenn ihr Suchweg geprüft ist). Jede Suche mit ihren gelieferten Seiten festhalten, weil sie sonst nirgends archiviert oder gezählt wird. Im Beleg steht `[stand-in, <Anbieter>, Suche: <Weg>]`.
 * **Der geerdete Suchdienst des Labs ruht.** Er lief über Vertex. Unser Gemini-Schlüssel hat keine geerdete Suche (Test vom 30.11.2026), und der Zähler „5000 frei“ in `runner.py --status` beweist kein Guthaben. Weder die alten Vertex-Variablen setzen noch zusätzliche Schlüssel ausprobieren. Er läuft erst wieder, wenn Félix den Weg und die Archivierung geklärt hat: `amelie-werkzeugplan.md` §2 und §8.
 
 ## Tore vor der Übergabe (wie bei einem Live-Lauf)

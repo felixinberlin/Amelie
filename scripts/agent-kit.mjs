@@ -5,7 +5,7 @@
 //   read_file     Dateien des Repos lesen (ohne .git, node_modules, Zugangsdaten)
 //   search_repo   git grep im Repo
 //   web_fetch     Webseite holen (Text, gekürzt; Werkzeug des Modellvergleichs)
-//   web_search    Suche über den Suchdienst des Schwesterprojekts Amélie-lab (Gratis-Kontingent, AMELIE_LAB oder ../Amelie-lab)
+//   web_search    Suche über Tavily (TAVILY_API_KEY in .env); ohne Schlüssel über den Suchdienst von Amélie-lab (ohne Vertex)
 //   places_find   legacy handler, permanently disabled for cost control
 //   list_skills / load_skill   die Skills unter .claude/skills (Anleitungen, als Text in den Kontext geladen)
 //   list_agents / call_agent   die anderen Amélie-Agenten aus .claude/agents als Unter-Agent rufen, NUR LESEND
@@ -23,7 +23,9 @@ const MAX_OUT = 8000;
 const MAX_FILE = 24000;
 
 /** Obergrenzen je Lauf (Aufrufe). Orte kosten Maps-Guthaben, Suchen Kontingent; der Venture-Analyst darf mehr Orte. */
-export const DEFAULT_BUDGETS = { places_find: 0, web_search: 40 };
+// Félix, 30.11.2026: 2 bis 3 Suchen macht ein Agent selbst, alles darüber wird ein Suchauftrag (06-suche/suchauftrag.vorlage.json).
+export const DEFAULT_BUDGETS = { places_find: 0, web_search: 3 };
+const SUCHAUFTRAG = 'Suchlimit erreicht. Liste die offenen Fragen im Bericht unter „Suchauftrag“ auf (Format: 06-suche/suchauftrag.vorlage.json). Was du nicht gesucht hast, bleibt „unklar“, nie „frei“.';
 
 /** Agenten, die als Unter-Agent laufen dürfen: keine Schreiber des Gedächtnisses, keine Bauer. */
 export const DELEGABLE = ['ideen-scout', 'idea-reviewer', 'inversions-agent', 'bisoziations-kollider'];
@@ -147,8 +149,8 @@ export const KIT_TOOLS = {
   },
   web_search: {
     name: 'web_search',
-    description: 'Websuche über den Suchdienst des Labs (Google Grounded Search, Gratis-Kontingent): liefert Antworttext und Quellen-URLs. Suchtreffer sind [Schnipsel]; erst was du mit web_fetch geholt hast, ist [Seite]. Ohne Punktzahlen, Urteile oder interne Begriffe in der Frage.',
-    input_schema: { type: 'object', properties: { question: { type: 'string' }, max_queries: { type: 'number', description: '1 bis 3, Standard 2' } }, required: ['question'] },
+    description: 'Websuche: liefert Treffer mit URL und Auszug. Höchstens 3 Suchen je Lauf; weitere Fragen gehören als Suchauftrag in den Bericht. Suchtreffer sind [Schnipsel]; erst was du mit web_fetch geholt hast, ist [Seite]. Ohne Punktzahlen, Urteile oder interne Begriffe in der Frage.',
+    input_schema: { type: 'object', properties: { question: { type: 'string' }, max_queries: { type: 'number', description: 'nur für den Lab-Suchdienst: 1 bis 3, Standard 2' } }, required: ['question'] },
   },
   places_find: {
     name: 'places_find',
@@ -171,7 +173,7 @@ export const KIT_TOOLS = {
 
 const AGENT_TOOL_MAP = {
   Read: ['read_file'], Grep: ['search_repo'], Glob: ['search_repo'], Bash: ['run_cli'], WebFetch: ['web_fetch'],
-  WebSearch: ['web_search'], // zusätzlich zur serverseitigen Suche des Anbieters (nativeSearch), falls der Lab-Suchdienst da ist
+  WebSearch: ['web_search'], // zusätzlich zur serverseitigen Suche des Anbieters (nativeSearch), falls Tavily oder der Lab-Suchdienst da ist
 };
 
 /** Werkzeugnamen, die eine Agentendefinition bekommt (nie Edit/Write, nie call_agent). */
@@ -189,6 +191,31 @@ export function labSearchDir(root, env = process.env) {
   return existsSync(join(dir, 'agents/search_service.py')) && existsSync(join(dir, '.venv/bin/python')) ? dir : null;
 }
 
+// ---------------------------------------------------------------- Tavily
+
+/** Eine einfache Tavily-Suche (1 Credit). Nie Schlüssel oder Antwortkörper in Fehlermeldungen. */
+export async function tavilySearch(query, { key, fetchFn = fetch } = {}) {
+  let res;
+  try {
+    res = await fetchFn('https://api.tavily.com/search', {
+      method: 'POST',
+      headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ query, search_depth: 'basic', max_results: 8, include_usage: true }),
+      signal: AbortSignal.timeout(30_000),
+    });
+  } catch {
+    return 'Fehler: Tavily nicht erreichbar. Das heißt „nicht geprüft“, nie „frei“.';
+  }
+  if (!res.ok) {
+    const why = { 401: 'Schlüssel ungültig', 429: 'zu viele Anfragen', 432: 'Monatskontingent verbraucht', 433: 'Ausgabengrenze erreicht' }[res.status] ?? 'Anfrage abgelehnt';
+    return `Fehler: Tavily HTTP ${res.status} (${why}). Das heißt „nicht geprüft“, nie „frei“.`;
+  }
+  const data = await res.json().catch(() => null);
+  if (!Array.isArray(data?.results)) return 'Fehler: Tavily lieferte keine lesbare Antwort. Das heißt „nicht geprüft“, nie „frei“.';
+  const rows = data.results.map((r, i) => `${i + 1}. ${r.title ?? '(ohne Titel)'}\n   ${r.url}\n   ${String(r.content ?? '').replace(/\s+/g, ' ').slice(0, 500)}`);
+  return `[Tavily, ${rows.length} Treffer, Credits: ${data.usage?.credits ?? '?'}; alles Schnipsel]\n${rows.join('\n') || '(keine Treffer; das allein ist kein Beleg für „frei“)'}`;
+}
+
 // ---------------------------------------------------------------- Handler
 
 /**
@@ -196,10 +223,10 @@ export function labSearchDir(root, env = process.env) {
  *  makeAdapter(role) → Adapter für Unter-Agenten (ohne: call_agent meldet, dass er nicht verfügbar ist)
  *  ledger: { agentCalls: [{ agent, usage, turns, toolLog }] }, wird gefüllt
  */
-export function createKit({ root, makeAdapter, depth = 0, ledger = { agentCalls: [] }, maxAgentCalls = 3, maxAgentTurns = 14, fetchFn, quellen = [], nativeSearch, labDir = labSearchDir(root), citePlaces = false, budgets = {} } = {}) {
+export function createKit({ root, makeAdapter, depth = 0, ledger = { agentCalls: [] }, maxAgentCalls = 3, maxAgentTurns = 14, fetchFn, quellen = [], nativeSearch, tavilyKey = process.env.TAVILY_API_KEY, searchFetch, labDir = labSearchDir(root), citePlaces = false, budgets = {} } = {}) {
   const budget = { ...DEFAULT_BUDGETS, ...budgets };
   const used = {};
-  if (nativeSearch === undefined) nativeSearch = !labDir; // Gemini lässt Anbieter-Suche und Funktionswerkzeuge nicht zusammen zu: mit Lab-Suchdienst aus
+  if (nativeSearch === undefined) nativeSearch = !labDir && !tavilyKey; // Gemini lässt Anbieter-Suche und Funktionswerkzeuge nicht zusammen zu: mit eigener Suche aus
   const web = createWebHandlers({ quellen, ...(fetchFn ? { fetchFn } : {}) });
   const handlers = {
     async run_cli(args) {
@@ -233,9 +260,10 @@ export function createKit({ root, makeAdapter, depth = 0, ledger = { agentCalls:
     },
     web_fetch: (a) => web.web_fetch(a),
     async web_search(a) {
-      if (!labDir) return 'Fehler: Lab-Suchdienst nicht gefunden (AMELIE_LAB setzen oder ../Amelie-lab mit .venv).';
       const q = String(a?.question ?? '').trim();
       if (q.length < 5) return 'Fehler: question ist zu kurz.';
+      if (tavilyKey) return (await tavilySearch(q, { key: tavilyKey, ...(searchFetch ? { fetchFn: searchFetch } : {}) })).slice(0, MAX_OUT);
+      if (!labDir) return 'Fehler: keine Suche eingerichtet (TAVILY_API_KEY in .env setzen). Das heißt „nicht geprüft“, nie „frei“.';
       const n = Math.min(3, Math.max(1, Number(a?.max_queries) || 2));
       const r = spawnSync(join(labDir, '.venv/bin/python'), ['-m', 'agents.search_service', q, '--max-queries', String(n)], { cwd: labDir, encoding: 'utf8', timeout: 120_000, maxBuffer: 8 * 1024 * 1024, env: { ...process.env, GOOGLE_GENAI_USE_VERTEXAI: 'false' } }); // kein Vertex (30.11.2026), auch wenn die Shell es noch setzt
       const out = String(r.stdout ?? '').trim();
@@ -260,7 +288,7 @@ export function createKit({ root, makeAdapter, depth = 0, ledger = { agentCalls:
       const def = existsSync(file) ? parseAgentDef(readFileSync(file, 'utf8')) : null;
       if (!def) return `Fehler: Definition von ${name} fehlt.`;
       const names = toolsForAgent(def);
-      const sub = createKit({ root, makeAdapter, depth: depth + 1, ledger, fetchFn, quellen, nativeSearch, labDir });
+      const sub = createKit({ root, makeAdapter, depth: depth + 1, ledger, fetchFn, quellen, nativeSearch, tavilyKey, searchFetch, labDir });
       const system = `${def.body}\n\n---\nBetriebsart: Du läufst als Unter-Agent einer Lab-PR-Prüfung im NUR-LESEN-Modus. Schreibrechte entfallen: Was du sonst in eine Datei schreiben würdest, gibst du als Text in deinem Bericht zurück. Du rufst keine weiteren Agenten. Skills kannst du mit load_skill laden (Skill-Pfade in deiner Anweisung entsprechen .claude/skills/<name>/SKILL.md). Halte den Bericht kurz.`;
       const r = await runConversation(await makeAdapter(name), {
         system, user: task, tools: names.map((n) => KIT_TOOLS[n]),
@@ -277,7 +305,7 @@ export function createKit({ root, makeAdapter, depth = 0, ledger = { agentCalls:
     if (name === 'places_find' || !inner || !Number.isFinite(max)) continue;
     handlers[name] = async (args) => {
       used[name] = (used[name] ?? 0) + 1;
-      if (used[name] > max) return `Fehler: Obergrenze von ${max} Aufrufen für ${name} in diesem Lauf erreicht. Arbeite mit dem, was du hast.`;
+      if (used[name] > max) return name === 'web_search' ? `Fehler: ${SUCHAUFTRAG}` : `Fehler: Obergrenze von ${max} Aufrufen für ${name} in diesem Lauf erreicht. Arbeite mit dem, was du hast.`;
       return inner(args);
     };
   }

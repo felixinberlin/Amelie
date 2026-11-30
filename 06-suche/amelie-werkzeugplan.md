@@ -69,7 +69,7 @@ Folgen:
 
 ## 5. Gratis-Schlüssel: neue Anbieterliste
 
-Namen aus `.env` (Werte nie ausgeben). „Schlüssel da“ heißt nur: Eintrag vorhanden. Getestet ist bisher nur Gemini.
+Namen aus `.env` (Werte nie ausgeben). „Schlüssel da“ heißt nur: Eintrag vorhanden. Getestet sind bisher nur Gemini und Tavily.
 
 | Anbieter | Schlüssel da | Befund | Nächster Schritt |
 |---|---|---|---|
@@ -83,16 +83,34 @@ Namen aus `.env` (Werte nie ausgeben). „Schlüssel da“ heißt nur: Eintrag v
 | Cerebras | nein | nur 5 USD Testguthaben für 30 Tage, Zahlungsmittel nötig `[Seite]` | nicht einplanen |
 | GitHub Models | – | am 30.07.2026 eingestellt `[Seite]` | streichen |
 
-**Such-APIs (bisher kein Schlüssel):**
+**Such-APIs** (nur für Tavily ist ein Schlüssel da):
 
 | Dienst | Gratis | Karte |
 |---|---|---|
-| **Tavily** | 1.000 Credits im Monat; einfache Suche 1, erweiterte 2 Credits | nein `[Seite]` |
+| **Tavily (eingerichtet)** | Tarif „Researcher“, 1.000 Credits im Monat, kein Nachkauf eingerichtet `[Test]`; einfache Suche 1, erweiterte 2 Credits `[Seite]` | nein `[Seite]` |
 | **Exa** | 10 USD Guthaben im Monat (bis 2.500 Lite-Suchen) | nein `[Seite]` |
 | Serper | 2.500 Anfragen; ob einmalig oder monatlich, ist nicht belegt | nein `[Seite]` |
 | Brave | Angaben widersprechen sich (20 oder 5 USD im Monat) | vermutlich ja `[Zusammenfassung]` |
 
-**Empfehlung:** zuerst **Tavily**, dann Exa als zweiter Index. Das wäre für API-Agenten der einfachste Ersatz für die Lab-Suche. Dafür fehlt noch ein Adapter hinter `web_search` in `scripts/agent-kit.mjs`. Vorher die Nutzungsbedingungen lesen (Speichern der Ergebnisse).
+### Tavily: eingerichtet am 30.11.2026
+
+* **In Claude Code:** CLI `tvly` 1.0.2 und sechs Tavily-Skills, global nur für Claude Code installiert. Anmeldung in `~/.tavily/config.json` (Rechte 600). Testsuche mit 10 Treffern `[Test]`.
+* **API-Agenten:** `web_search` in `scripts/agent-kit.mjs` nutzt Tavily, sobald `TAVILY_API_KEY` in `.env` steht, und hat Vorrang vor dem Lab-Suchdienst. Immer einfache Suche (1 Credit). Fehler heißen „nicht geprüft“. Tests können den Schlüssel nicht verwenden (`vitest.config.ts`).
+* **Nicht ausführen:** `tvly set-default` (schaltet die eingebaute Websuche von Claude Code und Codex ab). `tvly research`, `crawl`, wiederkehrende Suchen (`tavily-monitor`) und große Listen nur nach Ja von Félix. Verbrauch im Tavily-Konto ansehen.
+* **Bedingungen** (Stand 04.05.2026, teils nur `[Zusammenfassung]`): Nutzung für eigene interne Zwecke, auch in KI-Werkzeugen. Zum **Speichern oder Veröffentlichen von Ergebnissen wurde keine klare Regel gefunden**. Deshalb keine Rohantworten und keine Trefferauszüge ins Repo, sondern die Originalseite öffnen und diese zitieren. Laufakten bleiben lokal (`06-suche/agent-runs/`, git-ignoriert).
+* **Grenzen der Bedingungen:** Ergebnisse nicht für medizinische Diagnosen oder Behandlungen und nicht für Rechtsberatung nutzen `[Seite]`. Das betrifft Tika und Jobcenter-Themen.
+* **Datenschutz** (Stand 24.11.2025): US-Anbieter, darf Suchanfragen zur Verbesserung nutzen und an Drittanbieter wie Google weitergeben `[Seite]`. Nur öffentliche, neutrale Fragen senden, nichts Persönliches und nichts aus Ventures.
+
+### Viele Suchen: JSON-Auftrag an Félix
+
+Regel von Félix (30.11.2026): **2 bis 3 Suchen macht ein Agent selbst. Mehr wird ein JSON-Auftrag.** Im Kit ist das eine harte Grenze von 3 `web_search`-Aufrufen je Lauf, auch für Unter-Agenten. Für native Agenten gilt sie als Regel. Sie geht älteren Suchbudgets in Skills und Agentendefinitionen vor.
+
+1. Zuerst `bib find`, dann die wichtigsten 2 bis 3 Fragen selbst suchen.
+2. Den Rest in **eine** Datei je Runde schreiben: `06-suche/agent-runs/<runde>/suchauftrag.json` nach `06-suche/suchauftrag.vorlage.json`. Doppelte Fragen zusammenfassen, nach `prioritaet` ordnen (1 zuerst). CLI-Agenten können nicht schreiben und listen die Fragen im Bericht auf; der Orchestrator legt die Datei an.
+3. Félix den vollständigen Pfad nennen und **anhalten**. Keine Urteile vorwegnehmen: Ungesuchtes bleibt `unklar`.
+4. Félix füllt die Datei aus. Danach sind die Treffer unbestätigte Spuren: Die wichtigen Links selbst öffnen, erst dann gilt `[Seite]`. `ohne_treffer` allein reicht nicht für `frei`.
+
+**Reserve:** Exa als zweiter Index, falls Tavily nicht reicht. Vorher die Bedingungen lesen.
 
 ### Werkzeuge für Anbieter und Schlüssel
 
@@ -135,7 +153,8 @@ Browser-Dienste nicht mit Skripten fernsteuern, bevor die Bedingungen geprüft s
 Während der Suche sollen die Agenten **nicht** miteinander reden. Ein Doppelfund zählt in Amélie nur, weil die Engines unabhängig suchen. Reden sie vorher, ist er wertlos.
 
 ```
-1 Auftrag (Orchestrator)       auftrag.md + Schema, Suchbudget je Agent
+1 Auftrag (Orchestrator)       auftrag.md + Schema, höchstens 3 Suchen je Agent
+                               mehr nötig: suchauftrag.json an Félix (§5)
       ├─ claude → claude.json
       ├─ codex  → codex.json    parallel, unabhängig, nur lesend
       ├─ agy    → agy.json
@@ -173,20 +192,20 @@ Ein Nachrichtendienst lohnt sich erst, wenn Agenten **während** der Arbeit aufe
 | Schritt | Wer | Fertig, wenn |
 |---|---|---|
 | 1 | Félix | In AI Studio und im Developer Program geklärt: Ist das 10-USD-Guthaben abrufbar? Deckt es Gemini API und Suche? Braucht es trotzdem 5 USD? **Noch nichts bezahlen** |
-| 2 | Félix | Anbieterliste in §5 durchgesehen: behalten, widerrufen oder neu. Tavily ja oder nein? |
+| 2 | Félix | Anbieterliste in §5 durchgesehen: behalten, widerrufen oder neu. Tavily ist entschieden und eingerichtet |
 | 3 | Agent | Jeder behaltene Anbieter mit **einer** kleinen Anfrage getestet, Ergebnis mit Datum in §5 |
 | 4 | Agent | Kleiner Startversuch: ein Thema, `claude`, `codex` und `agy` nur lesend, je ein gültiges `candidates`-JSON. Suche und Freigaben jeder CLI geprüft. **Keine Buchung** |
 | 5 | Agent | Nur wenn Schritt 4 klappt: kleiner Starter mit Zeitlimit und Tests. Sonst `headless-cli` prüfen |
-| 6 | Agent | Such-Adapter für Tavily (oder die bezahlte Gemini-Stufe) nach der Entscheidung aus 1 und 2 |
+| 6 | Agent | **Erledigt am 30.11.2026:** `web_search` läuft über Tavily, mit Grenze und Tests |
 | 7 | Agent, Lab-Repo | 2.5er-Standards ersetzen, Suchdienst auf den gewählten Weg umstellen, Suchzähler und Grok-Ersatz prüfen, Lab-Anleitungen angleichen |
 | 8 | alle | Nach drei Runden vergleichen: bestätigte neue Quellen, Doppelfunde, falsche „frei“-Urteile, Handgriffe von Félix. Dann die Aufteilung anpassen |
 
-**Offene Entscheidungen (Félix):** bezahlte Gemini-Stufe ja oder nein · Archivierung geerdeter Antworten · neue Such-API · Verfahren für Mark und Ventures ohne Vertex (nicht in Gratis- oder Browser-Dienste).
+**Offene Entscheidungen (Félix):** bezahlte Gemini-Stufe ja oder nein · Archivierung geerdeter Antworten · Verfahren für Mark und Ventures ohne Vertex (nicht in Gratis- oder Browser-Dienste).
 
 ## 9. Quellen (gelesen am 30.11.2026)
 
 * Gemini: [Preise](https://aistudio.google.com/docs/pricing) (teils nur Zusammenfassung; oben stehen nur wörtlich belegte Angaben) · [Grenzen](https://aistudio.google.com/docs/rate-limits) · [Suche](https://aistudio.google.com/docs/google-search) · [Abrechnung](https://aistudio.google.com/docs/billing) · [Abschaltungen](https://aistudio.google.com/docs/deprecations) · [Schlüssel](https://aistudio.google.com/docs/api-key) · [Bedingungen](https://aistudio.google.com/docs/terms) · Modellseiten [2.5 Flash](https://aistudio.google.com/docs/models/gemini-2.5-flash), [2.5 Flash-Lite](https://aistudio.google.com/docs/models/gemini-2.5-flash-lite), [3.1 Pro](https://aistudio.google.com/docs/models/gemini-3.1-pro-preview)
 * Google Cloud und Daten: [Free Tier](https://docs.cloud.google.com/free/docs/free-cloud-features) · [BigQuery Public Data](https://docs.cloud.google.com/bigquery/public-data) · [Custom Search](https://developers.google.com/custom-search/v1/overview) · [Earth Engine](https://developers.google.com/earth-engine/guides/noncommercial_tiers) · [Data Commons](https://docs.datacommons.org/api/) · [Fact Check](https://developers.google.com/fact-check/tools/api) · [Books](https://developers.google.com/books/docs/v1/using) · [YouTube](https://developers.google.com/youtube/v3/determine_quota_cost) · [Knowledge Graph](https://developers.google.com/knowledge-graph). Die Preisseiten von BigQuery, Vision, Translate und Agent Search waren **nicht lesbar**.
 * Abos: [Google AI](https://one.google.com/about/google-ai-plans/) · [Developer Program](https://developers.google.com/program/plans-and-pricing) · [Gemini-App](https://support.google.com/gemini/answer/16275805) · [NotebookLM](https://support.google.com/notebooklm/answer/16213268) · [Antigravity](https://antigravity.google/docs/plans) · [Gemini CLI](https://geminicli.com/docs/resources/quota-and-pricing/) · [Claude Pro](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) · [Claude Code im Abo](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) · [ChatGPT/Codex](https://learn.chatgpt.com/docs/pricing) · [Codex nicht interaktiv](https://learn.chatgpt.com/docs/non-interactive-mode) · [Deep Research](https://help.openai.com/en/articles/10500283-deep-research-faq)
-* Anbieter: [OpenRouter](https://openrouter.ai/docs/api/reference/limits) · [Mistral](https://docs.mistral.ai/deployment/ai-studio/tier) · [Hugging Face](https://huggingface.co/docs/inference-providers/pricing) · [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing) · [Groq](https://console.groq.com/docs/rate-limits) · [Cerebras](https://inference-docs.cerebras.ai/support/rate-limits) · [GitHub Models](https://docs.github.com/en/github-models/use-github-models/prototyping-with-ai-models) · [Tavily](https://docs.tavily.com/documentation/api-credits) · [Exa](https://exa.ai/pricing) · [Serper](https://serper.dev) · [Brave](https://brave.com/search/api/)
+* Anbieter: [OpenRouter](https://openrouter.ai/docs/api/reference/limits) · [Mistral](https://docs.mistral.ai/deployment/ai-studio/tier) · [Hugging Face](https://huggingface.co/docs/inference-providers/pricing) · [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing) · [Groq](https://console.groq.com/docs/rate-limits) · [Cerebras](https://inference-docs.cerebras.ai/support/rate-limits) · [GitHub Models](https://docs.github.com/en/github-models/use-github-models/prototyping-with-ai-models) · Tavily ([Credits](https://docs.tavily.com/documentation/api-credits), [Suche](https://docs.tavily.com/documentation/api-reference/endpoint/search), [Bedingungen](https://www.tavily.com/terms), [Datenschutz](https://www.tavily.com/privacy)) · [Exa](https://exa.ai/pricing) · [Serper](https://serper.dev) · [Brave](https://brave.com/search/api/)
 * Werkzeuge: [LiteLLM](https://docs.litellm.ai/docs/simple_proxy) · [SOPS](https://github.com/getsops/sops) · [llm](https://github.com/simonw/llm) · [Agent Teams](https://code.claude.com/docs/en/agent-teams) · [headless-cli](https://github.com/RobertTLange/headless-cli) · [multiagents](https://github.com/zetbrush/multiagents) · [agent-team-scaffold](https://github.com/AllanFeosar/agent-team-scaffold) · [mcp_agent_mail_rust](https://github.com/Dicklesworthstone/mcp_agent_mail_rust) · [A2A](https://github.com/a2aproject/A2A)
