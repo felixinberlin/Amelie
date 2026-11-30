@@ -7,7 +7,25 @@
 * [Projektliste](https://www.prototypefund.de/projects) vollständig durchgeblättert (22 Seiten, `robots.txt` erlaubt es, normaler Abruf). Die Seite nennt 436 Projekte, ausgelesen sind **433**; die Lücke von 3 ist nicht geklärt. In der Maurer-Runde war die Liste noch durch eine Sicherheitsprüfung gesperrt.
 * Verglichen mit 46 Dosen und 164 ungepackten Kandidaten, nur über **Titel, Untertitel und Kurztexte**. Die 77 automatischen Treffer sind überwiegend Rauschen, der Zahlenwert sagt nichts über Ähnlichkeit. Dazu Stichwortsuche in den Titeln und Sichtung von Hand. **Kein Treffer heißt nicht `frei`.** Der Friedhof wurde nicht systematisch verglichen.
 * Von sieben Projektseiten wurde nur der **Anfang** gelesen. Abschlussberichte, Code und heutiger Zustand sind ungeprüft.
-* Die ausgelesene Liste (Titel, Kürzel, Runde, Themen; ohne Personen) liegt nur lokal in `06-suche/agent-runs/prototype-fund-2026-11-30/projekte.json` (git-ignoriert).
+* Die ausgelesene Liste (Titel, Kürzel, Runde, Themen; ohne Personen) liegt nur lokal in `06-suche/agent-runs/prototype-fund-2026-11-30/projekte.json` (git-ignoriert). Auf anderen Rechnern einmal `npm run fund -- update` ausführen.
+
+## Für alle Forscher: der Fund als Wissensspeicher
+
+```sh
+npm run fund -- update              # Übersicht holen, nur lokal; bei Bedarf, höchstens monatlich
+npm run fund -- find transkri       # Wortteile; mehrere = alle müssen passen; Exit 2 = Treffer
+npm run fund -- show <slug>         # eine Projektseite: Lizenz, Repos, Textanfang
+npm run fund -- status <slug>       # GitHub: letzter Push, archiviert, nicht erreichbar
+```
+
+Die API-Agenten (`npm run agent`) haben dieses Werkzeug noch nicht. Dort führt der Orchestrator die Abfrage aus.
+
+1. **Schon gemacht?** Vor jeder neuen Idee `find` mit mehreren kurzen Wortteilen. Gesucht wird nur in Titel, Untertitel und Themen. Ein Treffer ist ein Signal; kein Treffer heißt nicht `frei`.
+2. **Ideen mischen:** Ein Projekt kann als Anregung dienen (Bisoziation: nur als zweiter Rahmen B). Was ist neu, und für wen? Das Ursprungsprojekt immer nennen.
+3. **Code nutzen:** Es gilt die Lizenz **im Repo**, nicht nur die auf der Projektseite. Auch MIT-Code bleibt MIT und behält Vermerk und Lizenztext, er wird nie CC0. GPL- und AGPL-Code nicht in Amélie einbauen, sondern verlinken oder im Ursprungsprojekt mitarbeiten. Ohne klare Lizenz keinen Code übernehmen.
+4. **Eingeschlafene Projekte:** gute Spuren für Constraint Release (Engine 4). Was hat das Projekt gestoppt, und **was hat sich seitdem nachweislich geändert**? Erst nach Nachfolger, neuem Repo und Website suchen. Vor einer Wiederbelebung Félix fragen. Gibt es noch ein Team, ist es der erste mögliche Empfänger, nicht ein Konkurrent.
+
+**Keine Vorwürfe:** Ein altes oder verschwundenes Repo beweist keinen Missbrauch. Das Projekt kann fertig, umgezogen oder umbenannt sein, und die Förderung ist zeitlich begrenzt. Nur Fakten mit Datum festhalten („letzter Push …, geprüft am …“), keine Rangliste, keine Liste „gescheiterter“ Projekte und keine Aussagen über Personen.
 
 ## Zuerst prüfen
 
