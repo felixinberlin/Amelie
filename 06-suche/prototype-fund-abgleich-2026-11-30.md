@@ -32,6 +32,7 @@ Alle 433 Titel gelesen (einige am Ende gekürzt) und mit den Namen unserer ungep
 
 * **Für neue Ideen:** Ein offener Wissensgraph oder ein Normenregister zum Sozialrecht ist ab jetzt `besetzt` durch den eigenen Bestand.
 * **Anwendungen sind kein Duplikat.** `meldeversaeumnis-zaehler` zählt Termine, `kdu-grenzen-register` sammelt kommunale Mietgrenzen. Beide könnten auf MappingTheLaw aufbauen. Der Zähler wurde außerdem schon als Modul der Jobcenter-Hilfe gebaut; ob der Kandidat deshalb erledigt ist, entscheidet Félix.
+* **Recherche gehört ins Projekt:** Standards und Anbindungen stehen im [Standards-Plan](https://github.com/felixinberlin/MappingTheLaw/blob/main/docs/standards-plan.md) und in `docs/` dort. In Amélie nicht doppelt recherchieren. Projekte wie OpenLegalData sollen dort eingebunden werden (Félix, 30.11.2026).
 * Beim Nachnutzen die Lizenzen und Quellenangaben beachten. Es ersetzt keine Rechtsberatung.
 
 ## Was gemacht wurde (erster Durchgang)
