@@ -17,7 +17,7 @@ Alle 433 Titel gelesen (einige am Ende gekürzt) und mit den Namen unserer ungep
 
 | Nicht begraben | Unterschied |
 |---|---|
-| `klarlokal` (Dose) | Open Legal Tech ist ein regelbasiertes Werkzeug, das Beratungen selbst hosten; KlarLokal übersetzt offline im Browser. **Näher dran ist Zetteln** (steht schon in der Dose, aber mit Cloud): Nachprüfung empfohlen |
+| `klarlokal` (Dose) | Open Legal Tech ist ein regelbasiertes Werkzeug, das Beratungen selbst hosten; KlarLokal übersetzt offline im Browser. **Näher dran ist Zetteln** (steht schon in der Dose, aber mit Cloud). **Félix: keine weitere Prüfung**, die Dose soll durch MappingTheLaw abgelöst werden; noch nicht begraben |
 | `pantry-expiration-recipe-optimizer` | Food Rescue App beurteilt die Haltbarkeit per Barcode; unsere Idee verwaltet Vorräte und schlägt Rezepte vor |
 | `local-food-pantry-demand-board` | OpenFoodBank vermittelt Überschüsse (Angebot), unsere Idee zeigt den Bedarf: naher Nachbar |
 | `hearing-aid-frequency-balance-tester` | ConversationFit und Open Hearing Project passen den Klang an, unsere Idee testet das Hören: naher Nachbar |
@@ -31,7 +31,7 @@ Alle 433 Titel gelesen (einige am Ende gekürzt) und mit den Namen unserer ungep
 [MappingTheLaw](https://github.com/felixinberlin/MappingTheLaw) ist ein offener Wissensgraph zum Sozialrecht mit Fundstellen und Geltungszeitraum. Code unter Apache-2.0, Daten unter CC BY 4.0, **fachlich noch nicht geprüft**. Die Stichwortsuche in Dosen, Kandidaten, Gräbern und 201 Beschreibungen von Lab-Ideen fand **keine Idee mit demselben Kern, also kein Grab**.
 
 * **Für neue Ideen:** Ein offener Wissensgraph oder ein Normenregister zum Sozialrecht ist ab jetzt `besetzt` durch den eigenen Bestand.
-* **Anwendungen sind kein Duplikat.** `meldeversaeumnis-zaehler` zählt Termine, `kdu-grenzen-register` sammelt kommunale Mietgrenzen. Beide könnten auf MappingTheLaw aufbauen. Der Zähler wurde außerdem schon als Modul der Jobcenter-Hilfe gebaut; ob der Kandidat deshalb erledigt ist, entscheidet Félix.
+* **Anwendungen sind kein Duplikat.** `meldeversaeumnis-zaehler` zählt Termine, `kdu-grenzen-register` sammelt kommunale Mietgrenzen. Beide könnten auf MappingTheLaw aufbauen (der Zähler als Teil der Jobcenter-Hilfe). Der Zähler wurde außerdem schon als Modul der Jobcenter-Hilfe gebaut; er ist deshalb seit 30.11.2026 als **selbst gebaut** begraben, nicht als gescheitert.
 * **Recherche gehört ins Projekt:** Standards und Anbindungen stehen im [Standards-Plan](https://github.com/felixinberlin/MappingTheLaw/blob/main/docs/standards-plan.md) und in `docs/` dort. In Amélie nicht doppelt recherchieren. Projekte wie OpenLegalData sollen dort eingebunden werden (Félix, 30.11.2026).
 * Beim Nachnutzen die Lizenzen und Quellenangaben beachten. Es ersetzt keine Rechtsberatung.
 

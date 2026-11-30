@@ -99,6 +99,35 @@ export const SisterProjectsView: React.FC<SisterProjectsViewProps> = ({ lang }) 
         </div>
       </section>
 
+      <section aria-labelledby="own-project-heading" className="space-y-2">
+        <h2 id="own-project-heading" className="font-amelie text-lg font-bold text-[var(--m-ink)]">
+          {isEs ? 'Proyecto propio' : L('Eigenes Projekt', 'Our own project')}
+        </h2>
+        <a
+          href="https://felixinberlin.github.io/MappingTheLaw/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block rounded-2xl border border-[var(--m-line-strong)] bg-[var(--m-bg)] p-5 hover:border-[var(--m-accent)] transition-colors"
+        >
+          <span className="font-semibold text-[var(--m-accent)]">
+            Mapping the Law <ExternalLink className="inline w-3.5 h-3.5 ml-1" />
+          </span>
+          <span className="block mt-1 text-sm text-[var(--m-ink-2)]">
+            {isEs
+              ? 'Grafo abierto de conocimiento sobre el derecho social alemán, con fuentes y periodos de vigencia. Nació como idea de Amélie.'
+              : L(
+                  'Offener Wissensgraph zum deutschen Sozialrecht, mit Fundstellen und Geltungszeitraum. Eine Amélie-Idee, umgesetzt als eigenes Projekt.',
+                  'An open knowledge graph of German social law, with sources and periods of validity. An Amélie idea, built as its own project.',
+                )}
+          </span>
+          <span className="block mt-2 text-xs text-[var(--m-muted)]">
+            {isEs
+              ? 'Aún sin revisión de especialistas. No es asesoramiento jurídico.'
+              : L('Fachlich noch nicht geprüft. Keine Rechtsberatung.', 'Not yet reviewed by experts. Not legal advice.')}
+          </span>
+        </a>
+      </section>
+
       <section aria-label={L('Filter', 'Filter')} className="space-y-3">
         <div className="flex flex-wrap gap-2">
           {[{ id: 'all', de: 'Alle', en: 'All' }, ...SISTER_GROUPS].map((g) => {

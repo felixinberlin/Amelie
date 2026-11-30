@@ -4082,5 +4082,30 @@
     "diedOn": "2026-11-30",
     "resurrectIfDe": "Nie als eigene Idee; es gilt das Grab balkonsolar-verschattung.",
     "resurrectIfEn": "Never as a separate idea; grave balkonsolar-verschattung applies."
+  },
+  {
+    "id": "meldeversaeumnis-zaehler",
+    "title": "Meldeversäumnis-Zähler",
+    "originalIdeaDe": "Lokaler, deterministischer Zustandsautomat: Wer die Einladungen und Bescheide eintippt, sieht zwei getrennte Zählstände („wiederholt“ nach § 32 und „drei in Folge“ nach § 7b Abs. 4 SGB II) samt Stichtag 01.07.2026, Warnmonat und Fundstelle je Schritt. Rechnet keine Euro-Beträge, bewertet nie wichtigen Grund oder Härte und sagt nie „rechtswidrig“ oder „kein Risiko“.",
+    "originalIdeaEn": "A local, deterministic state machine: entering invitations and notices shows two separate counts (\"repeated\" under section 32 and \"three in a row\" under section 7b(4) SGB II) with the 1 July 2026 cut-off, the warning month and a citation per step. No euro amounts, never judges good cause or hardship, never says \"unlawful\" or \"no risk\".",
+    "whyDiscardedDe": "Selbst gebaut, nicht gescheitert: Der Zähler wurde am 16.10.2026 als Modul der Jobcenter-Hilfe umgesetzt, die Félix als eigene App weiterentwickelt. Deshalb ist er kein offener Kandidat und keine Dose mehr. Entscheidung von Félix am 30.11.2026. Kein Fund fremder Konkurrenz, keine Aussage zu einem Start der App oder zu ihrem heutigen Funktionsumfang.",
+    "whyDiscardedEn": "Built by ourselves, not failed: on 16 Oct 2026 the counter was implemented as a module of Jobcenter-Hilfe, which Félix is developing further as his own app. It is therefore no longer an open candidate or a future tin. Decision by Félix on 30 Nov 2026. No outside competitor was found, and no claim is made about a launch of the app or its current features.",
+    "lessonDe": "Sobald eine Idee in ein eigenes Projekt eingebaut ist, den Kandidaten schließen. Sonst wird sie später noch einmal als offen vorgeschlagen.",
+    "lessonEn": "Close a candidate once it has been built into one of our own projects. Otherwise it will be proposed as open again.",
+    "domain": "Jobcenter / Sozialrecht (SGB II)",
+    "evidence": [
+      "Entscheidung von Félix, 30.11.2026",
+      "Modul dokumentiert in AGENTS.md/CLAUDE.md, Eintrag Jobcenter-Hilfe (16.10.2026)",
+      "06-suche/amelie-pruefprotokoll.md, Zeile M1"
+    ],
+    "cause": "gebaut",
+    "killer": "eigener-bestand",
+    "foundBy": "eigener-bestand",
+    "origin": "bisoziation",
+    "stage": "kandidat",
+    "bornIn": "Jobcenter / Grundsicherung 14.10.2026",
+    "diedOn": "2026-11-30",
+    "resurrectIfDe": "Nur wenn Félix ausdrücklich entscheidet, den Zähler als eigene offene CC0-Dose zu verschenken.",
+    "resurrectIfEn": "Only if Félix explicitly decides to give the counter away as a separate open CC0 tin."
   }
 ]

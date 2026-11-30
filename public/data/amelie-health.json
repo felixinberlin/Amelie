@@ -1,13 +1,13 @@
 {
   "auditVersion": 1,
-  "generatedAt": "2026-11-30T11:25:21.122Z",
+  "generatedAt": "2026-11-30T11:46:09.014Z",
   "repository": {
-    "commit": "fcac7793",
+    "commit": "a645c2ab",
     "branch": "main"
   },
   "inventory": {
     "doses": 46,
-    "graves": 169,
+    "graves": 170,
     "demos": 14,
     "researchEntries": 36,
     "candidateIdeas": 20,
@@ -34,7 +34,7 @@
       "audio": 1
     },
     "graveCategory": {
-      "gebaut": 81,
+      "gebaut": 82,
       "beim-empfaenger": 34,
       "reality-check": 18,
       "duplikat": 3,
@@ -151,11 +151,11 @@
       "id": "DRIFT-AGENTS.md-Gräber-58",
       "severity": "warning",
       "category": "documentation",
-      "message": "AGENTS.md claims 58 Gräber, but deterministic source scanner finds 169.",
+      "message": "AGENTS.md claims 58 Gräber, but deterministic source scanner finds 170.",
       "file": "AGENTS.md",
       "details": {
         "claim": "58 beerdigte Ideen",
-        "actual": 169,
+        "actual": 170,
         "type": "stale_count"
       }
     },
@@ -163,11 +163,11 @@
       "id": "DRIFT-AGENTS.md-Gräber-9",
       "severity": "warning",
       "category": "documentation",
-      "message": "AGENTS.md claims 9 Gräber, but deterministic source scanner finds 169.",
+      "message": "AGENTS.md claims 9 Gräber, but deterministic source scanner finds 170.",
       "file": "AGENTS.md",
       "details": {
         "claim": "9 Gräber",
-        "actual": 169,
+        "actual": 170,
         "type": "stale_count"
       }
     },
