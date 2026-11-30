@@ -81,6 +81,7 @@ Wenn du ein Ticket, ein Kriterium oder eine Dosen-Beschreibung änderst, musst d
 
 ## 5. Aktueller Projektstand (Stand: 28. September 2026)
 
+* **Tika ist keine Dose (Félix, 30.11.2026):** Eigenes MIT-Projekt von Félix Martínez im Repo [`felixinberlin/atmende-schildkroete`](https://github.com/felixinberlin/atmende-schildkroete). In Amélie gibt es nur die Link-Karte im Tab Games und **ungeprüfte** Notizen (`02-recherche/tika-*.md`), nichts davon als Werbe-, Gesundheits- oder Rechtsaussage verwenden. Felix Zeller / shii · haa ist Urheber der MIT-Atemerkennung, **nicht** von Tika: Lizenzvermerk nie entfernen oder umbenennen. Page seit 30.11.2026 online: [felixinberlin.github.io/atmende-schildkroete](https://felixinberlin.github.io/atmende-schildkroete/). Neue Fassungen veröffentlicht nur der von Hand gestartete Workflow „GitHub Pages“ im Tika-Repo. Offen: Mikrofontest auf einem echten Handy, fachliche Prüfung.
 * **Vektor V8 „Fun" (29.09.2026):**
   * Der Reviewer bewertet jetzt **8 Vektoren** (V1–V7 Kern /35, V8 Fun additiv → Gesamt /40). Fun kompensiert nie; das Dose-Ready-Gate rechnet nur V1–V7 (≥ 24/35). Rubrik: `skills/idea-reviewer/idea-reviewer/references/vector-rubrics.md`.
   * Alle 44 Dosen wurden neu klassifiziert (Log: Abschnitt „Fun-Re-Klassifikation" in `06-suche/amelie-classification-log.md`). Datenquelle fürs Frontend: `src/data/doseVectors.json` (+ Katalog `src/data/vectors.ts`, Export `public/data/vectors.json`). Sichtbar im Dosen-Modal, auf der Einzelseite (`DoseVectorPanel`) und als Mini-Balken plus Sortierung in der Galerie.

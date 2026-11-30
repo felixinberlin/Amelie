@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Gamepad2, Gift, Search, Sparkles, ArrowRight, Puzzle, Play, Lightbulb, Map, CloudSun, MapPin, Scroll } from 'lucide-react';
+import { Gamepad2, Gift, Search, Sparkles, ArrowRight, Puzzle, Play, Lightbulb, ExternalLink, Map, CloudSun, MapPin, Scroll } from 'lucide-react';
 import { CandidateIdea, DoseItem, Language } from '../types';
 import { GAME_IDEAS } from '../data/ideas/games';
 import { GAME_DOSE_IDS } from '../data/pipeline';
@@ -72,6 +72,17 @@ export const GamesView: React.FC<GamesViewProps> = ({ lang, dosen, onOpenDose })
   };
 
   const q = query.trim().toLowerCase();
+
+  const tika = {
+    title: pick(lang, 'Tika – Die atmende Schildkröte', 'Tika the Breathing Turtle', 'Tika, la tortuga que respira'),
+    text: pick(
+      lang,
+      'Eine Schildkröte begleitet dich durch ruhige Atemübungen. Zum Entspannen, nicht für medizinische Zwecke. Offener Code (MIT).',
+      'A turtle guides you through calm breathing exercises. For relaxation, not for medical purposes. Open source (MIT).',
+      'Una tortuga te acompaña en ejercicios de respiración tranquila. Para relajarse, sin fines médicos. Código abierto (MIT).'
+    ),
+  };
+  const showTika = !q || `${tika.title} ${tika.text}`.toLowerCase().includes(q);
 
   const gameDosen = useMemo(
     () => GAME_DOSE_IDS.map((id) => dosen.find((d) => d.id === id)).filter((d): d is DoseItem => Boolean(d)),
@@ -164,6 +175,27 @@ export const GamesView: React.FC<GamesViewProps> = ({ lang, dosen, onOpenDose })
               {pick(lang, 'Wähle ein Spiel, um es zu öffnen.', 'Pick a game to open it.', 'Elige un juego para abrirlo.')}
             </p>
           )}
+        </section>
+      )}
+
+      {showTika && (
+        <section className="space-y-3" aria-labelledby="games-related-heading">
+          <h2 id="games-related-heading" className="flex items-center gap-2 text-lg font-serif font-bold text-stone-900">
+            <ExternalLink className="w-4 h-4 text-[var(--m-accent)]" />
+            {pick(lang, 'Eigenes Projekt, keine Dose', 'Separate project, not a tin', 'Proyecto propio, no es una lata')}
+          </h2>
+          <a
+            href="https://felixinberlin.github.io/atmende-schildkroete/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block max-w-xl bg-white border border-stone-200 hover:border-[var(--m-accent)]/40 rounded-2xl p-5 shadow-2xs transition-all"
+          >
+            <span className="block font-serif text-lg font-bold text-stone-900">🐢 {tika.title}</span>
+            <span className="block mt-2 text-sm text-stone-700 leading-relaxed">{tika.text}</span>
+            <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[var(--m-accent)]">
+              {pick(lang, 'Tika öffnen', 'Open Tika', 'Abrir Tika')} <ExternalLink className="w-3.5 h-3.5" />
+            </span>
+          </a>
         </section>
       )}
 
@@ -311,7 +343,7 @@ export const GamesView: React.FC<GamesViewProps> = ({ lang, dosen, onOpenDose })
         </section>
       )}
 
-      {q && shownPlayables.length + shownDosen.length + shownIdeas.length === 0 && (
+      {q && !showTika && shownPlayables.length + shownDosen.length + shownIdeas.length === 0 && (
         <p className="text-sm text-stone-500">{pick(lang, 'Keine Treffer.', 'No matches.', 'Sin resultados.')}</p>
       )}
 
