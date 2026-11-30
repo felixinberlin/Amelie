@@ -1416,7 +1416,8 @@
         "foerderung"
       ],
       "urls": [
-        "https://bewerben.prototypefund.de"
+        "https://bewerben.prototypefund.de",
+        "https://www.prototypefund.de/projects"
       ],
       "zugang": {
         "art": "web",
@@ -1426,12 +1427,18 @@
       "enthaelt": "",
       "fokus": "Fristen, Zuschnitt · Korrektur 20.09.2026: Nur Freiberufler:innen/Selbstständige oder GbR (≤ 4 Personen) förderfähig. Keine Stiftungen, Behörden oder Vereine. Vor jedem Hinweis Status auf `bewerben.prototypefund.de` prüfen!",
       "status": "durchsucht",
-      "statusNotiz": "(20.09.2026)",
+      "statusNotiz": "",
       "evidenz": "seite",
-      "zuletzt": "2026-09-20",
+      "zuletzt": "2026-11-30",
       "ertrag": {
         "dosen": [],
-        "graeber": [],
+        "graeber": [
+          "private-voice-memo-transcriber",
+          "local-offline-ai-docs",
+          "neighborhood-tool-lending-tracker",
+          "encrypted-p2p-backup-mesh",
+          "rural-fire-brigade-water-map"
+        ],
         "kandidaten": []
       },
       "vektoren": {
@@ -1452,6 +1459,13 @@
           "agent": "migration",
           "runde": "Register-Einführung",
           "notiz": "Aus amelie-quellen.md übernommen; Vektoren automatisch aus Status/Evidenz/Ertrag abgeleitet (basis: auto) — der Bibliothekar überschreibt sie mit einer Bewertung."
+        },
+        {
+          "datum": "2026-11-30",
+          "agent": "bibliothekar",
+          "runde": "Prototype-Fund-Abgleich — 30.11.2026",
+          "notiz": "Projektübersicht https://www.prototypefund.de/projects gelesen (433 Titel), Suche mit npm run fund; 9 ähnliche Projekte näher geprüft (Projektseiten in Auszügen, Repo-Daten per GitHub/GitLab-API). Nicht alle Einzelprojekte durchsucht.",
+          "status": "durchsucht"
         }
       ]
     },

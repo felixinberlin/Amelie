@@ -1380,3 +1380,18 @@ Expliziter Nutzerauftrag (PR #209 und direkte Bestätigung): öffentliche Produk
 | # | Idee | Methode | Urteil (Merge → nach Review) | Beleg (kurz) | Evidenz | Geprüft | Prüfen ab |
 |---|---|---|---|---|---|---|---|
 | N1 | **Gründungsnavigator & Jobcenter-Hilfe — eigene kommerzielle Ausgliederung** (`gruendungsnavigator`) | [method: bestand] | `besetzt` | Vorurteil G1 verengt bleibt als historische Existenzprüfung erhalten. Eigene kommerzielle App existiert (in Entwicklung), daher keine frei zu verschenkende Amélie-Dose mehr. Nutzerentscheidung 24.10.2026, kein fremder Konkurrent, kein behaupteter Launch. Totenschein gebaut/kommerziell/eigener-bestand/dose. DE/EN-Dossiers und Review in 08-friedhof/grabbeigaben; aktive Dose, Buch, Simulator, Vorschau und Exporte entfernt; lokale Wiederimporte blockiert. Meldeversäumnis-Kandidat nur Forschungsbefund ohne packedDoseId. Frühere CC0-Veröffentlichungen bleiben CC0. https://github.com/felixinberlin/Amelie/pull/209 | [Seite] | 24.10.2026 | – |
+
+---
+
+## Prototype-Fund-Abgleich — 30.11.2026
+
+Übersicht des Prototype Fund mit 433 Titeln gelesen, 9 ähnliche Projekte näher geprüft, dazu 3 Vorab-Kandidaten; nichts Neues als frei gewertet.
+
+| # | Idee | Methode | Urteil (Merge → nach Review) | Beleg (kurz) | Evidenz | Geprüft | Prüfen ab |
+|---|---|---|---|---|---|---|---|
+| N1 | **Private Voice Memo Local Transcriber** (`private-voice-memo-transcriber`) | [method: ideenrunde] | `besetzt` | Transcribee-Desktop (Prototype Fund, seit 01.06.2026, noch in Entwicklung); Web-Fassung existiert (AGPL-3.0, Push 29.11.2026). https://www.prototypefund.de/projects/transcribee-desktop ; https://github.com/bugbakery/transcribee. Restunterschied Formatieren trägt allein nicht. | [Seite] | 30.11.2026 | 11/2027 |
+| N2 | **Local Offline AI Document Assistant** (`local-offline-ai-docs`) | [method: ideenrunde] | `besetzt` | DocDialog (Prototype Fund Runde 15): Fragen an eigene Dokumente, Quellenstellen, lokal ohne Cloud (README; AGPL-3.0, Push 11.10.2024). Unterschied nur Bedienung (Docker/Nvidia). https://www.prototypefund.de/projects/docdialog ; https://github.com/jtwiefel/doc_dialog | [Seite] | 30.11.2026 | 11/2027 |
+| N3 | **Neighborhood Tool & Equipment Lending Tracker** (`neighborhood-tool-lending-tracker`) | [method: ideenrunde] | `besetzt` | CommonsBooking (Prototype Fund Runde 1), Verleih auch von Werkzeugen, gepflegt (GPL-2.0, Push 29.11.2026). Erinnerungsfunktion nicht geprüft. https://www.prototypefund.de/projects/commons-booking ; https://github.com/wielebenwir/commonsbooking | [Seite] | 30.11.2026 | 11/2027 |
+| N4 | **Friend & Family P2P Encrypted Storage Mesh** (`encrypted-p2p-backup-mesh`) | [method: ideenrunde] | `besetzt` | Cobox (Prototype Fund Runde 9): gegenseitige verschlüsselte Backups, kein Zentralserver; letzte GitLab-Aktivität 29.12.2023, heutiger Betrieb nicht geprüft. https://www.prototypefund.de/projects/cobox ; https://gitlab.com/coboxcoop/mono | [Seite] | 30.11.2026 | 11/2027 |
+| N5 | **Volunteer Fire Brigade Rural Water Point Navigator** (`rural-fire-brigade-water-map`) | [method: ideenrunde] | `besetzt` | Waldbrand-App-Baukasten (Prototype Fund Runde 9): Offline-Karten für Feuerwehren Brandenburg inkl. Wasserentnahmestellen (App GPL-3.0, Push 04.09.2023). Einsatz heute nicht geprüft. https://www.prototypefund.de/projects/waldbrand-app-baukasten ; https://github.com/waldbrand/app | [Seite] | 30.11.2026 | 11/2027 |
+| N6 | **Balcony Solar Shading & Micro-Inverter Yield Predictor** (`balcony-solar-shading-simulator`) | [method: ideenrunde] | `besetzt` | Duplikat des eigenen Grabs balkonsolar-verschattung; kein neuer Seitenbeleg, Evidenz nur das eigene Grab (src/data/graeber.json). | [Schnipsel] | 30.11.2026 | 11/2027 |

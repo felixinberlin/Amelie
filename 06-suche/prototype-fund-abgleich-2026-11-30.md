@@ -1,8 +1,38 @@
 # Prototype Fund: Abgleich mit unseren Ideen (30.11.2026)
 
-**Status: Vorfilter, noch nichts gebucht.** Nächster Schritt: Reviewer prüft, Bibliothekar bucht. Ein ähnliches Projekt ist nur ein **Signal**, noch kein `besetzt`.
+**Status: ausgewertet am 30.11.2026 (zweiter Durchgang).** Ergebnis direkt hier. Der Vorfilter weiter unten ist der erste Durchgang; gilt etwas anderes, zählt dieses Ergebnis.
 
-## Was gemacht wurde
+## Ergebnis (Auftrag Félix: Doppeltes auf den Friedhof)
+
+Alle 433 Titel gelesen (einige am Ende gekürzt) und mit den Namen unserer ungepackten Ideen verglichen. Neun ähnliche Projekte direkt mit unseren Ideen verglichen, dazu die drei Vorab-Kandidaten. Projektseiten in Auszügen gelesen, **keine Abschlussberichte, kein Praxistest**. Kein Treffer heißt weiterhin nicht `frei`. Totenscheine in `src/data/graeber.json`.
+
+| Begraben | Grund |
+|---|---|
+| `private-voice-memo-transcriber` | Transcribee-Desktop (in Entwicklung, wird gefördert) |
+| `local-offline-ai-docs` | DocDialog |
+| `neighborhood-tool-lending-tracker` | CommonsBooking (wird gepflegt) |
+| `encrypted-p2p-backup-mesh` | Cobox (ruht, Spur für Constraint Release) |
+| `rural-fire-brigade-water-map` | Waldbrand-App-Baukasten |
+| `balcony-solar-shading-simulator` | eigenes Duplikat des Grabs `balkonsolar-verschattung` |
+
+| Nicht begraben | Unterschied |
+|---|---|
+| `klarlokal` (Dose) | Open Legal Tech ist ein regelbasiertes Werkzeug, das Beratungen selbst hosten; KlarLokal übersetzt offline im Browser. **Näher dran ist Zetteln** (steht schon in der Dose, aber mit Cloud): Nachprüfung empfohlen |
+| `pantry-expiration-recipe-optimizer` | Food Rescue App beurteilt die Haltbarkeit per Barcode; unsere Idee verwaltet Vorräte und schlägt Rezepte vor |
+| `local-food-pantry-demand-board` | OpenFoodBank vermittelt Überschüsse (Angebot), unsere Idee zeigt den Bedarf: naher Nachbar |
+| `hearing-aid-frequency-balance-tester` | ConversationFit und Open Hearing Project passen den Klang an, unsere Idee testet das Hören: naher Nachbar |
+| `medical-report-jargon-translator` | Symp-lator übersetzt Symptome, keine Arztbriefe |
+| `self-hosted-family-vault` | memoorje regelt den digitalen Nachlass, keine Fotosammlung |
+
+## MappingTheLaw (eigenes Projekt)
+
+[MappingTheLaw](https://github.com/felixinberlin/MappingTheLaw) ist ein offener Wissensgraph zum Sozialrecht mit Fundstellen und Geltungszeitraum. Code unter Apache-2.0, Daten unter CC BY 4.0, **fachlich noch nicht geprüft**. Die Stichwortsuche in Dosen, Kandidaten, Gräbern und 201 Beschreibungen von Lab-Ideen fand **keine Idee mit demselben Kern, also kein Grab**.
+
+* **Für neue Ideen:** Ein offener Wissensgraph oder ein Normenregister zum Sozialrecht ist ab jetzt `besetzt` durch den eigenen Bestand.
+* **Anwendungen sind kein Duplikat.** `meldeversaeumnis-zaehler` zählt Termine, `kdu-grenzen-register` sammelt kommunale Mietgrenzen. Beide könnten auf MappingTheLaw aufbauen. Der Zähler wurde außerdem schon als Modul der Jobcenter-Hilfe gebaut; ob der Kandidat deshalb erledigt ist, entscheidet Félix.
+* Beim Nachnutzen die Lizenzen und Quellenangaben beachten. Es ersetzt keine Rechtsberatung.
+
+## Was gemacht wurde (erster Durchgang)
 
 * [Projektliste](https://www.prototypefund.de/projects) vollständig durchgeblättert (22 Seiten, `robots.txt` erlaubt es, normaler Abruf). Die Seite nennt 436 Projekte, ausgelesen sind **433**; die Lücke von 3 ist nicht geklärt. In der Maurer-Runde war die Liste noch durch eine Sicherheitsprüfung gesperrt.
 * Verglichen mit 46 Dosen und 164 ungepackten Kandidaten, nur über **Titel, Untertitel und Kurztexte**. Die 77 automatischen Treffer sind überwiegend Rauschen, der Zahlenwert sagt nichts über Ähnlichkeit. Dazu Stichwortsuche in den Titeln und Sichtung von Hand. **Kein Treffer heißt nicht `frei`.** Der Friedhof wurde nicht systematisch verglichen.
@@ -44,7 +74,7 @@ Die API-Agenten (`npm run agent`) haben dieses Werkzeug noch nicht. Dort führt 
 | `kartierlotse`, `eichflaechen-trainer` (Dosen) | [StayAlive – Insektencounter](https://www.prototypefund.de/projects/stayalive-insektencounter), 2019/20 | nur thematischer Nachbar (Insekten zählen mit KI) |
 | `balkonsolar-verschattung` (hat schon ein Grab) | [OpenPV](https://www.prototypefund.de/projects/openpv), 2024, AGPL-3.0 | Solarpotenzial im Browser. Nur prüfen, ob es als weiterer Beleg ins Grab passt, **kein neues Grab** |
 
-## Auftrag an den Bibliothekar (nach dem Reset)
+## Auftrag an den Bibliothekar (überholt, siehe Ergebnis)
 
 1. **Keine neue Quelle anlegen.** Der Fund steht als `prototype-fund` im Register, bisher nur mit `https://bewerben.prototypefund.de` als URL. Die Projektliste als URL ergänzen und den Vorfilter im Verlauf vermerken. `quellen match` findet die Projektliste bisher nicht. Als Zugang eintragen: 22 Übersichtsseiten, `/projects` und `/projects/p2` bis `/p22`.
 2. Den Status ehrlich halten: **Übersicht ausgelesen, Einzelprojekte nicht durchsucht.** `[Seite]` gilt nur für gelesene Abschnitte.

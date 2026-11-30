@@ -1,11 +1,11 @@
 # Amélie Status
 
-Generated: 2026-11-02T18:21:23.395Z
+Generated: 2026-11-30T11:25:21.122Z
 
 ## System
 
 * Dosen: 46
-* Gräber: 163
+* Gräber: 169
 * Demos: 14
 * Books: 49
 * Research entries: 36
@@ -23,8 +23,8 @@ Generated: 2026-11-02T18:21:23.395Z
 | Category | Count |
 |---|---:|
 | beim-empfaenger | 34 |
-| duplikat | 2 |
-| gebaut | 76 |
+| duplikat | 3 |
+| gebaut | 81 |
 | mode | 12 |
 | praemisse | 21 |
 | reality-check | 18 |
@@ -54,8 +54,8 @@ Generated: 2026-11-02T18:21:23.395Z
 * **[DEMO-UNLINKED-europe-bird-migration]** Demo folder "07-demos/europe-bird-migration" does not correspond to any active Dose or Grave ID. (07-demos/europe-bird-migration)
 * **[DRIFT-AGENTS.md-Dosen-44]** AGENTS.md claims 44 Dosen, but deterministic source scanner finds 46. (AGENTS.md)
 * **[DRIFT-AGENTS.md-Dosen-6]** AGENTS.md claims 6 Dosen, but deterministic source scanner finds 46. (AGENTS.md)
-* **[DRIFT-AGENTS.md-Gräber-58]** AGENTS.md claims 58 Gräber, but deterministic source scanner finds 163. (AGENTS.md)
-* **[DRIFT-AGENTS.md-Gräber-9]** AGENTS.md claims 9 Gräber, but deterministic source scanner finds 163. (AGENTS.md)
+* **[DRIFT-AGENTS.md-Gräber-58]** AGENTS.md claims 58 Gräber, but deterministic source scanner finds 169. (AGENTS.md)
+* **[DRIFT-AGENTS.md-Gräber-9]** AGENTS.md claims 9 Gräber, but deterministic source scanner finds 169. (AGENTS.md)
 * **[DRIFT-en/README.md-Dosen-15]** en/README.md claims 15 Dosen, but deterministic source scanner finds 46. (en/README.md)
 * **[DRIFT-README.de.md-Dosen-14]** README.de.md claims 14 Dosen, but deterministic source scanner finds 46. (README.de.md)
 * **[DRIFT-README.md-Dosen-14]** README.md claims 14 Dosen, but deterministic source scanner finds 46. (README.md)
@@ -67,5 +67,5 @@ None.
 ## Generated from
 
 * Audit version: 1
-* Commit: 65c72bfc
+* Commit: fcac7793
 * Branch: main

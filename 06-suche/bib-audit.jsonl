@@ -656,3 +656,11 @@
 {"at":"2026-10-24T17:12:22.374Z","event":"cli","cmd":"quellen retire-dose","actor":"bibliothekar","id":"gruendungsnavigator"}
 {"at":"2026-10-24T17:12:22.592Z","event":"cli","actor":"bibliothekar","runde":"Eigene Ausgliederung — 24.10.2026","cmd":"protokoll add","id":"gruendungsnavigator"}
 {"at":"2026-11-02T18:21:22.394Z","event":"cli","cmd":"quellen add","actor":"bibliothekar","agent":"bibliothekar","runde":"Verwandten-Nachtrag 2026-11-02","id":"startup-archaeology-absurd-website"}
+{"at":"2026-11-30T11:24:50.963Z","event":"cli","actor":"bibliothekar","cmd":"grab add","ids":["private-voice-memo-transcriber","local-offline-ai-docs","neighborhood-tool-lending-tracker","encrypted-p2p-backup-mesh","rural-fire-brigade-water-map","balcony-solar-shading-simulator"]}
+{"at":"2026-11-30T11:24:59.770Z","event":"cli","actor":"bibliothekar","runde":"Prototype-Fund-Abgleich — 30.11.2026","cmd":"protokoll add","id":"private-voice-memo-transcriber"}
+{"at":"2026-11-30T11:24:59.948Z","event":"cli","actor":"bibliothekar","runde":"Prototype-Fund-Abgleich — 30.11.2026","cmd":"protokoll add","id":"local-offline-ai-docs"}
+{"at":"2026-11-30T11:25:00.133Z","event":"cli","actor":"bibliothekar","runde":"Prototype-Fund-Abgleich — 30.11.2026","cmd":"protokoll add","id":"neighborhood-tool-lending-tracker"}
+{"at":"2026-11-30T11:25:00.314Z","event":"cli","actor":"bibliothekar","runde":"Prototype-Fund-Abgleich — 30.11.2026","cmd":"protokoll add","id":"encrypted-p2p-backup-mesh"}
+{"at":"2026-11-30T11:25:00.497Z","event":"cli","actor":"bibliothekar","runde":"Prototype-Fund-Abgleich — 30.11.2026","cmd":"protokoll add","id":"rural-fire-brigade-water-map"}
+{"at":"2026-11-30T11:25:00.678Z","event":"cli","actor":"bibliothekar","runde":"Prototype-Fund-Abgleich — 30.11.2026","cmd":"protokoll add","id":"balcony-solar-shading-simulator"}
+{"at":"2026-11-30T11:25:06.629Z","event":"cli","cmd":"quellen log","actor":"bibliothekar","agent":"bibliothekar","runde":"Prototype-Fund-Abgleich — 30.11.2026","id":"prototype-fund"}

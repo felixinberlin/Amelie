@@ -54,59 +54,59 @@ Die Ursachen genauer:
 
 *Automatisch erzeugt aus `src/data/graeber.json` (`DISCARDED_DATA`) mit `npm run friedhof` (läuft nach `npm run bib -- grab add` von selbst). Nicht von Hand bearbeiten — `npm run lint` meldet Abweichungen.*
 
-**163 Gräber.** 4 davon starben erst als Dose oder Mail-Entwurf (teure Tode). Von 153 dokumentierten Fundwegen kamen 17 ohne neue Suche aus (eigener Atlas, eigenes Protokoll oder Reality-Check) — 11 %.
+**169 Gräber.** 4 davon starben erst als Dose oder Mail-Entwurf (teure Tode). Von 159 dokumentierten Fundwegen kamen 18 ohne neue Suche aus (eigener Atlas, eigenes Protokoll oder Reality-Check) — 11 %.
 
 **Woran sie starben**
 
 | | Gräber | Anteil |
 |---|---:|---:|
-| Schon gebaut | 76 | 47 % |
-| Beim Empfänger selbst | 34 | 21 % |
-| Falsche Prämisse | 21 | 13 % |
+| Schon gebaut | 81 | 48 % |
+| Beim Empfänger selbst | 34 | 20 % |
+| Falsche Prämisse | 21 | 12 % |
 | Reality-Check | 18 | 11 % |
 | Keine neue Fähigkeit | 12 | 7 % |
-| Duplikat | 2 | 1 % |
+| Duplikat | 3 | 2 % |
 
 **Welche Suche traf**
 
 | | Gräber | Anteil |
 |---|---:|---:|
-| Deutsche Suche | 70 | 43 % |
-| Englische Suche | 44 | 27 % |
-| Empfänger-Suche | 21 | 13 % |
+| Deutsche Suche | 75 | 44 % |
+| Englische Suche | 44 | 26 % |
+| Empfänger-Suche | 21 | 12 % |
 | Ohne Suche | 12 | 7 % |
 | Nicht dokumentiert | 10 | 6 % |
-| Eigener Atlas / Protokoll | 5 | 3 % |
+| Eigener Atlas / Protokoll | 6 | 4 % |
 | Forum / Nische | 1 | 1 % |
 
 **Woher sie kamen**
 
 | | Gräber | Anteil |
 |---|---:|---:|
-| Bisoziation | 67 | 41 % |
-| Primärquelle | 43 | 26 % |
+| Bisoziation | 67 | 40 % |
+| Primärquelle | 43 | 25 % |
 | Inversion | 23 | 14 % |
-| Brainstorm | 16 | 10 % |
+| Brainstorm | 16 | 9 % |
 | Ideenliste | 10 | 6 % |
-| Modell-Katalog | 4 | 2 % |
+| Modell-Katalog | 10 | 6 % |
 
 **Wer sie schon hatte**
 
 | | Gräber | Anteil |
 |---|---:|---:|
-| Firma | 43 | 26 % |
-| Niemand | 34 | 21 % |
-| Behörde | 26 | 16 % |
-| Forschung | 26 | 16 % |
-| Gemeinnützige | 21 | 13 % |
+| Firma | 43 | 25 % |
+| Niemand | 34 | 20 % |
+| Behörde | 26 | 15 % |
+| Forschung | 26 | 15 % |
+| Gemeinnützige | 26 | 15 % |
 | Community / Indie | 11 | 7 % |
-| Eigener Bestand | 2 | 1 % |
+| Eigener Bestand | 3 | 2 % |
 
 **Wie weit sie kamen**
 
 | | Gräber | Anteil |
 |---|---:|---:|
-| Kandidat | 159 | 98 % |
+| Kandidat | 165 | 98 % |
 | Dose gepackt | 3 | 2 % |
 | Mail entworfen | 1 | 1 % |
 
@@ -114,6 +114,12 @@ Die Ursachen genauer:
 
 | Idee | † | Ursache | Wer sie hatte | Gefunden durch | Herkunft | Kam bis | Auferstehung wenn |
 |---|---|---|---|---|---|---|---|
+| Balcony Solar Shading & Micro-Inverter Yield Predictor | 30.11.2026 | Duplikat | Eigener Bestand | Eigener Atlas / Protokoll | Modell-Katalog | Kandidat | Nie als eigene Idee; es gilt das Grab balkonsolar-verschattung. |
+| Friend & Family P2P Encrypted Storage Mesh | 30.11.2026 | Schon gebaut | Gemeinnützige | Deutsche Suche | Modell-Katalog | Kandidat | Spur für Constraint Release: wenn belegt ist, was Cobox gebremst hat und was sich seitdem geändert hat, und kein Nachfolger existiert. Vorher Félix fragen. |
+| Local Offline AI Document Assistant | 30.11.2026 | Schon gebaut | Gemeinnützige | Deutsche Suche | Modell-Katalog | Kandidat | Wenn ein Datentest zeigt, dass Familien mit vorhandenen lokalen Werkzeugen scheitern, und ein Empfänger eine einfache Fassung ohne Nvidia-Karte verlangt. |
+| Neighborhood Tool & Equipment Lending Tracker | 30.11.2026 | Schon gebaut | Gemeinnützige | Deutsche Suche | Modell-Katalog | Kandidat | Wenn CommonsBooking eingestellt wird oder Verleihgruppen nachweisen, dass es für sie nicht nutzbar ist. |
+| Private Voice Memo Local Transcriber | 30.11.2026 | Schon gebaut | Gemeinnützige | Deutsche Suche | Modell-Katalog | Kandidat | Wenn Transcribee-Desktop nicht erscheint oder eingestellt wird und kein anderes lokales Werkzeug die Aufgabe übernimmt. |
+| Volunteer Fire Brigade Rural Water Point Navigator | 30.11.2026 | Schon gebaut | Gemeinnützige | Deutsche Suche | Modell-Katalog | Kandidat | Wenn Feuerwehren außerhalb Brandenburgs belegen, dass der Baukasten nicht übertragbar ist und keine Leitstellenkarte die Lücke schließt. |
 | Gründungsnavigator & Jobcenter-Hilfe | 24.10.2026 | Schon gebaut | Firma | Eigener Atlas / Protokoll | Primärquelle | Dose gepackt | Nur nach ausdrücklicher neuer Nutzerentscheidung über eine eigenständige öffentliche CC0-Dose; keine automatische Wiederaufnahme des kommerziellen Entwicklungsprojekts. |
 | Generische Abbruchziegel-Vorentscheidung | 15.10.2026 | Keine neue Fähigkeit | Niemand | Englische Suche | Inversion | Kandidat | Wiederverwendungsakteure benennen eine konkrete ungelöste Vorentscheidung und liefern veröffentlichte validierte Daten, aus denen Software sie ohne vorgetäuschte Materialfreigabe ableiten kann. |
 | Generischer Asbest-Vorarbeits-Informationscheck | 15.10.2026 | Beim Empfänger selbst | Behörde | Empfänger-Suche | Primärquelle | Kandidat | BG BAU bestätigt eine konkrete Informationsübergabe, die Asbesthaus und bestehende Checklisten nicht unterstützen; erforderliche Daten stehen verlässlich bereit. |
