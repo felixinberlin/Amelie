@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {attention,permit,epitaph} from './engine.mjs';
+test('90,000 songs correct arithmetic',()=>assert.deepEqual(attention([90000,0,0,0,0]),{hours:4500,eightHourDays:562.5,oneHourDays:4500}));
+test('zero',()=>assert.equal(attention([0,0,0,0,0]).hours,0));
+test('mixed durations',()=>assert.equal(attention([20,1,1,6,2]).hours,12));
+test('negative and NaN rejected',()=>{assert.throws(()=>attention([-1,0,0,0,0]));assert.throws(()=>attention([NaN,0,0,0,0]));});
+test('resurrection overrides companions',()=>assert.equal(permit('Unauthorized resurrection',['Pets / background daemons'])[0],'DETAINED'));
+test('memory referral',()=>assert.equal(permit('I cannot remember')[0],'REFERRED TO MADAME CACHE'));
+test('pets leash',()=>assert.match(permit('Visit a deceased dependency',['Pets / background daemons'])[1],/leash/));
+test('dance',()=>assert.match(permit('Music and dancing')[1],/midnight/));
+test('epitaph preserves literal text',()=>assert.match(epitaph({name:'<test>',agents:7,commits:1,users:0,cause:'Another idea'}),/<test>/));
